@@ -1,0 +1,59 @@
+/* Document-style reading flow: chapter (accent) > section (ink) > point (blue) > body (muted) */
+.eu-detail { max-width: 980px; --hero-blue: #0c4099; }
+.eu-detail .detail-header { border-bottom: none; }
+.detail-header .eu-detail-meta { margin-top: 0; margin-bottom: 13px; font-size: 10px; letter-spacing: .09em; color: var(--accent); }
+
+/* Chapter navigation: button cards joined by arrows between them */
+.eu-case-nav { position: sticky; top: 0; z-index: 10; background: var(--paper); display: flex; align-items: stretch; padding: 20px 0; color: var(--accent); font-size: 11px; }
+.eu-case-nav a { flex: 1 1 0; min-width: 0; display: grid; grid-template-columns: 23px minmax(0, 1fr); gap: 9px; align-items: center; padding: 15px 12px; border: 1px solid var(--line); border-radius: 5px; transition: background .2s, border-color .2s; }
+.eu-case-nav a:hover { background: var(--tint); border-color: #cdc6bc; }
+.eu-case-nav a[aria-current="location"] { background: #fff; border-color: #a9a197; color: var(--ink); }
+.eu-nav-arrow { flex: 0 0 30px; display: flex; align-items: center; justify-content: center; color: var(--accent); }
+.eu-nav-number { font-size: 10px; color: var(--muted); }
+
+/* Chapters */
+.eu-phases { margin-top: 48px; }
+.eu-phase { margin-bottom: 58px; scroll-margin-top: 30px; }
+.eu-phase + .eu-phase { border-top: 1px solid var(--line); padding-top: 40px; }
+.eu-phase-header { display: flex; align-items: baseline; gap: 10px; }
+.eu-phase-number { font-size: 13px; font-weight: 600; color: var(--accent); letter-spacing: .02em; }
+.eu-phase-header h2 { font-size: 22px; line-height: 1.45; color: var(--accent); font-weight: 600; }
+.eu-phase-intro { margin-top: 16px; color: var(--ink); font-size: 14px; line-height: 1.85; max-width: 780px; }
+
+/* Sections (plain subsections, no boxed cards) */
+.eu-group { margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--line); }
+.eu-group h3 { font-size: 16px; font-weight: 600; color: var(--ink); line-height: 1.5; }
+.eu-group-intro { margin-top: 10px; color: var(--muted); font-size: 13px; line-height: 1.8; max-width: 780px; }
+
+/* Points: one consistent flow for analysis and workstreams */
+.eu-points { display: grid; gap: 21px; margin-top: 18px; max-width: 780px; }
+.eu-point h4 { font-size: 14px; font-weight: 600; line-height: 1.6; margin-bottom: 6px; color: var(--hero-blue); }
+.eu-point p { font-size: 13px; line-height: 1.85; color: var(--muted); }
+.eu-point-link { margin-top: 11px; font-size: 11px; }
+
+/* Compact related-case card nested inside a section */
+.eu-related-case { display: block; margin-top: 22px; padding: 15px 18px; background: var(--tint); border: 1px solid var(--line); border-radius: 4px; max-width: 780px; transition: background .2s, border-color .2s; }
+.eu-related-case:hover { background: #ebe5dc; border-color: #b9c9e8; }
+.eu-related-case h4 { display: flex; justify-content: space-between; gap: 12px; align-items: center; font-size: 14px; font-weight: 600; line-height: 1.5; color: var(--hero-blue); margin-bottom: 6px; }
+.eu-related-case h4 svg { color: var(--hero-blue); flex-shrink: 0; }
+.eu-related-case > p { font-size: 12px; line-height: 1.75; color: var(--muted); }
+.eu-related-case .read-case { margin-top: 9px; }
+
+@media (min-width: 761px) and (max-width: 1000px) {
+  .eu-case-nav { font-size: 10px; }
+  .eu-case-nav a { gap: 5px; padding: 12px 8px; }
+  .eu-nav-arrow { flex-basis: 20px; }
+}
+@media (max-width: 760px) {
+  .eu-case-nav { position: static; flex-direction: column; }
+  .eu-case-nav a { padding: 12px 14px; }
+  .eu-nav-arrow { flex: none; height: 20px; transform: rotate(90deg); }
+  .eu-phase { margin-bottom: 46px; scroll-margin-top: 20px; }
+  .eu-phase + .eu-phase { padding-top: 32px; }
+  .eu-phase-header h2 { font-size: 19px; }
+  .eu-phase-intro { font-size: 13.5px; line-height: 1.8; }
+  .eu-group { margin-top: 26px; padding-top: 18px; }
+  .eu-group h3 { font-size: 15px; }
+  .eu-points { gap: 19px; }
+  .eu-related-case { padding: 14px 16px; }
+}

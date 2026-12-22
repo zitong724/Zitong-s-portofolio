@@ -1,0 +1,46 @@
+import euBusinessEn from '@/assets/eu-business-zero-to-one.webp';
+import euBusinessZh from '@/assets/eu-business-zero-to-one.zh.webp';
+import outreachEn from '@/assets/seller-outreach-system.webp';
+import outreachZh from '@/assets/seller-outreach-system.zh.webp';
+import apacEn from '@/assets/apac-inbound-voc.webp';
+import apacZh from '@/assets/apac-inbound-voc.zh.webp';
+import merchantEn from '@/assets/merchant-education-enablement.webp';
+import merchantZh from '@/assets/merchant-education-enablement.zh.webp';
+import sellerEduEn from '@/assets/seller-academy-platforms.webp';
+import sellerEduZh from '@/assets/seller-academy-platforms.zh.webp';
+import planningEn from '@/assets/budget-planning-tools.webp';
+import planningZh from '@/assets/budget-planning-tools.zh.webp';
+import customerServiceEn from '@/assets/customer-service-im-chatbot.webp';
+import customerServiceZh from '@/assets/customer-service-im-chatbot.zh.webp';
+import productMarketingEn from '@/assets/product-marketing-eu.webp';
+import productMarketingZh from '@/assets/product-marketing-eu.zh.webp';
+import aiOpsEn from '@/assets/ai-ops-workflow-migration.webp';
+import aiOpsZh from '@/assets/ai-ops-workflow-migration.zh.webp';
+import type { Language } from '@/i18n/LanguageContext';
+
+interface ProjectImage {
+  src: string;
+  width: number;
+  height: number;
+  hasTitle: boolean;
+}
+
+const image = (src: string): ProjectImage => ({
+  src, width: 1920, height: 1050, hasTitle: true,
+});
+
+const projectImages: Record<string, Record<Language, ProjectImage>> = {
+  'eu-business-zero-to-one': { en: image(euBusinessEn), zh: image(euBusinessZh) },
+  'seller-outreach-system': { en: image(outreachEn), zh: image(outreachZh) },
+  'apac-inbound-voc': { en: image(apacEn), zh: image(apacZh) },
+  'merchant-education-enablement': { en: image(merchantEn), zh: image(merchantZh) },
+  'seller-academy-platforms': { en: image(sellerEduEn), zh: image(sellerEduZh) },
+  'budget-planning-tools': { en: image(planningEn), zh: image(planningZh) },
+  'customer-service-im-chatbot': { en: image(customerServiceEn), zh: image(customerServiceZh) },
+  'product-marketing-eu': { en: image(productMarketingEn), zh: image(productMarketingZh) },
+  'ai-ops-workflow-migration': { en: image(aiOpsEn), zh: image(aiOpsZh) },
+};
+
+export function getProjectImage(slug: string, language: Language): ProjectImage | undefined {
+  return projectImages[slug]?.[language];
+}

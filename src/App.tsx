@@ -1,0 +1,147 @@
+import { EuBusinessDetail } from '@/components/EuBusinessDetail';
+import {
+  HomeContent,
+  ProjectDetail,
+  ResumeView,
+} from '@/components/PortfolioViews';
+import { useLanguage } from '@/i18n/LanguageContext';
+import { LanguageSwitch } from '@/components/LanguageSwitch';
+import { ArrowUpRight } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import './portfolio.css';
+
+export default function Page() {
+  const { language, t, content: { profile, projects } } = useLanguage();
+  const sections = [
+    { id: 'about', label: t.about },
+    { id: 'experience', label: t.experience },
+    { id: 'projects', label: t.projects },
+    { id: 'education', label: t.education },
+  ];
+  const allProjects = projects;
+  const [hash, setHash] = useState(() =>
+    typeof window === 'undefined' ? '' : window.location.hash.slice(1),
+  );
+  const [active, setActive] = useState('about');
+  const isResume = hash === 'resume';
+  const project = hash.startsWith('project/')
+    ? allProjects.find(item => item.slug === hash.slice(8).split('/')[0])
+    : undefined;
+  const isDetail = isResume || !!project;
+
+  useEffect(() => {
+    const handleHash = () => {
+      const current = window.location.hash.slice(1);
+      const next = current.replace(/^project\/merchant-enablement-customer-service(?=\/|$)/, 'project/merchant-education-enablement');
+      if (next !== current) window.history.replaceState(window.history.state, '', `#${next}`);
+      setHash(next);
+    };
+    handleHash();
+    window.addEventListener('hashchange', handleHash);
+    return () => window.removeEventListener('hashchange', handleHash);
+  }, []);
+
+  useEffect(() => {
+    document.title = `${project?.title ?? (isResume ? t.resumeSummary : profile.role)} · ${profile.name}`;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', profile.intro);
+  }, [project?.title, isResume, t.resumeSummary, profile.role, profile.name, profile.intro]);
+
+  useEffect(() => {
+    const caseSection = hash.split('/')[2];
+    if (caseSection && project?.slug === 'eu-business-zero-to-one') {
+      document
+        .getElementById(caseSection)
+        ?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    } else if (isDetail) {
+      document.getElementById('main-content')?.focus({ preventScroll: true });
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    } else if (hash)
+      document
+        .getElementById(hash)
+        ?.scrollIntoView({ behavior: 'instant', block: 'start' });
+  }, [hash, isDetail, project?.slug]);
+
+  useEffect(() => {
+    if (isDetail) return;
+    const observer = new IntersectionObserver(
+      entries => {
+        for (const entry of entries)
+          if (entry.isIntersecting) setActive(entry.target.id);
+      },
+      { rootMargin: '-10% 0px -55% 0px', threshold: 0 },
+    );
+    for (const section of sections) {
+      const element = document.getElementById(section.id);
+      if (element) observer.observe(element);
+    }
+    return () => observer.disconnect();
+  }, [isDetail]);
+
+  return (
+    <div className="portfolio-app" lang={language === 'zh' ? 'zh-CN' : 'en'}>
+      <a className="skip-link" href="#main-content">
+        {t.skipContent}
+      </a>
+      <div className="mobile-header">
+        <a href="#about" className="brand-mark" aria-label={t.backHome}>
+          <span>{t.portfolio}</span>
+        </a>
+        <div className="mobile-actions">
+          <a className="text-link" href="#resume">
+            {t.resume} <ArrowUpRight size={15} />
+          </a>
+          <LanguageSwitch compact />
+        </div>
+      </div>
+      {isDetail && <div className="floating-language"><LanguageSwitch /></div>}
+      {project ? (
+        project.slug === 'eu-business-zero-to-one' ? (
+          <EuBusinessDetail project={project} activeSection={hash.split('/')[2]} />
+        ) : (
+          <ProjectDetail project={project} />
+        )
+      ) : isResume ? (
+        <ResumeView />
+      ) : (
+        <div className="portfolio-layout">
+          <header className="profile-sidebar">
+            <div>
+              <h1>{profile.name}</h1>
+              <h2>
+                {profile.roleLines.map(line => (
+                  <span className="profile-role-line" key={line}>{line}</span>
+                ))}
+              </h2>
+              <p className="profile-support">
+                {t.sectors}
+                <br />
+                {t.regions}
+              </p>
+              <nav className="section-nav" aria-label={t.navigation}>
+                {sections.map(section => (
+                  <a
+                    key={section.id}
+                    href={`#${section.id}`}
+                    className={active === section.id ? 'active' : ''}
+                    aria-current={
+                      active === section.id ? 'location' : undefined
+                    }
+                  >
+                    <span className="nav-line" />
+                    <span>{section.label}</span>
+                  </a>
+                ))}
+              </nav>
+            </div>
+            <div className="sidebar-bottom">
+              <LanguageSwitch />
+            </div>
+          </header>
+          <main className="main-column" id="main-content" tabIndex={-1}>
+            <HomeContent />
+          </main>
+        </div>
+      )}
+    </div>
+  );
+}
