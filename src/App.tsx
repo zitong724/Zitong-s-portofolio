@@ -13,10 +13,10 @@ import './portfolio.css';
 export default function Page() {
   const { language, t, content: { profile, projects } } = useLanguage();
   const sections = [
-    { id: 'about', label: t.about },
-    { id: 'experience', label: t.experience },
-    { id: 'projects', label: t.projects },
-    { id: 'education', label: t.education },
+    { id: 'about', label: t.about, short: t.aboutShort },
+    { id: 'experience', label: t.experience, short: t.experienceShort },
+    { id: 'projects', label: t.projects, short: t.projectsShort },
+    { id: 'education', label: t.education, short: t.educationShort },
   ];
   const allProjects = projects;
   const [hash, setHash] = useState(() =>
@@ -48,7 +48,7 @@ export default function Page() {
 
   useEffect(() => {
     const caseSection = hash.split('/')[2];
-    if (caseSection && project?.slug === 'eu-business-zero-to-one') {
+    if (caseSection && project) {
       document
         .getElementById(caseSection)
         ?.scrollIntoView({ behavior: 'instant', block: 'start' });
@@ -128,12 +128,18 @@ export default function Page() {
                     }
                   >
                     <span className="nav-line" />
-                    <span>{section.label}</span>
+                    <span className="nav-full">{section.label}</span>
+                    <span className="nav-short">{section.short}</span>
                   </a>
                 ))}
               </nav>
             </div>
             <div className="sidebar-bottom">
+              <div className="sidebar-links" aria-label={t.contact}>
+                <a className="sidebar-link" href="#resume">
+                  {t.resume} <ArrowUpRight size={13} aria-hidden="true" />
+                </a>
+              </div>
               <LanguageSwitch />
             </div>
           </header>

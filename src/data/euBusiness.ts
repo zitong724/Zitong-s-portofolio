@@ -29,10 +29,10 @@ interface EuCaseSection {
 export const euSections: EuCaseSection[] = [
   {
     id: 'business-foundations',
-    label: 'Business & operating foundations',
-    title: 'Build the Business and Its Operating Foundations',
+    label: 'Business building & core processes',
+    title: 'Build the Business and Its Core Processes',
     intro:
-      'I partnered with sales leadership to establish how the European ads business worked across teams. Alongside building its operating foundations, I analyzed the business and team landscape to identify priorities and give the business a clearer direction.',
+      'I partnered with sales leadership to establish how the European ads business worked across teams. Alongside building its core operating processes, I analyzed the business and team landscape to identify priorities and give the business a clearer direction.',
     parts: [
       {
         title: 'Operating setup and cross-team collaboration',
@@ -176,9 +176,12 @@ export const euSections: EuCaseSection[] = [
             text: 'Worked with Sales on advertiser pitches, bringing product understanding and campaign recommendations into client conversations.',
           },
           {
-            title: 'Customize product solutions with engineers',
-            wide: true,
-            text: 'Combined ongoing performance analysis with engineering collaboration to address advertiser-specific delivery issues. When several gaming app clients saw delivery decline after an initial period, I compared impression data, advertiser-provided audience profiles, and addressable audience estimates across markets, suggesting delivery was stalling before the relevant audience had been fully reached. I brought the hypothesis to the engineering team, whose user-level analysis supported it, and helped drive algorithm improvements. I also worked with product and engineering teams on delivery issues affecting an automated advertising product for e-commerce clients.',
+            title: 'Analyze gaming campaign delivery with engineers',
+            text: 'Several gaming advertisers saw impressions drop sharply after their campaigns had been running for a while. I compared impression trends with player profiles supplied by advertisers and estimates of the audience available in each market. The numbers suggested that delivery was slowing even though many potential players had yet to see the ads. I took that hypothesis to Engineering; their user-level analysis supported it and informed changes to the ad delivery algorithm.',
+          },
+          {
+            title: 'Partner with product and engineering on e-commerce delivery',
+            text: 'Worked with product and engineering teams on delivery issues affecting an automated advertising product for e-commerce clients.',
           },
           {
             title: 'Support campaign execution and optimization',
@@ -193,3 +196,33 @@ export const euSections: EuCaseSection[] = [
     ],
   },
 ];
+
+
+export const euOverview = {
+  challenge:
+    'When I moved to London in 2018, TikTok’s European ads business was still being built locally. Cross-team processes were not yet in place, there was limited visibility into where revenue was actually coming from, and the product portfolio had clear gaps against competing platforms in Europe.',
+  role:
+    'Selected from headquarters for an expatriate assignment in London to help build TikTok’s European ads business from the ground up. I started in Client Solutions, partnering with sales leadership on business building and analysis, moved into regional Product Marketing in June 2019, and worked directly with advertisers on strategy and campaign delivery.',
+  findings: [
+    {
+      title: 'Revenue depended on a narrow base',
+      text: 'Revenue was concentrated among leading salespeople and clients whose demand required relatively limited selling effort, while the wider team’s commercial contribution was below expectations. Separating readily available advertiser demand from the Sales team’s impact changed how performance was reviewed.',
+    },
+    {
+      title: 'Market performance vs. attainable opportunity',
+      text: 'Comparing revenue contribution across European markets with targetable opportunity revealed gaps between current performance and what each market could realistically address. This became the basis for regional priorities, targets and performance reviews.',
+    },
+    {
+      title: 'A product portfolio without clear differentiation',
+      text: 'Compared with competing platforms in Europe, our advertising portfolio had substantial parity gaps and no clear differentiated value proposition. Sales pitches were also not focused on the products that performed best, so both differentiation and pitch focus needed to change.',
+    },
+    {
+      title: 'Delivery stalled before the audience was reached',
+      text: 'Several gaming advertisers saw impressions drop sharply after running for a while. Comparing impression trends with advertiser-supplied player profiles and audience estimates suggested delivery was slowing even though many potential players had not yet seen the ads; Engineering’s user-level analysis confirmed the hypothesis and informed changes to the delivery algorithm.',
+    },
+  ],
+  impact:
+    'Established cross-team collaboration models, SOPs and operating cadences for the European ads business; turned revenue targets into market- and sales-level goals, metrics and review dashboards; supported launches across Germany, France, Spain, Italy and the Nordics, including auction ads in DACH; built a product knowledge hub and sales enablement that reached 1,000+ unique readers and 7,000+ document visits and was later adopted by teams globally; and helped Engineering improve delivery for gaming advertisers.',
+  reflection:
+    'Business building, product marketing, and account management informed one another: analysis clarified priorities, product work supported regional adoption, and advertiser delivery kept both grounded in practical needs.',
+};

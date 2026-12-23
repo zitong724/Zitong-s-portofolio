@@ -1,5 +1,5 @@
 /* Document-style reading flow: chapter (accent) > section (ink) > point (blue) > body (muted) */
-.eu-detail { max-width: 980px; --hero-blue: #0c4099; }
+.eu-detail { --hero-blue: #0c4099; }
 .eu-detail .detail-header { border-bottom: none; }
 .detail-header .eu-detail-meta { margin-top: 0; margin-bottom: 13px; font-size: 10px; letter-spacing: .09em; color: var(--accent); }
 
@@ -56,4 +56,27 @@
   .eu-group h3 { font-size: 15px; }
   .eu-points { gap: 19px; }
   .eu-related-case { padding: 14px 16px; }
+}
+
+/* Six-part case structure: overview, detailed actions, then impact and reflection */
+.detail-content.eu-overview { max-width: 980px; }
+.eu-overview .eu-findings { display: grid; gap: 16px; margin-top: 18px; max-width: 780px; }
+.eu-finding { padding: 18px 22px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); box-shadow: 0 2px 12px #29241a0a; transition: border-color .25s, box-shadow .25s; }
+.eu-finding:hover { border-color: #cdc6bc; box-shadow: 0 6px 22px #29241a12; }
+.eu-finding-head { display: flex; align-items: center; gap: 11px; }
+.eu-finding-icon { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; flex-shrink: 0; border-radius: 50%; background: var(--tint); color: var(--hero-blue); }
+.eu-finding h3 { font-size: 14px; font-weight: 600; line-height: 1.6; color: var(--hero-blue); }
+.eu-finding p { margin-top: 8px; padding-left: 39px; font-size: 13px; line-height: 1.85; color: var(--muted); }
+.eu-work { max-width: 980px; margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); scroll-margin-top: 72px; }
+.eu-work > h2 { font-size: 16px; font-weight: 600; color: var(--ink); line-height: 1.5; }
+.eu-work .eu-case-nav { margin-top: 14px; }
+.eu-work .eu-phases { margin-top: 40px; }
+.eu-outcome { max-width: 980px; }
+.eu-outcome > section:first-child { margin-top: 30px; }
+.eu-phase { scroll-margin-top: 110px; }
+@media (max-width: 760px) {
+  .eu-phase { scroll-margin-top: 20px; }
+  .eu-work .eu-phases { margin-top: 30px; }
+  .eu-finding { padding: 15px 16px; }
+  .eu-finding p { padding-left: 0; }
 }

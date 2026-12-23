@@ -2,8 +2,9 @@ import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
 import { getProjectImage } from '@/data/projectImages';
 import { ProjectHero } from './ProjectHero';
+import { DetailToc, type TocItem } from './DetailToc';
 import { useLanguage } from '@/i18n/LanguageContext';
-import { ArrowLeft, ArrowRight, ArrowUpRight, ChevronDown, Printer } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, ChevronDown, Printer, Quote } from 'lucide-react';
 import { useId, useState } from 'react';
 import type { experiences as ExperienceData } from '@/data/portfolio';
 
@@ -15,18 +16,6 @@ export function Tags({ items }: { items: string[] }) {
         <li key={tag}>{tag}</li>
       ))}
     </ul>
-  );
-}
-
-function HighlightedText({ text }: { text: string }) {
-  return (
-    <>
-      {text.split(/(\*\*[^*]+\*\*)/g).map((part, index) =>
-        part.startsWith('**') && part.endsWith('**')
-          ? <span className="keyword" key={index}>{part.slice(2, -2)}</span>
-          : part,
-      )}
-    </>
   );
 }
 
@@ -46,14 +35,15 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
   const detailsId = useId();
   const related = (item.projectSlugs ?? [])
     .map(slug => projects.find(project => project.slug === slug))
-    .filter((project): project is Project => Boolean(project));
+    .filter((project): project is Project => project !== undefined && !project.placeholder);
+  const hasDetails = item.highlights.length > 0 || related.length > 0;
   return (
     <article className={`experience-row${expanded ? ' is-expanded' : ''}`}>
       <p className="period">{item.period}</p>
       <div className="experience-body">
         <div className="experience-heading">
           <h3>{item.company}</h3>
-          {item.highlights.length > 0 && (
+          {hasDetails && (
             <button className="disclosure-button" type="button" aria-expanded={expanded} aria-controls={detailsId} onClick={() => setExpanded(value => !value)}>
               {expanded ? t.hideDetails : t.viewDetails}<ChevronDown size={15} aria-hidden="true" />
             </button>
@@ -61,27 +51,30 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
         </div>
         <p className="job-role">{item.role}<span className="role-divider" aria-hidden="true">|</span><span className="inline-location">{item.location}</span></p>
         <p className="row-copy">{item.description}</p>
+        <p className="experience-achievement">{item.achievement}</p>
         {item.clients.length > 0 && (
           <p className="experience-clients">
             <span className="experience-clients-label">{t.clientsLabel}</span>
             {item.clients.join(' · ')}
           </p>
         )}
-        {related.length > 0 && (
-          <div className="experience-projects">
-            <span className="experience-projects-label">{t.relatedProjects}</span>
-            <div className="experience-projects-links">
-              {related.map(project => (
-                <a className="experience-project-link" key={project.slug} href={`#project/${project.slug}`}>
-                  {project.title}<ArrowUpRight size={13} aria-hidden="true" />
-                </a>
-              ))}
-            </div>
-          </div>
-        )}
-        {item.highlights.length > 0 && (
+        {hasDetails && (
           <div id={detailsId} hidden={!expanded} className="experience-details">
-            <ul className="experience-highlights">{item.highlights.map(text => <li key={text}>{text}</li>)}</ul>
+            {item.highlights.length > 0 && (
+              <ul className="experience-highlights">{item.highlights.map(text => <li key={text}>{text}</li>)}</ul>
+            )}
+            {related.length > 0 && (
+              <div className="experience-projects">
+                <span className="experience-projects-label">{t.relatedProjects}</span>
+                <div className="experience-projects-links">
+                  {related.map(project => (
+                    <a className="experience-project-link" key={project.slug} href={`#project/${project.slug}`}>
+                      {project.title}<ArrowUpRight size={13} aria-hidden="true" />
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         )}
       </div>
@@ -91,27 +84,20 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
 
 export function HomeContent() {
   const { language, t, content: { profile, projects, experiences, education } } = useLanguage();
-  const [aboutExpanded, setAboutExpanded] = useState(false);
-  const aboutId = useId();
+  const visibleProjects = projects.filter(item => !item.placeholder);
   return (
     <>
-      <section id="about" className="content-section">
+      <section id="about" className="content-section about-section">
         <div className="section-heading">
           <span>01</span>
           <h2>{t.about}</h2>
           <span className="heading-rule" />
         </div>
-        <p className="intro-paragraph">{profile.intro}</p>
-        <div className="about-copy" id={aboutId} hidden={!aboutExpanded}>
-          <div className="about-panel">
-            {profile.aboutStatement.map(text => (
-              <p key={text}><HighlightedText text={text} /></p>
-            ))}
-          </div>
+        <div className="about-paragraphs">
+          {profile.about.map(text => (
+            <p className="intro-paragraph" key={text}>{text}</p>
+          ))}
         </div>
-        <button className="disclosure-button about-disclosure" type="button" aria-expanded={aboutExpanded} aria-controls={aboutId} onClick={() => setAboutExpanded(value => !value)}>
-          {aboutExpanded ? t.readLess : t.readMore}<ChevronDown size={15} aria-hidden="true" />
-        </button>
       </section>
       <section id="experience" className="content-section">
         <div className="section-heading">
@@ -142,7 +128,7 @@ export function HomeContent() {
           <span className="heading-rule" />
         </div>
         <div className="project-list">
-          {projects.map((item, index) => {
+          {visibleProjects.map((item, index) => {
             const image = getProjectImage(item.slug, language);
             return (
             <a
@@ -208,65 +194,91 @@ export function ProjectDetail({ project }: { project: Project }) {
   const image = getProjectImage(project.slug, language);
   const parent = projects.find(item => item.slug === project.parentSlug);
   const nextSlug = getNextProjectSlug(project.slug);
+  const tocItems: TocItem[] = [
+    { id: 'challenge', label: t.context },
+    { id: 'role', label: t.myRole },
+    ...(project.discovery ? [{ id: 'discovery', label: t.discovery }] : []),
+    { id: 'actions', label: t.actions },
+    { id: 'impact', label: t.outcomes },
+    { id: 'reflection', label: t.learned },
+  ];
   return (
     <main className="detail-layout" id="main-content" tabIndex={-1}>
-      <a
-        className="text-link back-link"
-        href={parent ? `#project/${parent.slug}` : '#projects'}
-      >
-        <ArrowLeft size={17} />{' '}
-        {parent ? t.backEu : t.backProjects}
-      </a>
-      <ProjectHero project={project} />
-      <header className={`detail-header${image ? ' has-project-image' : ''}`}>
-        <div className="detail-meta project-detail-meta">
-          <span>{t.rolePeriod}: {project.period}</span>
-        </div>
-        <h1 className={image?.hasTitle ? 'visually-hidden' : undefined}>{project.title}</h1>
-        <p className="detail-lead">{project.summary}</p>
-      </header>
-      <div className="detail-content">
-        <section>
-          <h2>{t.context}</h2>
-          <p>{project.context}</p>
-        </section>
-        <section>
-          <h2>{t.myRole}</h2>
-          <p>{project.responsibility}</p>
-        </section>
-        <section>
-          <h2>{t.actions}</h2>
-          <div className="detail-points">
-            {project.actions.map(item => (
-              <article className="detail-point" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.description}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-        <section>
-          <h2>{t.outcomes}</h2>
-          <ProjectMetrics items={project.metrics} />
-          <p>{project.outcome}</p>
-        </section>
-        <section>
-          <h2>{t.learned}</h2>
-          <p>{project.takeaway}</p>
-        </section>
-      </div>
-      <nav className="detail-bottom" aria-label={t.moreProjects}>
-        <a className="text-link" href="#projects">
-          <ArrowLeft size={16} /> {t.allProjects}
-        </a>
+      <DetailToc items={tocItems} hashPrefix={`#project/${project.slug}`} />
+      <div className="detail-body">
         <a
-          className="text-link"
-          href={`#project/${parent?.slug ?? nextSlug}`}
+          className="text-link back-link"
+          href={parent ? `#project/${parent.slug}` : '#projects'}
         >
-          {parent ? t.exploreEu : t.nextCase}{' '}
-          <ArrowRight size={16} />
+          <ArrowLeft size={17} />{' '}
+          {parent ? t.backEu : t.backProjects}
         </a>
-      </nav>
+        <ProjectHero project={project} />
+        <header className={`detail-header${image ? ' has-project-image' : ''}`}>
+          <div className="detail-meta project-detail-meta">
+            <span className="detail-meta-item"><Calendar size={12} aria-hidden="true" /> {t.rolePeriod}: {project.period}</span>
+          </div>
+          <h1 className={image?.hasTitle ? 'visually-hidden' : undefined}>{project.title}</h1>
+          <div className="detail-overview">
+            <h2 className="detail-overview-title"><Briefcase size={14} aria-hidden="true" /> {t.overviewLabel}</h2>
+            <p className="detail-overview-copy">{project.summary}</p>
+          </div>
+        </header>
+        <div className="detail-content">
+          <section id="challenge">
+            <h2>{t.context}</h2>
+            <p>{project.context}</p>
+          </section>
+          <section id="role">
+            <h2>{t.myRole}</h2>
+            <p>{project.responsibility}</p>
+          </section>
+          {project.discovery && (
+            <section id="discovery">
+              <h2>{t.discovery}</h2>
+              <p>{project.discovery}</p>
+            </section>
+          )}
+          <section id="actions">
+            <h2>{t.actions}</h2>
+            <div className="detail-points">
+              {project.actions.map((item, index) => (
+                <article className="detail-point" key={item.title}>
+                  <span className="detail-point-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                  <div className="detail-point-body">
+                    <h3>{item.title}</h3>
+                    <p>{item.description}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+          <section id="impact">
+            <h2>{t.outcomes}</h2>
+            <ProjectMetrics items={project.metrics} />
+            <p>{project.outcome}</p>
+          </section>
+          <section id="reflection">
+            <h2>{t.learned}</h2>
+            <div className="detail-reflection">
+              <Quote size={22} aria-hidden="true" />
+              <p>{project.takeaway}</p>
+            </div>
+          </section>
+        </div>
+        <nav className="detail-bottom" aria-label={t.moreProjects}>
+          <a className="text-link" href="#projects">
+            <ArrowLeft size={16} /> {t.allProjects}
+          </a>
+          <a
+            className="text-link"
+            href={`#project/${parent?.slug ?? nextSlug}`}
+          >
+            {parent ? t.exploreEu : t.nextCase}{' '}
+            <ArrowRight size={16} />
+          </a>
+        </nav>
+      </div>
     </main>
   );
 }
@@ -311,6 +323,7 @@ export function ResumeView() {
             <p className="job-role">{item.role}</p>
             <p className="job-location">{item.location}</p>
             <p>{item.description}</p>
+            <p className="resume-achievement">{item.achievement}</p>
             {item.clients.length > 0 && (
               <p className="resume-clients">
                 <span>{t.clientsLabel}</span>
@@ -335,6 +348,7 @@ export function ResumeView() {
             <p className="job-role">{item.role}</p>
             <p className="job-location">{item.location}</p>
             <p>{item.description}</p>
+            <p className="resume-achievement">{item.achievement}</p>
             {item.clients.length > 0 && (
               <p className="resume-clients">
                 <span>{t.clientsLabel}</span>

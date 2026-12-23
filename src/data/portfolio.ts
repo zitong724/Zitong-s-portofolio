@@ -1,19 +1,15 @@
-const roleLines = ['Client Solutions', 'Product Marketing and Operations'];
+const roleLines = ['Product Marketing & Strategy', 'Client Solutions & Operations'];
 
 export const profile = {
   name: 'Zitong Wang',
   role: roleLines.join(' · '),
   roleLines,
   intro:
-    'I am an advertising and product professional with 10+ years of experience across Starcom, Mindshare, and ByteDance, including TikTok Ads in Europe and APAC. I work closely with advertisers to understand their businesses and turn those insights into campaign strategies, product marketing, and operating solutions.',
-  aboutStatement: [
-    'My work **starts with the advertiser’s business**, using client conversations and industry research to understand business models, product mix, and operating constraints; **connects strategy with execution**, translating insights into **campaign strategy and optimization**, **budget planning and forecasting**, **product positioning**, **go-to-market planning**, and education that teams can actually use; and **builds practices that scale**, turning effective solutions into shared tools and reusable processes through cross-functional collaboration.',
-    'My experience spans **advertiser research and account management**, **product marketing**, **client education and merchant enablement**, and **product operations and process design**, from performance advertising in Europe to go-to-market planning in APAC, and more recently merchant outreach, education, and customer service tools in e-commerce and local services.',
-  ],
+    'I’ve spent more than a decade working in advertising, e-commerce and local services at Mindshare, Starcom and ByteDance. At TikTok, I worked with advertisers across Europe and Asia Pacific.',
   about: [
-    'My experience spans campaign strategy and optimization, budget planning, client education, product marketing, and product operations. I enjoy connecting client conversations and industry research with practical decisions about campaigns, products, and growth.',
-    'At TikTok, my work has ranged from account management and performance advertising in Europe to APAC advertiser research and go-to-market planning. More recently, I have focused on merchant outreach, education, and customer service tools in e-commerce and local services.',
-    'Before ByteDance, I planned cross-channel media campaigns at Starcom and Mindshare for local and global brands, using audience insights and performance data to inform media investments and support successful pitches.',
+    'I’ve spent more than a decade working in advertising, e-commerce and local services at Mindshare, Starcom and ByteDance. At TikTok, I worked with advertisers across Europe and Asia Pacific.',
+    'I like to understand how a business runs before recommending a campaign or a product. In Indonesia, for example, where a seller held stock could change where it made sense to advertise.',
+    'My work has ranged from launching performance ads in Germany to developing go-to-market plans across Asia Pacific and building tools and training for merchants.',
   ],
 };
 
@@ -24,6 +20,7 @@ export interface Experience {
   role: string;
   location: string;
   description: string;
+  achievement: string;
   highlights: string[];
   clients: string[];
   projectSlugs: string[];
@@ -37,10 +34,12 @@ export const experiences: Experience[] = [
     role: 'Product Operations',
     location: 'Beijing',
     description:
-      'Improving customer experience through merchant enablement, customer service, and product operations, building practical tools and scalable education.',
+      'Built customer support tools and developed training for merchants on order fulfillment.',
+    achievement:
+      'The training and account support contributed to a 20% drop in the merchant-fault refund rate; customer service handling time fell by 50% after the launch of live chat and a chatbot.',
     highlights: [
-      'Improved overall fulfillment performance through key account guidance and scalable education, including AI-assisted content and webinars; contributed to a 40% increase in tool adoption and a 20% reduction in the merchant-fault refund rate.',
-      'Built Customer Service IM and Chatbot from 0 to 1, improving feedback volume while reducing manpower requirements; delivered CSAT +20 ppt, handling time −50%, and chatbot containment rate: 50 ppt.',
+      'Improved overall fulfillment performance through key account guidance and training programs for merchants across markets, including AI-assisted content and webinars; contributed to a 40% increase in tool adoption and a 20% reduction in the merchant-fault refund rate.',
+      'Built a live chat system for customer support and a chatbot, increasing the volume of customer feedback while reducing the need for manual support; delivered CSAT +20 ppt, handling time −50%, chatbot containment rate 50 ppt.',
     ],
     clients: [] as string[],
     projectSlugs: ['customer-service-im-chatbot', 'merchant-education-enablement'],
@@ -52,11 +51,13 @@ export const experiences: Experience[] = [
     role: 'APAC Product Marketing Lead',
     location: 'Beijing',
     description:
-      'Connecting advertiser research, campaign strategy, product marketing, and go-to-market planning across APAC.',
+      'Led product marketing for TikTok Ads’ small and medium-sized advertisers in Asia Pacific.',
+    achievement:
+      'Worked with Sales to understand how advertisers ran their businesses, then turned those findings into industry playbooks, regional launch plans and product recommendations.',
     highlights: [
-      'Partnered with Sales on advertiser interviews across several industries, using business insights to identify relevant advertising solutions.',
-      'Tailored campaign and creative strategies to advertisers’ product mix, promotional calendars, and operating constraints.',
-      'Developed go-to-market and customer feedback practices, working across functions to inform product improvements.',
+      'Partnered with Sales to interview advertisers about their business models and the barriers they faced when using advertising products.',
+      'Developed campaign recommendations based on sellers’ inventory, warehouse coverage and promotional calendars.',
+      'Worked with Product and Engineering to investigate why some automated e-commerce campaigns struggled to spend their budgets.',
     ],
     clients: [] as string[],
     projectSlugs: ['apac-inbound-voc', 'voc-system'],
@@ -68,10 +69,11 @@ export const experiences: Experience[] = [
     role: 'Merchant Tool Product Operations Lead',
     location: 'Shanghai',
     description:
-      'Improving merchant outreach tools and seller education platforms across global markets.',
+      'Improved the tools regional teams used to create and distribute merchant communications.',
+    achievement: 'Launched Seller Academy platforms across multiple markets.',
     highlights: [
-      'Improved merchant outreach preparation and helped teams adopt consistent working practices across markets.',
-      'Launched and optimized Seller Academy platforms to improve the education experience and reach more merchants.',
+      'Simplified how regional teams prepared and distributed merchant communications, reducing repetitive editing work.',
+      'Supported Seller Academy operations and improvements so merchants could find and use practical guidance in their everyday work.',
     ],
     clients: [] as string[],
     projectSlugs: ['seller-academy-platforms', 'seller-outreach-system'],
@@ -83,12 +85,14 @@ export const experiences: Experience[] = [
     role: 'Client Solutions Manager → Product Marketing Manager',
     location: 'London',
     description:
-      'Expatriated to Europe to build local teams and businesses, supporting advertisers across European markets through client solutions, campaign optimization, product marketing, and education.',
+      'Selected from headquarters for an expatriate assignment in London to help build TikTok’s European advertising business from the ground up, moving from client solutions into product marketing. I worked with gaming and e-commerce advertisers on campaign performance.',
+    achievement:
+      'Helped launch performance ads in Germany and developed planning tools and training for regional teams.',
     highlights: [
-      'Worked with advertisers across a range of industries on media planning, pitches, and campaign execution.',
-      'Partnered with Sales on the performance advertising launch in Germany through advertiser pitches, campaign optimization, and education.',
-      'Developed educational resources and training to support product understanding and adoption.',
-      'Helped establish business operations and cross-functional collaboration. Built Excel planning and reporting MVPs, then partnered with engineers on scalable tools.',
+      'Partnered with Sales on advertiser pitches and campaign optimization for gaming and e-commerce clients.',
+      'Built an Excel prototype for budget planning and reporting, then worked with engineers to turn it into scalable planning tools.',
+      'Created product training and business planning resources for regional teams, including sales enablement on advertising products.',
+      'Helped set up day-to-day business operations and cross-functional ways of working as the European team grew.',
     ],
     clients: [] as string[],
     projectSlugs: ['eu-business-zero-to-one', 'product-marketing-eu', 'budget-planning-tools'],
@@ -98,10 +102,11 @@ export const experiences: Experience[] = [
     company: 'Starcom',
     role: 'Media Strategy Manager',
     location: 'Beijing',
-    description:
-      'Led media strategy and cross-channel campaign planning for local and global brands, using audience insights and performance data to guide media investments and commercial goals.',
+    description: 'Led cross-channel media strategy for BMW China.',
+    achievement:
+      'Used audience research and campaign performance data to recommend budget allocation and channel mix.',
     highlights: [],
-    clients: ['BMW China'],
+    clients: [] as string[],
     projectSlugs: [],
   },
   {
@@ -110,9 +115,10 @@ export const experiences: Experience[] = [
     role: 'Media Strategy Specialist',
     location: 'Beijing',
     description:
-      'Led media planning and cross-channel campaign execution, connecting audience research and performance analysis with advertisers’ business objectives.',
+      'Planned and executed cross-channel campaigns for Caterpillar, American Express, BP and Happy Valley.',
+    achievement: 'Analyzed audience behavior and campaign performance to guide media recommendations.',
     highlights: [],
-    clients: ['Happy Valley', 'Caterpillar', 'BP', 'Amex'],
+    clients: [] as string[],
     projectSlugs: [],
   },
 ];
@@ -148,22 +154,24 @@ export interface Project {
   tags: string[];
   context: string;
   responsibility: string;
+  discovery?: string;
   actions: { title: string; description: string }[];
   outcome: string;
   takeaway: string;
   metrics?: { label: string; value: string }[];
   parentSlug?: string;
   projectSlugs?: string[];
+  placeholder?: boolean;
 }
 
-export const projects: Project[] = [
+const projectEntries: Project[] = [
   {
     slug: 'eu-business-zero-to-one',
     title: 'Building the EU Ads Business from 0 to 1',
     category: 'Business Building · Product Marketing · Key Accounts',
     period: '2018.06 — 2022.03',
     summary:
-      'Helped build the European ads business through establishing business operating foundations, in-depth analysis of business data, driving product localization and market promotion, and partnering with Sales on key account pitches and performance optimization.',
+      'Helped build TikTok’s European advertising business from the ground up, working across business operations, product marketing and key account management.',
     tags: [
       'Business Operations',
       'Business Analysis',
@@ -171,12 +179,12 @@ export const projects: Project[] = [
       'Key Account Management',
     ],
     context:
-      'The early European ads business needed operating foundations, a clear view of its commercial position, and coordinated product and advertiser-facing work.',
+      'When I moved to London in 2018, TikTok’s European ads business was still being built locally. Cross-team processes were not yet in place, there was limited visibility into where revenue was actually coming from, and the product portfolio had clear gaps against competing platforms in Europe.',
     responsibility:
-      'Partnered with sales leadership on business building and analysis, moved into regional Product Marketing in June 2019, and worked directly with advertisers on strategy and campaign delivery.',
+      'Selected from headquarters for an expatriate assignment in London to help build TikTok’s European ads business from the ground up. I started in Client Solutions, partnering with sales leadership on business building and analysis, moved into regional Product Marketing in June 2019, and worked directly with advertisers on strategy and campaign delivery.',
     actions: [
       {
-        title: 'Build the business and its operating foundations',
+        title: 'Build the business and its core processes',
         description:
           'Onboarded key cross-functional contacts, established collaboration SOPs and meeting rhythms, and analyzed products, sales contribution, and market opportunity. Translated revenue targets into goals and built business metrics, reviews, and dashboards.',
       },
@@ -192,7 +200,7 @@ export const projects: Project[] = [
       },
     ],
     outcome:
-      'Established operating foundations and a clearer basis for business planning, supported regional product launches and adoption, and connected advertiser strategy with campaign delivery.',
+      'Established cross-team collaboration models, SOPs and operating cadences for the European ads business; turned revenue targets into market- and sales-level goals, metrics and review dashboards; supported launches across Germany, France, Spain, Italy and the Nordics, including auction ads in DACH; built a product knowledge hub and sales enablement that reached 1,000+ unique readers and 7,000+ document visits and was later adopted by teams globally; and helped Engineering improve delivery for gaming advertisers.',
     takeaway:
       'Business building, product marketing, and account management informed one another: analysis clarified priorities, product work supported regional adoption, and advertiser delivery kept both grounded in practical needs.',
   },
@@ -202,7 +210,7 @@ export const projects: Project[] = [
     category: 'Product Marketing · Germany Launch',
     period: '2020.01 — 2020.08',
     summary:
-      'Led the go-to-market launch of performance ads in Germany, from compliance alignment and resource planning to alpha onboarding and daily optimization.',
+      'I worked with Sales to estimate advertiser demand in Germany and used those estimates to make the case for engineering resources. While Product and Legal worked through local requirements, I partnered with the German sales lead to prepare the first group of advertisers for launch.',
     tags: [
       'Go-to-Market',
       'Compliance',
@@ -214,6 +222,8 @@ export const projects: Project[] = [
       'Launching performance ads in Germany required meeting local compliance requirements, securing development resources, and preparing selected advertisers ahead of launch.',
     responsibility:
       'Led the Germany launch end to end: coordinated compliance and resource alignment, built the launch plan with the DE sales head, and ran the alpha launch with daily monitoring and optimization.',
+    discovery:
+      'Collecting advertisers’ estimated spend with EU and regional sales teams showed enough demand in Germany to make the case for a higher launch priority and more development resources. As the alpha launch ran, daily market- and account-level data showed where objectives, bidding, budgets, creative quality and measurement needed clearer guidance.',
     actions: [
       {
         title: 'Align compliance and secure development resources',
@@ -340,33 +350,30 @@ export const projects: Project[] = [
     category: 'Advertiser Research · Product Marketing',
     period: '2023.10 — 2025.06',
     summary:
-      'Connected advertiser research with tailored campaign strategies, go-to-market planning, and product feedback across APAC.',
+      'Researched how small e-commerce sellers in Southeast Asia run their businesses, then turned the findings into advertising guidance and a cross-team product feature.',
     tags: ['Advertiser Research', 'GTM', 'Voice of Customer'],
     context:
-      'Advertisers across industries had different business models and advertising needs. Regional product marketing required an understanding of those differences.',
+      'While researching small e-commerce businesses in Southeast Asia, I found that some sellers paused advertising even when campaigns generated orders. They were worried about keeping up with demand, which raised a question for both advertising guidance and product design: what made them hold back?',
     responsibility:
-      'Led regional product marketing, partnered with Sales on advertiser research, and worked across functions to connect customer insights with campaigns and products.',
+      'I conducted the research and turned the findings into a playbook showing sellers how to adjust campaign pacing and geographic targeting based on stock levels and warehouse locations. I also worked with other teams to launch a feature that let sellers transfer settled TikTok Shop earnings to their ad accounts — the research and playbook were my contribution, while the funding feature was a cross-team effort.',
+    discovery:
+      'The reasons came down to how their businesses operated. Some Indonesian fashion sellers stocked different items in different warehouses, so a surge in orders from one region could make on-time delivery difficult; others needed cash to replenish stock. Advertising advice only works when it fits where stock sits, how fast it can move, and when cash is available.',
     actions: [
       {
-        title: 'Understand advertiser businesses',
+        title: 'Turn inventory and cash-flow findings into an advertiser playbook',
         description:
-          'Conducted advertiser research with Sales to understand business models and identify relevant advertising solutions.',
+          'Showed sellers how to adjust campaign pacing and geographic targeting based on stock levels and warehouse locations, instead of recommending the same approach to every advertiser.',
       },
       {
-        title: 'Tailor campaign and creative strategy',
+        title: 'Launch an earnings-transfer feature with other teams',
         description:
-          'Aligned campaign approaches with advertisers’ product mix, promotional calendars, and operating constraints.',
-      },
-      {
-        title: 'Connect feedback with product planning',
-        description:
-          'Developed go-to-market and feedback practices to inform product improvements and support regional adoption.',
+          'Worked with other teams on a feature that let sellers transfer settled TikTok Shop earnings to their ad accounts, addressing the cash constraint surfaced in the research.',
       },
     ],
     outcome:
-      'Helped translate customer insights into campaign recommendations, product feedback, and regional go-to-market plans.',
+      'Translated inventory, warehousing and cash-flow conditions into practical advertising guidance, and contributed to a cross-team feature that gave sellers more flexibility to fund campaigns.',
     takeaway:
-      'Advertiser research informed both client campaign decisions and product marketing priorities.',
+      'Advertising advice only works when it fits how the seller’s business actually runs — where stock sits, how fast it can move, and when cash is available.',
   },
   {
     slug: 'voc-system',
@@ -382,32 +389,33 @@ export const projects: Project[] = [
     ],
     outcome: 'Placeholder — details to be added.',
     takeaway: 'Placeholder — details to be added.',
+    placeholder: true,
   },
   {
     "slug": "customer-service-im-chatbot",
-    "title": "Building the Customer Service IM & Chatbot from 0 to 1",
+    "title": "Building Customer Service Live Chat and a Chatbot",
     "category": "Local Services · Customer Service",
     "period": "2025.06 — Present",
-    "summary": "Built Customer Service IM and Chatbot from 0 to 1, increasing feedback volume while reducing manpower needs and improving customer satisfaction and handling efficiency.",
+    "summary": "Built a live chat system for customer support and a chatbot, increasing the volume of customer feedback while reducing the need for manual support and improving satisfaction and handling efficiency.",
     "tags": [
       "Customer Service IM",
       "Chatbot",
       "Service Operations"
     ],
-    "context": "Merchant support needed service capabilities that could improve feedback volume while reducing manpower requirements.",
-    "responsibility": "Led the 0-to-1 build of Customer Service IM and Chatbot to improve the merchant support experience and service efficiency.",
+    "context": "Merchant support needed a way to handle more customer feedback without adding manual headcount, while keeping service quality consistent.",
+    "responsibility": "Led the rollout plan with Product and the BPO support team on product readiness and support readiness, and contributed to building the live chat and chatbot capabilities for merchant support.",
     "actions": [
       {
-        "title": "Build Customer Service IM from 0 to 1",
-        "description": "Built instant messaging capabilities for customer service to support merchant feedback and service delivery."
+        "title": "Build a live chat system for customer support",
+        "description": "Built instant messaging for customer support so merchants could reach service agents directly and feedback could be tracked through one channel."
       },
       {
-        "title": "Build Chatbot capabilities from 0 to 1",
-        "description": "Built Chatbot capabilities to support self-service resolution and reduce manpower requirements."
+        "title": "Add self-service chatbot capabilities",
+        "description": "Built a chatbot for common questions to resolve them before they reached an agent, reducing the need for manual support."
       },
       {
         "title": "Improve service quality and efficiency",
-        "description": "Connected the new service capabilities with improvements in customer satisfaction, handling time, and feedback volume."
+        "description": "Connected the new service channels with customer satisfaction, handling time and customer feedback volume."
       }
     ],
     "metrics": [
@@ -424,15 +432,15 @@ export const projects: Project[] = [
         "value": "50 ppt"
       }
     ],
-    "outcome": "Improved feedback volume while reducing manpower requirements. Delivered a 20-percentage-point increase in CSAT and a 50% reduction in handling time; chatbot containment rate: 50 ppt.",
-    "takeaway": "Customer Service IM and Chatbot combined human support and self-service capabilities to improve service quality and efficiency."
+    "outcome": "Increased the volume of customer feedback while reducing the need for manual support. Delivered a 20-percentage-point increase in CSAT and a 50% reduction in handling time; chatbot containment rate: 50 ppt.",
+    "takeaway": "Live chat and the chatbot combined human support with self-service to improve service quality and efficiency."
   },
   {
     "slug": "merchant-education-enablement",
     "title": "Scaling Seller Fulfillment Education in Indonesia",
     "category": "Local Services · Merchant Education",
     "period": "2025.06 — Present",
-    "summary": "Improved overall merchant fulfillment performance through key account guidance and scalable education, including AI-assisted content and webinars.",
+    "summary": "Improved overall merchant fulfillment performance through key account guidance and training programs for merchants across markets, including AI-assisted content and webinars.",
     "tags": [
       "Merchant Enablement",
       "AI-assisted Content",
@@ -451,7 +459,7 @@ export const projects: Project[] = [
       },
       {
         "title": "Reach more merchants through webinars",
-        "description": "Delivered webinars as part of scalable education, extending guidance beyond individual accounts."
+        "description": "Delivered webinars as part of training that extended guidance beyond individual accounts."
       }
     ],
     "metrics": [
@@ -465,7 +473,7 @@ export const projects: Project[] = [
       }
     ],
     "outcome": "Improved overall fulfillment performance and contributed to a 40% increase in tool adoption and a 20% reduction in the merchant-fault refund rate.",
-    "takeaway": "Direct key account guidance and scalable education supported tool adoption and better fulfillment performance together."
+    "takeaway": "Direct key account guidance and wider merchant training supported tool adoption and better fulfillment performance together."
   },
   {
     slug: 'ai-ops-workflow-migration',
@@ -484,6 +492,8 @@ export const projects: Project[] = [
       'As task volume and scenario complexity grew, an operations team faced manual case-by-case judgment, waiting time, reliance on individual experience, fragmented information across tools, and uneven use of available capabilities. Product and engineering teams were building model management, evaluation tools, and Agents; the need was to connect those capabilities to real operational tasks.',
     responsibility:
       'Led workflow discovery and translated business needs into product operations requirements — scenario prioritization, inputs and outputs, acceptance criteria, module connections, and human–AI division of labour. My contribution focused on requirements understanding, operations design, and adoption; product and engineering teams built the underlying capabilities.',
+    discovery:
+      'Mapping end-to-end tasks showed that some steps were standardized enough for AI, while others first needed more complete information, more stable inputs or clearer business standards. Prioritizing by frequency, repeatability and verifiability pointed to the most suitable pilot scenarios.',
     actions: [
       {
         title: 'Discover workflows and prioritize opportunities',
@@ -502,12 +512,29 @@ export const projects: Project[] = [
       },
     ],
     outcome:
-      'Completed workflow discovery and opportunity identification, and produced an AI product operations and workflow migration plan aimed at improving operational efficiency and output capacity while retaining human review and case feedback. Quantified gains are to be added once validated against real task baselines.',
+      'Completed workflow discovery and opportunity identification, and produced an AI product operations and workflow migration plan covering task design, human review checkpoints, rollout enablement and ongoing evaluation. Solution design completed; performance validation pending.',
     takeaway:
       'AI workflow migration is as much an operations design challenge as a technology one: value comes from connecting real tasks, clear standards, human checkpoints, and a feedback loop that keeps improving the workflow.',
   },
-
 ];
+
+// Homepage reading order: Germany launch, APAC advertiser research and the EU overview first.
+const projectOrder = [
+  'product-marketing-eu',
+  'apac-inbound-voc',
+  'eu-business-zero-to-one',
+  'budget-planning-tools',
+  'seller-academy-platforms',
+  'seller-outreach-system',
+  'customer-service-im-chatbot',
+  'merchant-education-enablement',
+  'ai-ops-workflow-migration',
+  'voc-system',
+];
+
+export const projects: Project[] = projectOrder.map(
+  slug => projectEntries.find(entry => entry.slug === slug)!,
+);
 
 export const approach = [
   {

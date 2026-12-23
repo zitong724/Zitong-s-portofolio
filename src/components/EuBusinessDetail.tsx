@@ -4,7 +4,8 @@ import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
 import { getProjectImage } from '@/data/projectImages';
 import { ProjectHero } from './ProjectHero';
-import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
+import { DetailToc, type TocItem } from './DetailToc';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, Lightbulb, Quote } from 'lucide-react';
 import type { euSections } from '@/data/euBusiness';
 import './euBusiness.css';
 
@@ -84,62 +85,124 @@ function Part({ part, germanyProject, germanyDescription, readGermany }: {
 }
 
 export function EuBusinessDetail({ project, activeSection }: { project: Project; activeSection?: string }) {
-  const { language, t, content: { euSections, projects } } = useLanguage();
+  const { language, t, content: { euSections, projects, euOverview } } = useLanguage();
   const germanyProject = projects.find(item => item.slug === 'product-marketing-eu')!;
   const image = getProjectImage(project.slug, language);
+  const tocItems: TocItem[] = [
+    { id: 'challenge', label: t.context },
+    { id: 'role', label: t.myRole },
+    { id: 'discovery', label: t.discovery },
+    {
+      id: 'actions',
+      label: t.actions,
+      children: euSections.map((section, index) => ({
+        id: section.id,
+        label: `0${index + 1} ${section.label}`,
+      })),
+    },
+    { id: 'impact', label: t.outcomes },
+    { id: 'reflection', label: t.learned },
+  ];
   return (
     <main className="detail-layout eu-detail" id="main-content" tabIndex={-1}>
+      <DetailToc items={tocItems} hashPrefix={`#project/${project.slug}`} />
+      <div className="detail-body">
       <a className="text-link back-link" href="#projects">
         <ArrowLeft size={17} /> {t.backProjects}
       </a>
       <ProjectHero project={project} />
       <header className="detail-header has-project-image">
         <div className="detail-meta eu-detail-meta">
-          <span>{t.rolePeriod}: {project.period}</span>
-          <span>{t.roleTransition}</span>
+          <span className="detail-meta-item"><Calendar size={12} aria-hidden="true" /> {t.rolePeriod}: {project.period}</span>
+          <span className="detail-meta-item"><span>{t.roleTransition.split(' → ')[0]}</span><ArrowRight size={12} aria-hidden="true" /><span>{t.roleTransition.split(' → ')[1]}</span></span>
         </div>
         <h1 className={image?.hasTitle ? 'visually-hidden' : undefined}>{project.title}</h1>
-        <p className="detail-lead">{project.summary}</p>
+        <div className="detail-overview">
+          <h2 className="detail-overview-title"><Briefcase size={14} aria-hidden="true" /> {t.overviewLabel}</h2>
+          <p className="detail-overview-copy">{project.summary}</p>
+        </div>
       </header>
 
-      <nav className="eu-case-nav" aria-label={t.insideCase}>
-        {euSections.map((section, index) => (
-          <Fragment key={section.id}>
-            {index > 0 && (
-              <span className="eu-nav-arrow" aria-hidden="true">
-                <ArrowRight size={15} />
-              </span>
-            )}
-            <a
-              href={`#project/${project.slug}/${section.id}`}
-              aria-current={activeSection === section.id ? 'location' : undefined}
-            >
-              <span className="eu-nav-number">0{index + 1}</span>
-              <span>{section.label}</span>
-            </a>
-          </Fragment>
-        ))}
-      </nav>
-
-      <div className="eu-phases">
-        {euSections.map((section, index) => (
-          <section className="eu-phase" id={section.id} key={section.id}>
-            <header className="eu-phase-header">
-              <span className="eu-phase-number">0{index + 1}</span>
-              <h2>{section.title}</h2>
-            </header>
-            <p className="eu-phase-intro">{section.intro}</p>
-            {section.parts.map(part => (
-              <Part
-                key={part.title}
-                part={part}
-                germanyProject={germanyProject}
-                germanyDescription={t.germanyDescription}
-                readGermany={t.readGermany}
-              />
+      <div className="detail-content eu-overview">
+        <section id="challenge">
+          <h2>{t.context}</h2>
+          <p>{euOverview.challenge}</p>
+        </section>
+        <section id="role">
+          <h2>{t.myRole}</h2>
+          <p>{euOverview.role}</p>
+        </section>
+        <section id="discovery">
+          <h2>{t.discovery}</h2>
+          <div className="eu-findings">
+            {euOverview.findings.map(item => (
+              <article className="eu-finding" key={item.title}>
+                <div className="eu-finding-head">
+                  <span className="eu-finding-icon" aria-hidden="true"><Lightbulb size={15} /></span>
+                  <h3>{item.title}</h3>
+                </div>
+                <p>{item.text}</p>
+              </article>
             ))}
-          </section>
-        ))}
+          </div>
+        </section>
+      </div>
+
+      <section className="eu-work" id="actions">
+        <h2>{t.actions}</h2>
+        <nav className="eu-case-nav" aria-label={t.insideCase}>
+          {euSections.map((section, index) => (
+            <Fragment key={section.id}>
+              {index > 0 && (
+                <span className="eu-nav-arrow" aria-hidden="true">
+                  <ArrowRight size={15} />
+                </span>
+              )}
+              <a
+                href={`#project/${project.slug}/${section.id}`}
+                aria-current={activeSection === section.id ? 'location' : undefined}
+              >
+                <span className="eu-nav-number">0{index + 1}</span>
+                <span>{section.label}</span>
+              </a>
+            </Fragment>
+          ))}
+        </nav>
+
+        <div className="eu-phases">
+          {euSections.map((section, index) => (
+            <section className="eu-phase" id={section.id} key={section.id}>
+              <header className="eu-phase-header">
+                <span className="eu-phase-number">0{index + 1}</span>
+                <h2>{section.title}</h2>
+              </header>
+              <p className="eu-phase-intro">{section.intro}</p>
+              {section.parts.map(part => (
+                <Part
+                  key={part.title}
+                  part={part}
+                  germanyProject={germanyProject}
+                  germanyDescription={t.germanyDescription}
+                  readGermany={t.readGermany}
+                />
+              ))}
+            </section>
+          ))}
+        </div>
+      </section>
+
+      <div className="detail-content eu-outcome">
+        <section id="impact">
+          <h2>{t.outcomes}</h2>
+          <p>{euOverview.impact}</p>
+        </section>
+        <section id="reflection">
+          <h2>{t.learned}</h2>
+          <div className="detail-reflection">
+            <Quote size={22} aria-hidden="true" />
+            <p>{euOverview.reflection}</p>
+          </div>
+        </section>
       </div>
 
       <nav className="detail-bottom" aria-label={t.moreProjects}>
@@ -150,6 +213,7 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
           {t.nextCase} <ArrowRight size={16} />
         </a>
       </nav>
+      </div>
     </main>
   );
 }
