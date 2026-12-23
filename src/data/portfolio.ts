@@ -179,9 +179,9 @@ const projectEntries: Project[] = [
       'Key Account Management',
     ],
     context:
-      'When I moved to London in 2018, TikTok’s European ads business was still being built locally. Cross-team processes were not yet in place, there was limited visibility into where revenue was actually coming from, and the product portfolio had clear gaps against competing platforms in Europe.',
+      'When I was sent to London in 2018, TikTok’s European ads business was still at a very early stage: a sales team still in the single digits, no client book of business established, several cross-team roles still unfilled, no internal or external collaboration processes in place, limited visibility into where revenue was actually coming from in each market, clear gaps in the product portfolio against competing platforms in Europe, and almost no market awareness of TikTok Ads at all.',
     responsibility:
-      'Selected from headquarters for an expatriate assignment in London to help build TikTok’s European ads business from the ground up. I started in Client Solutions, partnering with sales leadership on business building and analysis, moved into regional Product Marketing in June 2019, and worked directly with advertisers on strategy and campaign delivery.',
+      'Part of the local team that built TikTok’s European ads business from 0 to 1. I started in Client Solutions, where I built the team and operating mechanisms and partnered with sales leadership on business building and analysis, then moved into regional Product Marketing in June 2019 and worked directly with advertisers on strategy and campaign delivery.',
     actions: [
       {
         title: 'Build the business and its core processes',
