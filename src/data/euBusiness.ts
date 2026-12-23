@@ -205,18 +205,32 @@ export const euOverview = {
     'Part of the local team that built TikTok’s European ads business from 0 to 1. I started in Client Solutions, where I built the team and operating mechanisms and partnered with sales leadership on business building and analysis, then moved into regional Product Marketing in June 2019 and worked directly with advertisers on strategy and campaign delivery.',
   findings: [
     {
+      category: 'Ways of Working',
+      title: 'No shared collaboration or communication structure',
+      text: 'Roles between the sales team (including client solutions) and local functions such as legal, finance and sales operations were muddled, so collaboration was inefficient and information did not travel well. There was also no stable channel between the local European team and the product team at headquarters, which meant needs and feedback rarely moved in either direction.',
+    },
+    {
+      category: 'Team Scaling',
+      title: 'Fast hiring added repetitive work while revenue grew slowly',
+      text: 'The team hired quickly, but there was no systematic onboarding, no structured training content, and no real plan for managing new joiners. Product and business training relied on one or two people explaining things now and then, or on shadowing a more senior colleague. Everyone ended up repeating the same explanations, and new hires came away with very different amounts and quality of information.',
+    },
+    {
+      category: 'Revenue Structure',
       title: 'Revenue depended on a narrow base',
       text: 'Revenue was concentrated among leading salespeople and clients whose demand required relatively limited selling effort, while the wider team’s commercial contribution was below expectations. Separating readily available advertiser demand from the Sales team’s impact changed how performance was reviewed.',
     },
     {
-      title: 'Market performance vs. attainable opportunity',
-      text: 'Comparing revenue contribution across European markets with targetable opportunity revealed gaps between current performance and what each market could realistically address. This became the basis for regional priorities, targets and performance reviews.',
+      category: 'Market Opportunity',
+      title: 'Market performance sat below the opportunity available',
+      text: 'Comparing revenue contribution in each European market with the advertiser demand that could actually be reached showed that several markets were performing well below the room they had. That gap map then became the basis for regional priorities, sales targets and performance reviews.',
     },
     {
+      category: 'Product Portfolio',
       title: 'A product portfolio without clear differentiation',
       text: 'Compared with competing platforms in Europe, our advertising portfolio had substantial parity gaps and no clear differentiated value proposition. Sales pitches were also not focused on the products that performed best, so both differentiation and pitch focus needed to change.',
     },
     {
+      category: 'Delivery Performance',
       title: 'Delivery stalled before the audience was reached',
       text: 'Several gaming advertisers saw impressions drop sharply after running for a while. Comparing impression trends with advertiser-supplied player profiles and audience estimates suggested delivery was slowing even though many potential players had not yet seen the ads; Engineering’s user-level analysis confirmed the hypothesis and informed changes to the delivery algorithm.',
     },

@@ -63,7 +63,8 @@
 .eu-overview .eu-findings { display: grid; gap: 16px; margin-top: 18px; max-width: 780px; }
 .eu-finding { padding: 18px 22px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); box-shadow: 0 2px 12px #29241a0a; transition: border-color .25s, box-shadow .25s; }
 .eu-finding:hover { border-color: #cdc6bc; box-shadow: 0 6px 22px #29241a12; }
-.eu-finding-head { display: flex; align-items: center; gap: 11px; }
+.eu-finding-head { display: flex; align-items: center; gap: 11px; flex-wrap: wrap; }
+.eu-finding-cat { flex-shrink: 0; padding: 2px 8px; border-radius: 999px; border: 1px solid #d8d1c7; background: #faf8f4; color: var(--muted); font-size: 11px; font-weight: 600; line-height: 1.5; letter-spacing: .02em; white-space: nowrap; }
 .eu-finding-icon { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; flex-shrink: 0; border-radius: 50%; background: var(--tint); color: var(--hero-blue); }
 .eu-finding h3 { font-size: 14px; font-weight: 600; line-height: 1.6; color: var(--hero-blue); }
 .eu-finding p { margin-top: 8px; padding-left: 39px; font-size: 13px; line-height: 1.85; color: var(--muted); }

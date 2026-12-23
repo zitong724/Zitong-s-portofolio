@@ -139,6 +139,9 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
               <article className="eu-finding" key={item.title}>
                 <div className="eu-finding-head">
                   <span className="eu-finding-icon" aria-hidden="true"><Lightbulb size={15} /></span>
+                  {'category' in item && item.category && (
+                    <span className="eu-finding-cat">{item.category}</span>
+                  )}
                   <h3>{item.title}</h3>
                 </div>
                 <p>{item.text}</p>
