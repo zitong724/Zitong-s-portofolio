@@ -367,12 +367,12 @@ const projectEntries: Project[] = [
     category: 'Advertiser Research · Product Marketing',
     period: '2023.10 — 2025.06',
     summary:
-      'Researched small e-commerce sellers in Southeast Asia to find out why they paused ads even when orders came in, turned the inventory and cash constraints into a playbook, and joined a cross-team feature launch.',
+      'Started from research into why Indonesian sellers paused ads even when orders came in, wrote the playbook, then turned customer evidence into an APAC feedback mechanism that shaped product priorities.',
     tags: ['Advertiser Research', 'GTM', 'Voice of Customer'],
     context:
-      'In Indonesia, some modest fashion sellers paused ads just as orders started coming in. The reason the campaign dashboard couldn’t show lived in inventory records and cash cycles.',
+      'In Indonesia, some modest fashion sellers paused ads just as orders started coming in, while advertisers across APAC kept raising similar problems. One account can point to where to look; knowing whether other advertisers hit the same wall means comparing many.',
     responsibility:
-      'I ran the research and wrote the advertising playbook, advising sellers to adjust pacing and geographic targeting around stock and warehouse coverage; the funding feature was a cross-team effort I contributed to.',
+      'I ran the research and wrote the advertising playbook, then established a Voice of Customer process and launch standards in APAC so customer evidence reached prioritization discussions; the funding feature was a cross-team effort I contributed to.',
     discovery:
       'A seller might have enough stock overall, but the warehouse closest to the buyer might not have the right item, and moving stock between warehouses takes time; others needed cash for their next wholesale order. Advertising advice only works when it fits where stock sits, how fast it can move and when cash is available.',
     actions: [
@@ -382,19 +382,19 @@ const projectEntries: Project[] = [
           'In the playbook, inventory records guided campaign pacing and geographic targeting: slow down before likely stockouts, and focus on regions each warehouse could serve on time.',
       },
       {
-        title: 'Turn the finding into a concrete test',
+        title: 'Turn a single case into a pattern',
         description:
-          'Rather than one recipe for every advertiser, the playbook recommended starting with one or two products that already sell, with a two-week video campaign.',
+          'With automated campaigns, some e-commerce advertisers spent normally for two days and then struggled to spend their budgets. Comparing affected accounts and taking the pattern to Product and Engineering helped refine the delivery algorithm.',
       },
       {
-        title: 'Unlock cash tied up in restocking',
-        description: 'Worked with several teams on a feature that let sellers move settled TikTok Shop earnings directly into their ad accounts.',
+        title: 'Make customer evidence part of planning',
+        description: 'Established a Voice of Customer process in APAC alongside product launch standards, so teams could bring advertiser evidence into prioritization; the approach was later extended to global teams.',
       },
     ],
     outcome:
-      'Turned inventory, warehousing and cash-flow conditions into advertising guidance sellers could act on, and contributed to a cross-team feature that gave them more flexibility to fund campaigns.',
+      'The playbook went into seller conversations, and across my APAC role I helped deliver 12 major product improvements with cross-functional teams, including a feature that let sellers move settled TikTok Shop earnings into their ad accounts.',
     takeaway:
-      'Advertising advice only works when it fits how the seller’s business actually runs — where stock sits, how fast it can move and when cash is available.',
+      'Customer feedback is worth little as a single complaint; it matters once it is verified into a pattern and brought into prioritization. The mechanism matters more than the individual case.',
   },
   {
     slug: 'voc-system',
