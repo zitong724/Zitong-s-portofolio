@@ -54,8 +54,6 @@ export const englishLabels = {
   overviewLabel: 'Core Value Overview',
   germanyDescription: 'Germany was the first performance ads launch market, with the most comprehensive set of activations.',
   readGermany: 'Read the Germany launch case',
-  readStory: 'Read more of the story',
-  closeStory: 'Collapse',
 };
 
 export type Labels = Record<keyof typeof englishLabels, string>;
@@ -84,6 +82,4 @@ export const chineseLabels: Labels = {
   roleTransition: '客户解决方案 → 产品营销', insideCase: '项目章节导航', toc: '本页目录', overviewLabel: '核心工作概述',
   germanyDescription: '德国是首个推出效果广告的市场，也开展了最完整的一套上线推广活动。',
   readGermany: '查看德国市场上线项目',
-  readStory: '阅读完整故事',
-  closeStory: '收起',
 };

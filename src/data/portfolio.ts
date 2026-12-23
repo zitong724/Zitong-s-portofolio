@@ -171,7 +171,7 @@ const projectEntries: Project[] = [
     category: 'Business Building · Product Marketing · Key Accounts',
     period: '2018.06 — 2022.03',
     summary:
-      'Helped build TikTok’s European advertising business from the ground up, working across business operations, product marketing and key account management.',
+      'Helped build TikTok’s European ads business from the ground up — sales training, product localization and key accounts — then moved into regional product marketing.',
     tags: [
       'Business Operations',
       'Business Analysis',
@@ -179,30 +179,30 @@ const projectEntries: Project[] = [
       'Key Account Management',
     ],
     context:
-      'When I was sent to London in 2018, TikTok’s European ads business was still at a very early stage: a sales team still in the single digits, no client book of business established, several cross-team roles still unfilled, no internal or external collaboration processes in place, limited visibility into where revenue was actually coming from in each market, clear gaps in the product portfolio against competing platforms in Europe, and almost no market awareness of TikTok Ads at all.',
+      'When I was sent to London in 2018, the European sales team was a handful of people: no client base yet, several roles unfilled, no collaboration process in place, and a product portfolio that had not taken shape.',
     responsibility:
-      'Part of the local team that built TikTok’s European ads business from 0 to 1. I started in Client Solutions, where I built the team and operating mechanisms and partnered with sales leadership on business building and analysis, then moved into regional Product Marketing in June 2019 and worked directly with advertisers on strategy and campaign delivery.',
+      'The only Client Solutions Manager in Europe at the time and the main contact for ad products; from June 2019 I moved into regional Product Marketing and kept working directly with advertisers on strategy and delivery.',
     actions: [
       {
-        title: 'Build the business and its core processes',
+        title: 'Start with a handful of people',
         description:
-          'Onboarded key cross-functional contacts, established collaboration SOPs and meeting rhythms, and analyzed products, sales contribution, and market opportunity. Translated revenue targets into goals and built business metrics, reviews, and dashboards.',
+          'Trained sales colleagues in advertising fundamentals, pitched alongside them and helped advertisers optimize campaigns. As the team grew quickly, I agreed on who would handle client requests and built training for sales teams and advertisers.',
       },
       {
-        title: 'Shape product strategy and drive market adoption',
+        title: 'Break targets down to markets and salespeople',
         description:
-          'Connected regional requirements with localization and European launches. Built a knowledge hub, sales enablement, reusable growth playbooks, and self-service planning tools to support product adoption and commercial execution.',
+          'Compared market potential with revenue by product, then worked with sales leaders to split regional targets by market and salesperson. Built dashboards so progress was tracked in regular business reviews.',
       },
       {
-        title: 'Manage key accounts from pitch to execution',
+        title: 'Adapt the product and diagnose stalled gaming delivery',
         description:
-          'Developed advertiser media plans and proposals, partnered with Sales on pitches, supported campaign execution and optimization, and conducted account reviews to identify growth opportunities.',
+          'Brought regional needs into product localization and launches. When impressions fell across several gaming accounts, compared delivery trends, player profiles and reachable audiences so Engineering could confirm the cause and adjust the delivery algorithm.',
       },
     ],
     outcome:
-      'Established cross-team collaboration models, SOPs and operating cadences for the European ads business; turned revenue targets into market- and sales-level goals, metrics and review dashboards; supported launches across Germany, France, Spain, Italy and the Nordics, including auction ads in DACH; built a product knowledge hub and sales enablement that reached 1,000+ unique readers and 7,000+ document visits and was later adopted by teams globally; and helped Engineering improve delivery for gaming advertisers.',
+      'Supported launches across Germany, France, Spain, Italy and the Nordics; training and enablement materials reached 1,000+ unique readers and 7,000+ document visits and were later used by teams globally; helped Engineering improve delivery for gaming advertisers.',
     takeaway:
-      'Business building, product marketing, and account management informed one another: analysis clarified priorities, product work supported regional adoption, and advertiser delivery kept both grounded in practical needs.',
+      'Building from zero starts with who owns what and how people work together. Analysis sets direction, product work supports adoption, and client delivery shows whether both hold up.',
   },
   {
     slug: 'product-marketing-eu',
@@ -258,28 +258,32 @@ const projectEntries: Project[] = [
     category: 'Business Tools · Productization',
     period: '2018.06 — 2022.03',
     summary:
-      'Built Excel-based planning and reporting MVPs, then partnered with engineers to develop more scalable tools.',
+      'Built a budget planning and performance forecasting calculator in Excel, then worked with Engineering to productize it so sellers could answer one question themselves: what will this budget deliver?',
     tags: ['Budget Planning', 'Forecasting', 'Productization'],
     context:
-      'Budget planning, forecasting, and reporting were recurring needs in advertiser-facing work.',
+      'In 2019 I became TikTok’s first product marketing manager for performance ads in Europe. The sales team was growing, and the same questions came up every day: what can this budget deliver, and if a campaign underperforms, where should we look first?',
     responsibility:
-      'Independently built practical Excel MVPs and collaborated with engineers on their further development.',
+      'Built the calculator myself and defined its logic, inputs and outputs, then partnered with Engineering to turn the prototype into a planning tool teams could use.',
     actions: [
       {
-        title: 'Build practical planning MVPs',
+        title: 'Turn budget planning into a model',
         description:
-          'Created budget planning, forecasting, and reporting tools in Excel to handle recurring needs in advertiser-facing work.',
+          'For a given budget, target market, channel mix and industry, it generated several allocation options and projected how each would perform, so teams could compare options instead of guessing.',
       },
       {
-        title: 'Collaborate on productization',
+        title: 'Let the tool spread before scaling it',
         description:
-          'Partnered with engineers to develop the MVPs into more scalable planning tools.',
+          'The calculator caught on across Europe first, then teams in other regions started using it, which helped make the case for product investment.',
+      },
+      {
+        title: 'Work with Engineering on productization',
+        description: 'Translated the logic in the spreadsheet into product requirements, so the tool was easier to use and easier to roll out to more teams.',
       },
     ],
     outcome:
-      'Developed practical planning tools and supported their transition toward more scalable products.',
+      'The calculator went from a personal spreadsheet to a planning tool used across Europe and adopted by other regions; the productized version later reached more teams.',
     takeaway:
-      'A practical MVP can address a recurring business need and provide a foundation for further product development.',
+      'When one person is drowning in repeated questions, turning judgement into a tool beats answering a hundred times. Whether it spreads depends on solving a problem people will still have tomorrow.',
   },
   {
     slug: 'seller-academy-platforms',
@@ -287,28 +291,37 @@ const projectEntries: Project[] = [
     category: 'Seller Education · Platform Operations',
     period: '2022.04 — 2023.10',
     summary:
-      'Launched and optimized seller education platforms to improve the learning experience and content reach across markets.',
+      'Launched Seller Academy sites in nine markets, helped local teams publish independently under shared standards, and moved guidance into the steps where sellers actually work.',
     tags: ['Seller Education', 'Merchant Enablement', 'Platform Operations'],
     context:
-      'Education platforms helped merchants access guidance and learn how to use products in their everyday work.',
+      'When I joined TikTok’s global e-commerce team in 2022, TikTok Shop had just launched in nine markets. Training materials were scattered across teams, with no single place for sellers to learn.',
     responsibility:
-      'Led the launch and optimization of seller education platforms as part of the merchant tool product operations role.',
+      'Worked with Product and Engineering to launch nine Seller Academy sites and with local teams to develop the content, then led my team in setting shared editorial standards.',
     actions: [
       {
-        title: 'Launch education platforms across markets',
+        title: 'One place to learn in each market',
         description:
-          'Supported the launch of seller education websites across markets.',
+          'Launched nine Seller Academy sites with Product and Engineering and pulled scattered materials into one structure, so sellers had a starting point instead of searching across teams.',
       },
       {
-        title: 'Improve the learning experience and content reach',
+        title: 'Help local teams publish independently',
         description:
-          'Optimized the platform experience so merchants could more easily find and use practical educational content.',
+          'We created shared guidelines for writing and publishing lessons, so each market could update its own content under the same standards. Quarterly analysis of how sellers navigated the site told Product where to improve and Content what to revise.',
+      },
+      {
+        title: 'Bring guidance into the workflow',
+        description: 'Sellers came to TikTok Shop to sell, so we mapped tool tutorials, shop management tips, growth plans and policy guidance to specific steps in the seller portal, where sellers needed them.',
       },
     ],
     outcome:
-      'Improved the seller education experience and supported wider access to practical content.',
+      'Nine sites launched, with CSAT up 60% and content penetration up 12%. Shared standards and quarterly reports gave Product and Content teams a common basis for deciding what to fix next.',
     takeaway:
-      'Education delivery and platform operations worked together to support merchant learning.',
+      'Training usually stalls not from a lack of content but from scattered materials, missing standards, and asking sellers to leave the task at hand to go find an answer.',
+    metrics: [
+      { label: 'Seller Academy sites launched', value: '9' },
+      { label: 'CSAT', value: '+60%' },
+      { label: 'Content penetration', value: '+12%' },
+    ],
   },
   {
     slug: 'seller-outreach-system',
@@ -316,33 +329,37 @@ const projectEntries: Project[] = [
     category: 'Outreach Tools · Global Operations',
     period: '2022.04 — 2023.10',
     summary:
-      'Improved merchant outreach tools and content preparation, helping teams work more consistently across markets.',
+      'Rebuilt the seller outreach tool and its sending process: simpler repetitive edits, better reliability, and one set of practices for routine sends and failures.',
     tags: ['Outreach Tools', 'Workflow Design', 'Global Operations'],
     context:
-      'Merchant outreach required efficient content preparation and clear working practices across markets.',
+      'Before a seller opened an email, a local team had to create the request, edit the email and send it. Two problems came up in every market: editing took too long, and each team handled delivery failures differently.',
     responsibility:
-      'Led improvements to outreach tools and supported the way teams prepared and coordinated merchant communications.',
+      'Led the product operations work on rebuilding the outreach tool, revised how regional teams created outreach tasks, and rewrote the contingency plan for delivery issues.',
     actions: [
       {
-        title: 'Improve content preparation',
+        title: 'Map what happens before a seller opens an email',
         description:
-          'Helped simplify the preparation of outreach content and reduce repetitive editing work.',
+          'Walked through each market’s steps for creating a task and found where repetitive editing, waiting and rework piled up.',
       },
       {
-        title: 'Support consistent working practices',
+        title: 'Rebuild the outreach tool',
         description:
-          'Developed practical guidance to help teams coordinate outreach across markets.',
+          'With the team, simplified repetitive edits and improved reliability. Editing time alone fell by 70%, before a message was even sent.',
       },
       {
-        title: 'Connect tools with everyday operations',
+        title: 'Give teams one process for failed sends',
         description:
-          'Supported the adoption of improved tools in merchant communication workflows.',
+          'Revised operating procedures and the contingency plan, so every market had a standard for routine sends and a fallback when something went wrong.',
       },
     ],
     outcome:
-      'Improved outreach preparation and supported more consistent coordination across teams.',
+      'Email editing time fell 70% and tool stability reached 99%; markets now follow one process for routine sends and failures instead of relying on individual judgement.',
     takeaway:
-      'Tool improvements and clear working practices addressed different parts of the same operating challenge.',
+      'The outreach experience is not just the moment someone hits send: every edit before it and every failure after it decides whether a team has to work late.',
+    metrics: [
+      { label: 'Email editing time', value: '−70%' },
+      { label: 'Tool stability', value: '99%' },
+    ],
   },
   {
     slug: 'apac-inbound-voc',
@@ -350,30 +367,34 @@ const projectEntries: Project[] = [
     category: 'Advertiser Research · Product Marketing',
     period: '2023.10 — 2025.06',
     summary:
-      'Researched how small e-commerce sellers in Southeast Asia run their businesses, then turned the findings into advertising guidance and a cross-team product feature.',
+      'Researched small e-commerce sellers in Southeast Asia to find out why they paused ads even when orders came in, turned the inventory and cash constraints into a playbook, and joined a cross-team feature launch.',
     tags: ['Advertiser Research', 'GTM', 'Voice of Customer'],
     context:
-      'While researching small e-commerce businesses in Southeast Asia, I found that some sellers paused advertising even when campaigns generated orders. They were worried about keeping up with demand, which raised a question for both advertising guidance and product design: what made them hold back?',
+      'In Indonesia, some modest fashion sellers paused ads just as orders started coming in. The reason the campaign dashboard couldn’t show lived in inventory records and cash cycles.',
     responsibility:
-      'I conducted the research and turned the findings into a playbook showing sellers how to adjust campaign pacing and geographic targeting based on stock levels and warehouse locations. I also worked with other teams to launch a feature that let sellers transfer settled TikTok Shop earnings to their ad accounts — the research and playbook were my contribution, while the funding feature was a cross-team effort.',
+      'I ran the research and wrote the advertising playbook, advising sellers to adjust pacing and geographic targeting around stock and warehouse coverage; the funding feature was a cross-team effort I contributed to.',
     discovery:
-      'The reasons came down to how their businesses operated. Some Indonesian fashion sellers stocked different items in different warehouses, so a surge in orders from one region could make on-time delivery difficult; others needed cash to replenish stock. Advertising advice only works when it fits where stock sits, how fast it can move, and when cash is available.',
+      'A seller might have enough stock overall, but the warehouse closest to the buyer might not have the right item, and moving stock between warehouses takes time; others needed cash for their next wholesale order. Advertising advice only works when it fits where stock sits, how fast it can move and when cash is available.',
     actions: [
       {
-        title: 'Turn inventory and cash-flow findings into an advertiser playbook',
+        title: 'Plan around the stock on hand',
         description:
-          'Showed sellers how to adjust campaign pacing and geographic targeting based on stock levels and warehouse locations, instead of recommending the same approach to every advertiser.',
+          'In the playbook, inventory records guided campaign pacing and geographic targeting: slow down before likely stockouts, and focus on regions each warehouse could serve on time.',
       },
       {
-        title: 'Launch an earnings-transfer feature with other teams',
+        title: 'Turn the finding into a concrete test',
         description:
-          'Worked with other teams on a feature that let sellers transfer settled TikTok Shop earnings to their ad accounts, addressing the cash constraint surfaced in the research.',
+          'Rather than one recipe for every advertiser, the playbook recommended starting with one or two products that already sell, with a two-week video campaign.',
+      },
+      {
+        title: 'Unlock cash tied up in restocking',
+        description: 'Worked with several teams on a feature that let sellers move settled TikTok Shop earnings directly into their ad accounts.',
       },
     ],
     outcome:
-      'Translated inventory, warehousing and cash-flow conditions into practical advertising guidance, and contributed to a cross-team feature that gave sellers more flexibility to fund campaigns.',
+      'Turned inventory, warehousing and cash-flow conditions into advertising guidance sellers could act on, and contributed to a cross-team feature that gave them more flexibility to fund campaigns.',
     takeaway:
-      'Advertising advice only works when it fits how the seller’s business actually runs — where stock sits, how fast it can move, and when cash is available.',
+      'Advertising advice only works when it fits how the seller’s business actually runs — where stock sits, how fast it can move and when cash is available.',
   },
   {
     slug: 'voc-system',
@@ -396,26 +417,26 @@ const projectEntries: Project[] = [
     "title": "Building Customer Service Live Chat and a Chatbot",
     "category": "Local Services · Customer Service",
     "period": "2025.06 — Present",
-    "summary": "Built a live chat system for customer support and a chatbot, increasing the volume of customer feedback while reducing the need for manual support and improving satisfaction and handling efficiency.",
+    "summary": "Built live chat and a chatbot from scratch to handle more feedback with less manual work: handling time down 50%, CSAT up 20 percentage points.",
     "tags": [
       "Customer Service IM",
       "Chatbot",
       "Service Operations"
     ],
-    "context": "Merchant support needed a way to handle more customer feedback without adding manual headcount, while keeping service quality consistent.",
-    "responsibility": "Led the rollout plan with Product and the BPO support team on product readiness and support readiness, and contributed to building the live chat and chatbot capabilities for merchant support.",
+    "context": "Opening a direct line to support meant more merchants could tell us what was going wrong, which raised a staffing question: how many of those requests would actually need a person?",
+    "responsibility": "Led the rollout plan and coordinated product readiness with our outsourced support team, and contributed to building the live chat and chatbot capabilities.",
     "actions": [
       {
-        "title": "Build a live chat system for customer support",
-        "description": "Built instant messaging for customer support so merchants could reach service agents directly and feedback could be tracked through one channel."
+        "title": "Make it easier to ask for help",
+        "description": "Built instant messaging for merchant support so sellers could reach an agent directly and feedback could be tracked in one channel."
       },
       {
-        "title": "Add self-service chatbot capabilities",
-        "description": "Built a chatbot for common questions to resolve them before they reached an agent, reducing the need for manual support."
+        "title": "Let the chatbot take the common questions",
+        "description": "The bot resolved routine questions before they reached an agent, so manual effort did not grow with volume."
       },
       {
-        "title": "Improve service quality and efficiency",
-        "description": "Connected the new service channels with customer satisfaction, handling time and customer feedback volume."
+        "title": "Get the support team ready for day one",
+        "description": "Aligned product and outsourced support schedules so agents could take live requests from launch, with one way to track satisfaction and handling time."
       }
     ],
     "metrics": [
@@ -432,34 +453,34 @@ const projectEntries: Project[] = [
         "value": "50 ppt"
       }
     ],
-    "outcome": "Increased the volume of customer feedback while reducing the need for manual support. Delivered a 20-percentage-point increase in CSAT and a 50% reduction in handling time; chatbot containment rate: 50 ppt.",
-    "takeaway": "Live chat and the chatbot combined human support with self-service to improve service quality and efficiency."
+    "outcome": "CSAT rose 20 percentage points and handling time fell by half, while we received more feedback with less manual support.",
+    "takeaway": "Live chat and the chatbot are not substitutes: self-service handles the common questions, people handle the complex ones, and the combination improves both experience and efficiency."
   },
   {
     "slug": "merchant-education-enablement",
     "title": "Scaling Seller Fulfillment Education in Indonesia",
     "category": "Local Services · Merchant Education",
     "period": "2025.06 — Present",
-    "summary": "Improved overall merchant fulfillment performance through key account guidance and training programs for merchants across markets, including AI-assisted content and webinars.",
+    "summary": "Made Indonesia’s complex fulfillment rules easy for merchants to follow through AI animations, live webinars and one-on-one guidance, with video completion around 80%.",
     "tags": [
       "Merchant Enablement",
       "AI-assisted Content",
       "Webinars"
     ],
-    "context": "Merchants needed practical guidance and education to adopt tools and improve fulfillment performance.",
-    "responsibility": "Supported key accounts directly and extended education to more merchants through AI-assisted content and webinars.",
+    "context": "The rules themselves were not complicated; the hard part was helping merchants see the consequences from the customer’s side: what would they do next, and what would that mean for the customer?",
+    "responsibility": "Designed the lessons and formats: AI-produced short animations, live webinars for groups of merchants, and one-on-one guidance for key accounts.",
     "actions": [
       {
-        "title": "Guide key accounts",
-        "description": "Provided key account guidance to support tool adoption and improve merchant fulfillment performance."
+        "title": "Start every lesson with what the customer experiences",
+        "description": "Connected each everyday decision to its effect on the customer, so merchants understood why the step mattered."
       },
       {
-        "title": "Improve educational content with AI",
-        "description": "Used AI to significantly improve content quality and make practical merchant guidance available at scale."
+        "title": "Use each format for what it does best",
+        "description": "AI animations made complex rules easier to follow at scale, webinars walked groups through the guidance live, and key account conversations tied the same rules to real fulfillment issues."
       },
       {
-        "title": "Reach more merchants through webinars",
-        "description": "Delivered webinars as part of training that extended guidance beyond individual accounts."
+        "title": "Check whether behavior changed afterwards",
+        "description": "Tracked video completion, tool adoption and refunds to decide which lessons needed rework."
       }
     ],
     "metrics": [
@@ -472,8 +493,8 @@ const projectEntries: Project[] = [
         "value": "−20%"
       }
     ],
-    "outcome": "Improved overall fulfillment performance and contributed to a 40% increase in tool adoption and a 20% reduction in the merchant-fault refund rate.",
-    "takeaway": "Direct key account guidance and wider merchant training supported tool adoption and better fulfillment performance together."
+    "outcome": "Video completion was about 80%, with satisfaction of 100% for video courses and 90% for webinars; training and direct support contributed to a 40% increase in tool adoption and a 20% drop in the merchant-fault refund rate.",
+    "takeaway": "Rules often fail to land because they are explained as a platform process; explaining consequences from the customer’s side is what makes merchants follow them."
   },
   {
     slug: 'ai-ops-workflow-migration',
@@ -481,7 +502,7 @@ const projectEntries: Project[] = [
     category: 'AI Product Operations · Workflow Design',
     period: 'To be added',
     summary:
-      'Identified efficiency opportunities in real operations workflows and designed the product operations plan to migrate the team to AI-powered workflows, from requirements and standards to rollout and continuous optimization.',
+      'Found the steps in real operations workflows that suited AI, turned the needs into product requirements, and designed the human checkpoints and feedback loop around them.',
     tags: [
       'AI Product Operations',
       'Workflow Migration',
@@ -489,32 +510,32 @@ const projectEntries: Project[] = [
       'Continuous Optimization',
     ],
     context:
-      'As task volume and scenario complexity grew, an operations team faced manual case-by-case judgment, waiting time, reliance on individual experience, fragmented information across tools, and uneven use of available capabilities. Product and engineering teams were building model management, evaluation tools, and Agents; the need was to connect those capabilities to real operational tasks.',
+      'Task volume and scenario complexity kept growing while the team still judged cases one by one, relied on individual experience and kept information scattered across tools. Product and Engineering had model management, evaluation tools and Agents ready; what was missing was a connection to real tasks.',
     responsibility:
-      'Led workflow discovery and translated business needs into product operations requirements — scenario prioritization, inputs and outputs, acceptance criteria, module connections, and human–AI division of labour. My contribution focused on requirements understanding, operations design, and adoption; product and engineering teams built the underlying capabilities.',
+      'Led workflow discovery and translated business needs into scenario definitions, inputs and outputs, acceptance criteria and the human–AI division of labour; product and engineering teams built the underlying capabilities.',
     discovery:
-      'Mapping end-to-end tasks showed that some steps were standardized enough for AI, while others first needed more complete information, more stable inputs or clearer business standards. Prioritizing by frequency, repeatability and verifiability pointed to the most suitable pilot scenarios.',
+      'Mapping end-to-end tasks showed that some steps were standardized enough for AI, while others first needed more complete information, more stable inputs or clearer business standards. Prioritizing by frequency, repeatability and verifiability pointed to the right pilot scenarios.',
     actions: [
       {
-        title: 'Discover workflows and prioritize opportunities',
+        title: 'Decide what is actually ready for AI',
         description:
-          'Combined interviews, existing tool usage, and end-to-end task mapping across risk discovery, case labeling and review, similar-case rescanning, missed-case root-cause analysis, rule maintenance, and model evaluation. Separated standardized tasks suited to AI from steps that first needed more complete information, stability, or clearer business standards, then ordered candidate scenarios by frequency, repeatability, and verifiability.',
+          'Interviewed operations staff and mapped how they labeled cases, reviewed decisions and investigated missed risks, then screened candidate steps by frequency, repeatability and verifiability.',
       },
       {
-        title: 'Turn requirements into product and operating standards',
+        title: 'Start where the work starts',
         description:
-          'Translated user needs into scenario definitions, inputs and outputs, acceptance criteria, module connections, and role responsibilities. For example, brought case-library entry and maintenance requirements forward into product design so they became upload fields, page information, and platform validation. Aligned information granularity across sample libraries, knowledge bases, model management, Agents, and evaluation tools, and built a pilot workflow card documenting each scenario’s steps, roles, AI-owned actions, and human checkpoints.',
+          'What a reviewer can verify later depends on what was recorded at upload, so I turned the team’s needs into fields contributors complete, information reviewers see and checks the platform runs.',
       },
       {
-        title: 'Design migration, enablement, and continuous optimization',
+        title: 'Design who checks the AI’s work',
         description:
-          'Defined how existing tasks would change, kept familiar input templates, and explained single-tool and multi-tool usage. Designed task-based training, pilot support, and SOPs, plus ongoing mechanisms for usage, quality, and efficiency tracking: dashboards, good- and bad-case reviews, template reuse, and regular user interviews. Good cases feed reusable templates; bad cases feed root-cause analysis and evaluation sets.',
+          'For each pilot I mapped the steps the agent owns and the points where a person confirms the result, and set up a feedback loop where good cases become templates and failures become evaluation cases.',
       },
     ],
     outcome:
-      'Completed workflow discovery and opportunity identification, and produced an AI product operations and workflow migration plan covering task design, human review checkpoints, rollout enablement and ongoing evaluation. Solution design completed; performance validation pending.',
+      'Completed workflow discovery and opportunity identification, and produced a migration plan covering task design, human review checkpoints, rollout enablement and ongoing evaluation. Solution design complete; impact pending validation.',
     takeaway:
-      'AI workflow migration is as much an operations design challenge as a technology one: value comes from connecting real tasks, clear standards, human checkpoints, and a feedback loop that keeps improving the workflow.',
+      'Migrating workflows to AI is an operations design problem as much as a technical one: value comes from connecting real tasks, clear standards, human checkpoints and a feedback loop.',
   },
 ];
 

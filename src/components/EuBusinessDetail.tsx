@@ -7,7 +7,6 @@ import { ProjectHero } from './ProjectHero';
 import { DetailToc, type TocItem } from './DetailToc';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, Lightbulb, Quote } from 'lucide-react';
 import type { euSections } from '@/data/euBusiness';
-import { StoryEnd, StoryGate, useStoryGate } from './StoryGate';
 import './euBusiness.css';
 
 type Workstream = { title: string; text: string; wide?: boolean; relatedProject?: { slug: string; label: string } };
@@ -104,13 +103,10 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
     { id: 'impact', label: t.outcomes },
     { id: 'reflection', label: t.learned },
   ];
-  const { open: storyOpen, openAt, collapse } = useStoryGate(project.slug);
 
   return (
-    <main className={`detail-layout eu-detail${storyOpen ? '' : ' is-story-collapsed'}`} id="main-content" tabIndex={-1}>
-      {storyOpen && (
-        <DetailToc items={tocItems} hashPrefix={`#project/${project.slug}`} onNavigate={openAt} />
-      )}
+    <main className="detail-layout eu-detail" id="main-content" tabIndex={-1}>
+      <DetailToc items={tocItems} hashPrefix={`#project/${project.slug}`} />
       <div className="detail-body">
       <a className="text-link back-link" href="#projects">
         <ArrowLeft size={17} /> {t.backProjects}
@@ -128,12 +124,6 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
         </div>
       </header>
 
-      {!storyOpen && (
-        <StoryGate outline={tocItems.map(item => item.label)} onOpen={() => openAt('challenge')} />
-      )}
-
-      {storyOpen && (
-      <div className="story-body" id="story-body">
       <div className="detail-content eu-overview">
         <section id="challenge">
           <h2>{t.context}</h2>
@@ -218,10 +208,6 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
           </div>
         </section>
       </div>
-
-        <StoryEnd onCollapse={collapse} />
-      </div>
-      )}
 
       <nav className="detail-bottom" aria-label={t.moreProjects}>
         <a className="text-link" href="#projects">

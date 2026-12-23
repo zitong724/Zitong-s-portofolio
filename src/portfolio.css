@@ -137,25 +137,6 @@ body { background: var(--paper); color: var(--ink); }
 .detail-point p { color: var(--muted); font-size: 13px; line-height: 1.85; }
 .detail-content .project-metrics { max-width: 780px; }
 
-/* Collapsed case-study gate, shared by every project detail page */
-.story-gate { display: grid; justify-items: center; gap: 15px; margin-top: 26px; padding: 34px 24px 32px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); box-shadow: 0 2px 12px #29241a0a; text-align: center; }
-.story-gate-outline { font-size: 12px; font-weight: 500; letter-spacing: .03em; color: var(--muted); }
-.is-story-collapsed .detail-header { border-bottom: none; padding-bottom: 4px; }
-.story-gate-button { display: inline-flex; align-items: center; gap: 8px; padding: 12px 26px; border: 1px solid var(--ink); border-radius: 999px; background: var(--ink); color: var(--paper); font: inherit; font-size: 13px; font-weight: 600; line-height: 1.4; cursor: pointer; transition: opacity .2s, box-shadow .2s, transform .2s; }
-.story-gate-button:hover { opacity: .9; box-shadow: 0 10px 26px #29241a2e; }
-.story-gate-button:active { transform: translateY(1px); }
-.story-body { animation: story-in .35s ease-out; }
-@keyframes story-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-.story-collapse { display: inline-flex; align-items: center; gap: 6px; margin-top: 40px; padding: 0; border: 0; background: none; color: var(--muted); font: inherit; font-size: 13px; cursor: pointer; transition: color .2s; }
-.story-collapse:hover { color: var(--ink); }
-@media (prefers-reduced-motion: reduce) { .story-body { animation: none; } }
-@media (min-width: 980.01px) {
-  .detail-layout.is-story-collapsed { padding-left: 64px; }
-  .detail-layout.is-story-collapsed .detail-body { margin: 0 auto; }
-}
-@media (min-width: 980.01px) and (max-width: 1180px) {
-  .detail-layout.is-story-collapsed { padding-left: 40px; }
-}
 .detail-reflection { position: relative; margin-top: 18px; padding: 22px 24px 22px 56px; border: 1px solid var(--line); border-radius: 10px; background: var(--tint); }
 .detail-reflection > svg { position: absolute; left: 22px; top: 22px; color: var(--accent); opacity: .45; }
 .detail-reflection p { color: var(--muted); font-size: 13.5px; line-height: 1.9; }
