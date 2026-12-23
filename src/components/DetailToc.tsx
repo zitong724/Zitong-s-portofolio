@@ -7,7 +7,7 @@ export type TocItem = {
   children?: { id: string; label: string }[];
 };
 
-export function DetailToc({ items, hashPrefix }: { items: TocItem[]; hashPrefix: string }) {
+export function DetailToc({ items, hashPrefix, onNavigate }: { items: TocItem[]; hashPrefix: string; onNavigate?: (id: string) => void }) {
   const { t } = useLanguage();
   const [active, setActive] = useState(items[0]?.id ?? '');
   const [indicator, setIndicator] = useState({ top: 0, height: 20, visible: false });
@@ -75,7 +75,10 @@ export function DetailToc({ items, hashPrefix }: { items: TocItem[]; hashPrefix:
 
   const go = (id: string) => {
     const element = document.getElementById(id);
-    if (!element) return;
+    if (!element) {
+      onNavigate?.(id);
+      return;
+    }
     locked.current = id;
     setActive(id);
     element.scrollIntoView({ behavior: 'smooth', block: 'start' });
