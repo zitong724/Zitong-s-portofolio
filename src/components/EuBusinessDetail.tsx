@@ -1,12 +1,13 @@
-import { Fragment, useEffect, useState, type ReactNode } from 'react';
+import { Fragment, type ReactNode } from 'react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
 import { getProjectImage } from '@/data/projectImages';
 import { ProjectHero } from './ProjectHero';
 import { DetailToc, type TocItem } from './DetailToc';
-import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, ChevronDown, ChevronUp, Lightbulb, Quote } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, Lightbulb, Quote } from 'lucide-react';
 import type { euSections } from '@/data/euBusiness';
+import { StoryEnd, StoryGate, useStoryGate } from './StoryGate';
 import './euBusiness.css';
 
 type Workstream = { title: string; text: string; wide?: boolean; relatedProject?: { slug: string; label: string } };
@@ -103,34 +104,12 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
     { id: 'impact', label: t.outcomes },
     { id: 'reflection', label: t.learned },
   ];
-  const [storyOpen, setStoryOpen] = useState(false);
-
-  const openStoryAt = (id: string) => {
-    if (storyOpen) return;
-    setStoryOpen(true);
-    requestAnimationFrame(() => requestAnimationFrame(() => {
-      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      const nextHash = `#project/${project.slug}/${id}`;
-      if (window.location.hash !== nextHash) {
-        window.history.pushState(window.history.state, '', nextHash);
-      }
-    }));
-  };
-
-  useEffect(() => {
-    const prefix = `#project/${project.slug}/`;
-    if (!window.location.hash.startsWith(prefix)) return;
-    const id = window.location.hash.slice(prefix.length);
-    setStoryOpen(true);
-    requestAnimationFrame(() => requestAnimationFrame(() => {
-      document.getElementById(id)?.scrollIntoView({ block: 'start' });
-    }));
-  }, [project.slug]);
+  const { open: storyOpen, openAt, collapse } = useStoryGate(project.slug);
 
   return (
     <main className={`detail-layout eu-detail${storyOpen ? '' : ' is-story-collapsed'}`} id="main-content" tabIndex={-1}>
       {storyOpen && (
-        <DetailToc items={tocItems} hashPrefix={`#project/${project.slug}`} onNavigate={openStoryAt} />
+        <DetailToc items={tocItems} hashPrefix={`#project/${project.slug}`} onNavigate={openAt} />
       )}
       <div className="detail-body">
       <a className="text-link back-link" href="#projects">
@@ -150,24 +129,11 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
       </header>
 
       {!storyOpen && (
-        <div className="eu-story-gate">
-          <span className="eu-story-rule" aria-hidden="true" />
-          <button
-            type="button"
-            className="eu-story-toggle"
-            onClick={() => setStoryOpen(true)}
-            aria-expanded={false}
-            aria-controls="eu-story-body"
-          >
-            {t.readStory}
-            <ChevronDown size={15} aria-hidden="true" />
-          </button>
-          <span className="eu-story-rule" aria-hidden="true" />
-        </div>
+        <StoryGate outline={tocItems.map(item => item.label)} onOpen={() => openAt('challenge')} />
       )}
 
       {storyOpen && (
-      <div className="eu-story-body" id="eu-story-body">
+      <div className="story-body" id="story-body">
       <div className="detail-content eu-overview">
         <section id="challenge">
           <h2>{t.context}</h2>
@@ -253,18 +219,7 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
         </section>
       </div>
 
-        <button
-          type="button"
-          className="eu-story-collapse"
-          onClick={() => {
-            setStoryOpen(false);
-            requestAnimationFrame(() => requestAnimationFrame(() => {
-              document.querySelector('.eu-story-gate')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            }));
-          }}
-        >
-          <ChevronUp size={14} aria-hidden="true" /> {t.closeStory}
-        </button>
+        <StoryEnd onCollapse={collapse} />
       </div>
       )}
 

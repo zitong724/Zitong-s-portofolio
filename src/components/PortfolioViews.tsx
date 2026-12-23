@@ -3,6 +3,7 @@ import { getNextProjectSlug } from '@/data/projectOrder';
 import { getProjectImage } from '@/data/projectImages';
 import { ProjectHero } from './ProjectHero';
 import { DetailToc, type TocItem } from './DetailToc';
+import { StoryEnd, StoryGate, useStoryGate } from './StoryGate';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, ChevronDown, Printer, Quote } from 'lucide-react';
 import { useId, useState } from 'react';
@@ -202,9 +203,12 @@ export function ProjectDetail({ project }: { project: Project }) {
     { id: 'impact', label: t.outcomes },
     { id: 'reflection', label: t.learned },
   ];
+  const { open: storyOpen, openAt, collapse } = useStoryGate(project.slug);
   return (
-    <main className="detail-layout" id="main-content" tabIndex={-1}>
-      <DetailToc items={tocItems} hashPrefix={`#project/${project.slug}`} />
+    <main className={`detail-layout${storyOpen ? '' : ' is-story-collapsed'}`} id="main-content" tabIndex={-1}>
+      {storyOpen && (
+        <DetailToc items={tocItems} hashPrefix={`#project/${project.slug}`} onNavigate={openAt} />
+      )}
       <div className="detail-body">
         <a
           className="text-link back-link"
@@ -224,6 +228,11 @@ export function ProjectDetail({ project }: { project: Project }) {
             <p className="detail-overview-copy">{project.summary}</p>
           </div>
         </header>
+        {!storyOpen && (
+          <StoryGate outline={tocItems.map(item => item.label)} onOpen={() => openAt('challenge')} />
+        )}
+        {storyOpen && (
+        <div className="story-body" id="story-body">
         <div className="detail-content">
           <section id="challenge">
             <h2>{t.context}</h2>
@@ -266,6 +275,9 @@ export function ProjectDetail({ project }: { project: Project }) {
             </div>
           </section>
         </div>
+        <StoryEnd onCollapse={collapse} />
+        </div>
+        )}
         <nav className="detail-bottom" aria-label={t.moreProjects}>
           <a className="text-link" href="#projects">
             <ArrowLeft size={16} /> {t.allProjects}
