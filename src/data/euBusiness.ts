@@ -32,43 +32,39 @@ export const euSections: EuCaseSection[] = [
     label: 'Business building & core processes',
     title: 'Build the Business and Its Core Processes',
     intro:
-      'I partnered with sales leadership to establish how the European ads business worked across teams. Alongside building its core operating processes, I analyzed the business and team landscape to identify priorities and give the business a clearer direction.',
+      'I partnered with sales leadership to establish how the European ads business worked across teams: operating processes, planning, and performance management.',
     parts: [
       {
         title: 'Operating setup and cross-team collaboration',
         workstreams: [
           {
             title: 'Onboard new hires and cross-functional contacts',
-            text: 'Onboarded new team members and key contacts across supporting functions — including Legal, Finance, Sales Operations, and Tax — helping them understand the ads business and its products and build working relationships with Sales and Client Solutions.',
+            text: 'Onboarded new team members and key contacts across Legal, Finance, Sales Operations and Tax, so they understood the ads business and could work with Sales and Client Solutions.',
           },
           {
-            title: 'Establish cross-team collaboration models, SOPs and mechanisms',
-            text: 'Defined how Sales worked with supporting functions, with clear collaboration models, ownership, and cadence — such as the standard turnaround for contract reviews — while adapting workflows locally, clarifying client-service standards, and documenting shared SOPs for day-to-day operations.',
-          },
-          {
-            title: 'Set up recurring meeting and information-sync mechanisms',
-            text: 'Established a regular operating cadence: weekly meetings within the European Sales team, cross-team information sync across Europe, and a recurring collaboration meeting between Europe and HQ, keeping everyone aligned on business updates, priorities, and work requiring cross-functional coordination.',
+            title: 'Set collaboration models, SOPs and cadences',
+            text: 'Defined how Sales worked with supporting functions, including ownership and turnaround times such as contract reviews, documented shared SOPs, and set a fixed rhythm of internal weekly meetings plus a recurring Europe–HQ review.',
           },
         ],
       },
       {
         title: 'Business planning and performance management',
         intro:
-          'I led business planning and performance analysis to identify growth barriers and set priorities.',
+          'I led planning and performance analysis to identify growth barriers and set priorities.',
         analysis: [
           {
             title: 'Sales contribution & the book of business',
-            text: 'Reviewed revenue contribution across salespeople and accounts. Revenue was concentrated among leading salespeople and clients whose demand required relatively limited selling effort, indicating that the wider team’s commercial contribution was below expectations. Looking at active selling alongside headline revenue helped separate readily available advertiser demand from the impact of the Sales team.',
+            text: 'Revenue was concentrated among leading salespeople and clients whose demand needed little selling, while the wider team contributed less than expected. Separating readily available demand from Sales impact changed how performance was reviewed.',
           },
           {
             title: 'Market performance & attainable opportunity',
-            text: 'Compared revenue contribution across European markets with targetable opportunity and attainable goals, revealing gaps between current performance and what each market could realistically address. This attainable-opportunity view informed regional priorities, targets, and performance reviews.',
+            text: 'Compared revenue by market with the demand each market could actually reach, which showed where performance sat well below the room available and set regional priorities, targets and review focus.',
           },
         ],
         workstreams: [
           {
             title: 'Translate revenue targets into goals, metrics and dashboards',
-            text: 'Turned revenue targets into market- and sales-level goals, defined key business metrics, and established recurring business reviews and performance dashboards, giving the team a consistent basis for assessing progress and identifying where action was needed.',
+            text: 'Split targets by market and salesperson, defined key metrics, and set up recurring business reviews and performance dashboards.',
           },
         ],
       },
@@ -79,19 +75,19 @@ export const euSections: EuCaseSection[] = [
     label: 'Product marketing & operation',
     title: 'Shape Product Strategy and Drive Market Adoption',
     intro:
-      'In June 2019, I moved into Product Marketing to connect regional business and advertiser needs with product teams. Across my European experience, I combined product operations, localization, and market launches with tools and enablement that helped Sales turn product knowledge into actionable customer growth plans.',
+      'In June 2019 I moved into Product Marketing to connect regional business and advertiser needs with product teams, pairing localization and launches with tools and enablement.',
     parts: [
       {
         title: 'Product research and localization design',
         analysis: [
           {
-            text: 'Compared our advertising portfolio with competing platforms in Europe and identified substantial product-parity gaps. The available products lacked a clear differentiated value proposition, while Sales pitches were not sufficiently focused on the offerings that performed well — pointing to a need to clarify differentiation and refocus pitches on the strongest-performing products.',
+            text: 'Compared our portfolio with competing platforms in Europe: substantial parity gaps, no clear differentiated value proposition, and pitches that did not focus on the strongest products.',
           },
         ],
         workstreams: [
           {
             title: 'Translate regional requirements into product inputs',
-            text: 'Brought together advertiser needs and regional business requirements, including compliance requests and local user expectations, to inform product localization through collaboration with commercial and product teams.',
+            text: 'Pulled advertiser needs, compliance requests and local user expectations together and brought them into localization work with commercial and product teams.',
           },
         ],
       },
@@ -100,11 +96,11 @@ export const euSections: EuCaseSection[] = [
         workstreams: [
           {
             title: 'Support launches across European markets',
-            text: 'Participated in launches across Germany, France, Spain, Italy, and the Nordics. Also supported auction advertising in German-speaking markets (DACH), product localization and compliance, and the rollout of targeting capabilities.',
+            text: 'Took part in launches in Germany, France, Spain, Italy and the Nordics, including auction advertising in DACH, localization, compliance and targeting rollout.',
           },
           {
-            title: 'March Madness: a focused app adoption campaign',
-            text: 'Helped develop and deliver a coordinated activation for Mobile App Install advertising across new and existing app accounts. Combined a sales kickoff, product one-pagers, updated pitching materials, app event optimization training, an external webinar, and a recorded platform walkthrough, followed by outreach, account reviews, and shared performance tracking.',
+            title: 'March Madness: an app-install campaign',
+            text: 'Combined a sales kickoff, one-pagers, updated pitch materials, app event optimization training, a client webinar and a recorded walkthrough, followed by outreach, account reviews and performance tracking.',
           },
         ],
         relatedCase: true,
@@ -113,20 +109,12 @@ export const euSections: EuCaseSection[] = [
         title: 'Product marketing and positioning',
         workstreams: [
           {
-            title: 'Activate product understanding and adoption',
-            text: 'Ran internal and external activations to help Sales and advertisers understand key advertising products, their value, and how to apply them in campaigns, supporting product adoption across the region.',
-          },
-          {
             title: 'Diagnose where adoption was held back',
-            text: 'Used business, sales, and account-level analysis — delivery and budget consumption, objective selection, creative performance, audience strategy, and tracking health — to identify recurring issues and translate them into training priorities. Mapped a progression from basic account hygiene to advanced optimization.',
+            text: 'Used delivery and budget consumption, objective choice, creative performance, audience strategy and tracking health to find recurring issues, then turned them into training priorities and a path from account hygiene to advanced optimization.',
           },
           {
             title: 'Test-and-learn plans and product incentives',
-            text: 'Designed learning agendas and test plans that turned recurring advertiser questions into hypotheses, setup requirements, and evaluation criteria, including a dayparting study on creative efficiency and fatigue. Also developed an ad-credit incentive plan for Lowest Cost bidding tied to account monitoring and customer-approved case studies.',
-          },
-          {
-            title: 'Quarterly assessments and external education',
-            text: 'Proposed and built a product quiz system with HR and leadership, introducing quarterly testing that fed into performance reviews. Initiated an external case-study bank and a workflow for turning account teams’ optimization experience into practical, public-facing articles, giving Sales relevant examples and advertisers accessible guidance.',
+            text: 'Turned recurring advertiser questions into hypotheses, setup requirements and evaluation criteria, including a dayparting study on creative fatigue, and designed an ad-credit plan for Lowest Cost bidding.',
           },
         ],
       },
@@ -134,20 +122,12 @@ export const euSections: EuCaseSection[] = [
         title: 'Sales and advertiser enablement',
         workstreams: [
           {
-            title: 'Create a shared product and business knowledge hub',
-            text: 'Built a shared hub and educational content, alongside a structured sales enablement program covering new-hire onboarding and advanced learning. Partnered with HR to establish recurring onboarding sessions; the materials were later adopted by teams globally.',
+            title: 'Build a knowledge hub and Optimization School',
+            text: 'Created a shared learning path from billing and auction basics through to troubleshooting and scaling, with account-review guides and diagnostic checklists. It reached 1,000+ unique readers and 7,000+ document visits and was later used by teams globally.',
           },
           {
-            title: 'Optimization School and auction sales enablement',
-            text: 'Created a shared learning path from beginner to advanced, covering campaign objectives and billing, auction fundamentals, learning phase, setup, audience strategy, bidding, creative quality, troubleshooting, and scaling. Connected each concept to a decision, organized optimization tools by purpose and limitations, and added account-review guides, diagnostic checklists, and training sessions. Reached 1,000+ unique readers and 7,000+ document visits, and was circulated beyond Europe for global use.',
-          },
-          {
-            title: 'Turn account insights into reusable growth playbooks',
-            text: 'Translated individual advertiser reviews into reusable growth playbooks and testing frameworks across European markets, enabling local Sales teams to independently develop customer growth plans. Extended them into lifecycle guidance for testing, scaling, and established advertisers, plus pre-holiday preparation covering account funding, campaign schedules, creative supply, tracking, and operational coverage, reinforced through Auction Adoption Fortnight — peer sharing, product sessions, account-review training, and a brief-based campaign exercise.',
-          },
-          {
-            title: 'Productize planning and forecasting workflows',
-            text: 'Built an Excel-based MVP for budget planning and performance forecasting, turning manual support into a self-service tool. Validated its adoption, then partnered with Engineering to develop a scalable tool and supported training and rollout.',
+            title: 'Turn account reviews into playbooks and tools',
+            text: 'Translated single-account reviews into reusable growth playbooks and testing frameworks across markets, then productized the Excel budget-planning prototype with Engineering.',
             relatedProject: {
               slug: 'budget-planning-tools',
               label: 'Explore the planning tools case',
@@ -162,34 +142,22 @@ export const euSections: EuCaseSection[] = [
     label: 'Key account management',
     title: 'Manage Key Accounts from Pitch to Execution',
     intro:
-      'Alongside business building and product work, I worked directly with advertisers across industries — including gaming app and e-commerce clients — on media planning, proposals, pitches, customized product solutions, and campaign delivery. This client-facing experience grounded my understanding of advertising products in real business needs.',
+      'I also worked directly with gaming and e-commerce advertisers on media plans, pitches, custom solutions and delivery, which kept product work grounded in real needs.',
     parts: [
       {
         title: 'Client-facing work',
         workstreams: [
           {
-            title: 'Develop advertiser media plans and proposals',
-            text: 'Translated advertiser business needs into media plans and proposals, connecting campaign strategy with relevant advertising products.',
+            title: 'Develop media plans and pitch with Sales',
+            text: 'Translated advertiser needs into media plans and proposals, and joined Sales in client conversations.',
           },
           {
-            title: 'Partner with Sales on client pitches',
-            text: 'Worked with Sales on advertiser pitches, bringing product understanding and campaign recommendations into client conversations.',
+            title: 'Diagnose stalled gaming delivery with engineers',
+            text: 'Several gaming advertisers saw impressions fall sharply after running for a while. Comparing delivery trends, player profiles and reachable audiences suggested many potential players had not seen the ads; Engineering’s user-level analysis confirmed it and shaped changes to the delivery algorithm.',
           },
           {
-            title: 'Analyze gaming campaign delivery with engineers',
-            text: 'Several gaming advertisers saw impressions drop sharply after their campaigns had been running for a while. I compared impression trends with player profiles supplied by advertisers and estimates of the audience available in each market. The numbers suggested that delivery was slowing even though many potential players had yet to see the ads. I took that hypothesis to Engineering; their user-level analysis supported it and informed changes to the ad delivery algorithm.',
-          },
-          {
-            title: 'Partner with product and engineering on e-commerce delivery',
-            text: 'Worked with product and engineering teams on delivery issues affecting an automated advertising product for e-commerce clients.',
-          },
-          {
-            title: 'Support campaign execution and optimization',
-            text: 'Helped advertisers execute campaigns and optimize performance, building a deeper understanding of how advertising products worked in practice.',
-          },
-          {
-            title: 'Review accounts to identify growth opportunities',
-            text: 'Conducted one-to-one advertiser reviews to understand account performance and identify opportunities for customer growth. These reviews also informed the playbooks and testing frameworks used in wider sales enablement.',
+            title: 'Support execution and account reviews',
+            text: 'Helped advertisers run and optimize campaigns, and ran one-to-one reviews to find growth opportunities, which fed the playbooks and testing frameworks.',
           },
         ],
       },
@@ -200,43 +168,43 @@ export const euSections: EuCaseSection[] = [
 
 export const euOverview = {
   challenge:
-    'When I was sent to London in 2018, TikTok’s European ads business was still at a very early stage: a sales team still in the single digits, no client book of business established, several cross-team roles still unfilled, no internal or external collaboration processes in place, limited visibility into where revenue was actually coming from in each market, clear gaps in the product portfolio against competing platforms in Europe, and almost no market awareness of TikTok Ads at all.',
+    'When I was sent to London in 2018, the European sales team was a handful of people: no client base yet, several roles unfilled, no collaboration process in place, a product portfolio that had not taken shape, and almost no market awareness of TikTok Ads.',
   role:
-    'Part of the local team that built TikTok’s European ads business from 0 to 1. I started in Client Solutions, where I built the team and operating mechanisms and partnered with sales leadership on business building and analysis, then moved into regional Product Marketing in June 2019 and worked directly with advertisers on strategy and campaign delivery.',
+    'Part of the local team that built the business from 0 to 1: I started in Client Solutions, building the team and operating mechanisms alongside sales leadership on planning and analysis, then moved into regional Product Marketing in June 2019 and worked directly with advertisers.',
   findings: [
     {
       category: 'Ways of Working',
       title: 'No shared collaboration or communication structure',
-      text: 'Roles between the sales team (including client solutions) and local functions such as legal, finance and sales operations were muddled, so collaboration was inefficient and information did not travel well. There was also no stable channel between the local European team and the product team at headquarters, which meant needs and feedback rarely moved in either direction.',
+      text: 'Roles between Sales, Client Solutions and local functions such as Legal, Finance and Sales Operations were muddled, so information did not travel well; there was also no stable channel between the European team and product teams at HQ.',
     },
     {
       category: 'Team Scaling',
-      title: 'Fast hiring added repetitive work while revenue grew slowly',
-      text: 'The team hired quickly, but there was no systematic onboarding, no structured training content, and no real plan for managing new joiners. Product and business training relied on one or two people explaining things now and then, or on shadowing a more senior colleague. Everyone ended up repeating the same explanations, and new hires came away with very different amounts and quality of information.',
+      title: 'Fast hiring added repetitive work',
+      text: 'The team hired quickly with no systematic onboarding or training content. Product training relied on one or two people explaining things now and then, so everyone repeated the same work and new hires got very different information.',
     },
     {
       category: 'Revenue Structure',
       title: 'Revenue depended on a narrow base',
-      text: 'Revenue was concentrated among leading salespeople and clients whose demand required relatively limited selling effort, while the wider team’s commercial contribution was below expectations. Separating readily available advertiser demand from the Sales team’s impact changed how performance was reviewed.',
+      text: 'Revenue was concentrated among leading salespeople and clients whose demand needed little selling, while the wider team contributed less than expected. Separating ready demand from Sales impact changed how performance was reviewed.',
     },
     {
       category: 'Market Opportunity',
       title: 'Market performance sat below the opportunity available',
-      text: 'Comparing revenue contribution in each European market with the advertiser demand that could actually be reached showed that several markets were performing well below the room they had. That gap map then became the basis for regional priorities, sales targets and performance reviews.',
+      text: 'Comparing revenue by market with the advertiser demand that could actually be reached showed several markets well below the room they had. That gap map set regional priorities, targets and review focus.',
     },
     {
       category: 'Product Portfolio',
       title: 'A product portfolio without clear differentiation',
-      text: 'Compared with competing platforms in Europe, our advertising portfolio had substantial parity gaps and no clear differentiated value proposition. Sales pitches were also not focused on the products that performed best, so both differentiation and pitch focus needed to change.',
+      text: 'Against competing platforms in Europe the portfolio had substantial parity gaps and no clear differentiated value proposition, and pitches were not focused on the best-performing products.',
     },
     {
       category: 'Delivery Performance',
       title: 'Delivery stalled before the audience was reached',
-      text: 'Several gaming advertisers saw impressions drop sharply after running for a while. Comparing impression trends with advertiser-supplied player profiles and audience estimates suggested delivery was slowing even though many potential players had not yet seen the ads; Engineering’s user-level analysis confirmed the hypothesis and informed changes to the delivery algorithm.',
+      text: 'Several gaming advertisers saw impressions drop sharply after running for a while. Comparing delivery trends, player profiles and reachable audiences pointed to many potential players never seeing the ads; Engineering’s user-level analysis confirmed it and informed the algorithm change.',
     },
   ],
   impact:
-    'Established cross-team collaboration models, SOPs and operating cadences for the European ads business; turned revenue targets into market- and sales-level goals, metrics and review dashboards; supported launches across Germany, France, Spain, Italy and the Nordics, including auction ads in DACH; built a product knowledge hub and sales enablement that reached 1,000+ unique readers and 7,000+ document visits and was later adopted by teams globally; and helped Engineering improve delivery for gaming advertisers.',
+    'Established collaboration models, SOPs and an operating cadence; turned revenue targets into market- and sales-level goals, metrics and dashboards; supported launches in Germany, France, Spain, Italy and the Nordics, including auction ads in DACH; built a knowledge hub and enablement that reached 1,000+ readers and 7,000+ visits and was later used globally; and helped Engineering improve gaming delivery.',
   reflection:
     'Business building, product marketing, and account management informed one another: analysis clarified priorities, product work supported regional adoption, and advertiser delivery kept both grounded in practical needs.',
 };
