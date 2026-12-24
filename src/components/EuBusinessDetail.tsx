@@ -39,6 +39,7 @@ export function EuBusinessDetail({ project }: { project: Project }) {
             <h2>{t.challengesSolutions}</h2>
             <p>{euOverview.challenge}</p>
             <ChallengeCards
+              key="eu-business-zero-to-one"
               cards={euOverview.findings.map(item => ({
                 tag: item.category,
                 title: item.title,

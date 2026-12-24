@@ -248,6 +248,7 @@ export function ProjectDetail({ project }: { project: Project }) {
             <h2>{t.challengesSolutions}</h2>
             <p>{project.context}</p>
             <ChallengeCards
+              key={project.slug}
               cards={project.challenges.map(card => ({
                 tag: card.tag,
                 title: card.title,
