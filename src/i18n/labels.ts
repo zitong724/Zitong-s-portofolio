@@ -60,8 +60,6 @@ export const englishLabels = {
   explored: 'Explored',
   tapToReveal: 'Tap to reveal solution',
   solutionRevealed: 'Solution revealed',
-  germanyDescription: 'Germany was the first performance ads launch market, with the most comprehensive set of activations.',
-  readGermany: 'Read the Germany launch case',
 };
 
 export type Labels = Record<keyof typeof englishLabels, string>;
@@ -96,6 +94,4 @@ export const chineseLabels: Labels = {
   explored: '已查看',
   tapToReveal: '点击查看对策',
   solutionRevealed: '对策已揭示',
-  germanyDescription: '德国是首个推出效果广告的市场，也开展了最完整的一套上线推广活动。',
-  readGermany: '查看德国市场上线项目',
 };

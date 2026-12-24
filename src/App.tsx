@@ -96,7 +96,7 @@ export default function Page() {
       {isDetail && <div className="floating-language"><LanguageSwitch /></div>}
       {project ? (
         project.slug === 'eu-business-zero-to-one' ? (
-          <EuBusinessDetail project={project} activeSection={hash.split('/')[2]} />
+          <EuBusinessDetail project={project} />
         ) : (
           <ProjectDetail project={project} />
         )

@@ -1,101 +1,15 @@
-import { Fragment, type ReactNode } from 'react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
 import { ChallengeCards } from './ChallengeCards';
 import { DetailToc, type TocItem } from './DetailToc';
-import { ArrowLeft, ArrowRight, ArrowUpRight, Calendar, Quote } from 'lucide-react';
-import type { euSections } from '@/data/euBusiness';
+import { ArrowLeft, ArrowRight, Calendar, Quote } from 'lucide-react';
 import './euBusiness.css';
 
-type Workstream = { title: string; text: string; wide?: boolean; relatedProject?: { slug: string; label: string } };
-type EuPart = (typeof euSections)[number]['parts'][number];
-type Point = { title?: string; text: string; relatedProject?: Workstream['relatedProject'] };
-
-function Group({ title, intro, children }: { title: string; intro?: string; children: ReactNode }) {
-  return (
-    <section className="eu-group">
-      <h3>{title}</h3>
-      {intro && <p className="eu-group-intro">{intro}</p>}
-      {children}
-    </section>
-  );
-}
-
-function Points({ items }: { items: Point[] }) {
-  return (
-    <div className="eu-points">
-      {items.map((item, index) => (
-        <article className="eu-point" key={item.title ?? index}>
-          {item.title && <h4>{item.title}</h4>}
-          <p>{item.text}</p>
-          {item.relatedProject && (
-            <a className="text-link eu-point-link" href={`#project/${item.relatedProject.slug}`}>
-              {item.relatedProject.label} <ArrowRight size={14} />
-            </a>
-          )}
-        </article>
-      ))}
-    </div>
-  );
-}
-
-function GermanyCaseCard({ project, description, readLabel }: {
-  project: Project;
-  description: string;
-  readLabel: string;
-}) {
-  return (
-    <a className="eu-related-case" href={`#project/${project.slug}`}>
-      <h4>
-        {project.title}
-        <ArrowUpRight size={16} />
-      </h4>
-      <p>{description}</p>
-      <span className="read-case">
-        {readLabel} <ArrowRight size={13} />
-      </span>
-    </a>
-  );
-}
-
-function Part({ part, germanyProject, germanyDescription, readGermany }: {
-  part: EuPart;
-  germanyProject: Project;
-  germanyDescription: string;
-  readGermany: string;
-}) {
-  const points: Point[] = [
-    ...(part.analysis ?? []).map(lens => ({ title: lens.title, text: lens.text })),
-    ...part.workstreams.map(w => ({ title: w.title, text: w.text, relatedProject: w.relatedProject })),
-  ];
-  return (
-    <Group title={part.title} intro={part.intro}>
-      <Points items={points} />
-      {part.relatedCase && (
-        <GermanyCaseCard
-          project={germanyProject}
-          description={germanyDescription}
-          readLabel={readGermany}
-        />
-      )}
-    </Group>
-  );
-}
-
-export function EuBusinessDetail({ project, activeSection }: { project: Project; activeSection?: string }) {
-  const { t, content: { euSections, projects, euOverview } } = useLanguage();
-  const germanyProject = projects.find(item => item.slug === 'product-marketing-eu')!;
+export function EuBusinessDetail({ project }: { project: Project }) {
+  const { t, content: { euOverview } } = useLanguage();
   const tocItems: TocItem[] = [
     { id: 'challenge', label: t.challengesSolutions },
-    {
-      id: 'actions',
-      label: t.actions,
-      children: euSections.map((section, index) => ({
-        id: section.id,
-        label: `0${index + 1} ${section.label}`,
-      })),
-    },
     { id: 'impact', label: t.outcomes },
     { id: 'reflection', label: t.learned },
   ];
@@ -104,102 +18,61 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
     <main className="detail-layout eu-detail" id="main-content" tabIndex={-1}>
       <DetailToc items={tocItems} hashPrefix={`#project/${project.slug}`} />
       <div className="detail-body">
-      <a className="text-link back-link" href="#projects">
-        <ArrowLeft size={17} /> {t.backProjects}
-      </a>
-      <header className="detail-header">
-        <div className="detail-meta eu-detail-meta">
-          <span className="detail-meta-item"><Calendar size={12} aria-hidden="true" /> {t.rolePeriod}: {project.period}</span>
-          <span className="detail-meta-item"><span>{t.roleTransition.split(' → ')[0]}</span><ArrowRight size={12} aria-hidden="true" /><span>{t.roleTransition.split(' → ')[1]}</span></span>
-        </div>
-        <h1>{project.title}</h1>
-        <div className="detail-overview">
-          <h2 className="detail-overview-title">{t.overviewLabel}</h2>
-          <p className="detail-overview-copy">{project.summary}</p>
-          <p className="detail-overview-role">{euOverview.role}</p>
-        </div>
-      </header>
-
-      <div className="detail-content eu-overview">
-        <section id="challenge">
-          <h2>{t.challengesSolutions}</h2>
-          <p>{euOverview.challenge}</p>
-          <ChallengeCards
-            cards={euOverview.findings.map(item => ({
-              tag: item.category,
-              title: item.title,
-              desc: item.text,
-              solution: item.solution,
-            }))}
-          />
-        </section>
-      </div>
-
-      <section className="eu-work" id="actions">
-        <h2>{t.actions}</h2>
-        <nav className="eu-case-nav" aria-label={t.insideCase}>
-          {euSections.map((section, index) => (
-            <Fragment key={section.id}>
-              {index > 0 && (
-                <span className="eu-nav-arrow" aria-hidden="true">
-                  <ArrowRight size={15} />
-                </span>
-              )}
-              <a
-                href={`#project/${project.slug}/${section.id}`}
-                aria-current={activeSection === section.id ? 'location' : undefined}
-              >
-                <span className="eu-nav-number">0{index + 1}</span>
-                <span>{section.label}</span>
-              </a>
-            </Fragment>
-          ))}
-        </nav>
-
-        <div className="eu-phases">
-          {euSections.map((section, index) => (
-            <section className="eu-phase" id={section.id} key={section.id}>
-              <header className="eu-phase-header">
-                <span className="eu-phase-number">0{index + 1}</span>
-                <h2>{section.title}</h2>
-              </header>
-              <p className="eu-phase-intro">{section.intro}</p>
-              {section.parts.map(part => (
-                <Part
-                  key={part.title}
-                  part={part}
-                  germanyProject={germanyProject}
-                  germanyDescription={t.germanyDescription}
-                  readGermany={t.readGermany}
-                />
-              ))}
-            </section>
-          ))}
-        </div>
-      </section>
-
-      <div className="detail-content eu-outcome">
-        <section id="impact">
-          <h2>{t.outcomes}</h2>
-          <p>{euOverview.impact}</p>
-        </section>
-        <section id="reflection">
-          <h2>{t.learned}</h2>
-          <div className="detail-reflection">
-            <Quote size={22} aria-hidden="true" />
-            <p>{euOverview.reflection}</p>
+        <a className="text-link back-link" href="#projects">
+          <ArrowLeft size={17} /> {t.backProjects}
+        </a>
+        <header className="detail-header">
+          <div className="detail-meta eu-detail-meta">
+            <span className="detail-meta-item"><Calendar size={12} aria-hidden="true" /> {t.rolePeriod}: {project.period}</span>
+            <span className="detail-meta-item"><span>{t.roleTransition.split(' → ')[0]}</span><ArrowRight size={12} aria-hidden="true" /><span>{t.roleTransition.split(' → ')[1]}</span></span>
           </div>
-        </section>
-      </div>
+          <h1>{project.title}</h1>
+          <div className="detail-overview">
+            <h2 className="detail-overview-title">{t.overviewLabel}</h2>
+            <p className="detail-overview-copy">{project.summary}</p>
+            <p className="detail-overview-role">{euOverview.role}</p>
+          </div>
+        </header>
 
-      <nav className="detail-bottom" aria-label={t.moreProjects}>
-        <a className="text-link" href="#projects">
-          <ArrowLeft size={16} /> {t.allProjects}
-        </a>
-        <a className="text-link" href={`#project/${getNextProjectSlug(project.slug)}`}>
-          {t.nextCase} <ArrowRight size={16} />
-        </a>
-      </nav>
+        <div className="detail-content">
+          <section id="challenge">
+            <h2>{t.challengesSolutions}</h2>
+            <p>{euOverview.challenge}</p>
+            <ChallengeCards
+              cards={euOverview.findings.map(item => ({
+                tag: item.category,
+                title: item.title,
+                desc: item.text,
+                solution: item.solution,
+              }))}
+            />
+          </section>
+          <section id="impact">
+            <h2>{t.outcomes}</h2>
+            <dl className="project-metrics" aria-label={t.keyResults}>
+              {euOverview.metrics.map(item => (
+                <div key={item.label}><dt>{item.label}</dt><dd>{item.value}</dd></div>
+              ))}
+            </dl>
+            <p>{euOverview.impact}</p>
+          </section>
+          <section id="reflection">
+            <h2>{t.learned}</h2>
+            <div className="detail-reflection">
+              <Quote size={22} aria-hidden="true" />
+              <p>{euOverview.reflection}</p>
+            </div>
+          </section>
+        </div>
+
+        <nav className="detail-bottom" aria-label={t.moreProjects}>
+          <a className="text-link" href="#projects">
+            <ArrowLeft size={16} /> {t.allProjects}
+          </a>
+          <a className="text-link" href={`#project/${getNextProjectSlug(project.slug)}`}>
+            {t.nextCase} <ArrowRight size={16} />
+          </a>
+        </nav>
       </div>
     </main>
   );
