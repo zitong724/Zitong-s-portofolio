@@ -122,7 +122,7 @@ const projectTranslations: Record<string, ProjectTranslation> = {
         },
       },
     ],
-    responsibility: '我从欧洲唯一的客户解决方案经理做起，与销售负责人一起搭建团队和协作方式；2019 年 6 月转任区域产品营销，同时直接对接广告主。',
+    responsibility: '我从欧洲唯一的客户解决方案经理做起，与销售负责人一起搭建团队和协作方式；2019 年 6 月转任区域产品营销，继续直接对接广告主，并从产品侧推动业务结果。',
     metrics: [
       { label: '赋能内容读者', value: '1,000+' },
       { label: '文档访问量', value: '7,000+' },
