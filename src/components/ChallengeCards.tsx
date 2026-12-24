@@ -6,7 +6,7 @@ export interface FlipCardData {
   tag?: string;
   title?: string;
   desc: string;
-  solution?: { tag?: string; title?: string; desc: string };
+  solution?: { tag?: string; title?: string; desc?: string; points?: string[] };
 }
 
 interface ChallengeCardsProps {
@@ -76,7 +76,13 @@ export function ChallengeCards({ cards }: ChallengeCardsProps) {
                   <span className="flip-face-icon" aria-hidden="true"><Wrench size={15} /></span>
                 </div>
                 {card.solution?.title && <h3 className="flip-title">{card.solution.title}</h3>}
-                <p className="flip-solution">{card.solution?.desc}</p>
+                {card.solution?.points ? (
+                  <ul className="flip-solution-list">
+                    {card.solution.points.map(point => <li key={point}>{point}</li>)}
+                  </ul>
+                ) : (
+                  <p className="flip-solution">{card.solution?.desc}</p>
+                )}
                 <span className="flip-foot flip-foot-revealed">{t.solutionRevealed}</span>
               </div>
             </div>
