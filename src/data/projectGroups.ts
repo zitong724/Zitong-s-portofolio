@@ -19,20 +19,20 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
       zh: '产品运营与营销',
     },
     description: {
-      en: 'Process design, tooling and automation — from outreach systems and AI workflows to building service products from zero.',
-      zh: '流程设计、工具与自动化——从商家触达体系、AI 工作流到客服产品从 0 到 1 的建设。',
+      en: 'Process design, tooling and service build-out — from outreach systems to AI-assisted operations and a customer support stack built from zero.',
+      zh: '流程设计、工具与服务搭建——从触达体系到 AI 辅助运营，以及从零搭起的客服体系。',
     },
     slugs: ['seller-outreach-system', 'ai-ops-workflow-migration', 'customer-service-im-chatbot'],
   },
   {
-    id: 'client-operations-insights',
+    id: 'client-operations-industry-insight',
     name: {
-      en: 'Client Operations & Market Insights',
-      zh: '客户运营与市场洞察',
+      en: 'Client Operations & Industry Insight',
+      zh: '客户运营与行业洞察',
     },
     description: {
-      en: 'Merchant enablement, education and service quality, informed by customer and market signals.',
-      zh: '商家赋能、教育与服务体验，并以客户和市场洞察指导运营。',
+      en: 'Merchant education at scale, fulfillment training and industry insight — turning what clients need into programs and product priorities.',
+      zh: '商家教育的规模化、履约培训与行业洞察——把客户需求变成培训项目与产品优先级。',
     },
     slugs: ['seller-academy-platforms', 'merchant-education-enablement', 'apac-inbound-voc'],
   },
@@ -43,8 +43,8 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
       zh: '业务从 0 到 1',
     },
     description: {
-      en: 'Standing up markets and products from scratch: launch, team, ways of working and tooling.',
-      zh: '从零搭起市场与产品：上市、团队、协作方式与工具。',
+      en: 'Standing up a market from scratch: team, ways of working, product and revenue.',
+      zh: '从零搭起一个市场：团队、协作方式、产品与收入。',
     },
     slugs: ['product-marketing-eu', 'eu-business-zero-to-one', 'budget-planning-tools'],
   },
