@@ -54,6 +54,8 @@ export function ChallengeCards({ cards }: ChallengeCardsProps) {
     setFlipped(prev => prev.map((value, i) => (i === index ? !value : value)));
   const revealAll = () => setFlipped(cards.map(() => true));
   const reset = () => setFlipped(cards.map(() => false));
+  const allRevealed = explored === total;
+  const toggleAll = () => (allRevealed ? reset() : revealAll());
 
   return (
     <div className="challenge-cards">
@@ -66,11 +68,15 @@ export function ChallengeCards({ cards }: ChallengeCardsProps) {
           <span className="challenge-cards-progress" aria-hidden="true">
             <span style={{ width: `${progress}%` }} />
           </span>
-          <button type="button" className="challenge-tool-button" onClick={revealAll}>
-            <Eye size={13} /> {t.revealAll}
-          </button>
-          <button type="button" className="challenge-tool-button" onClick={reset}>
-            <RotateCcw size={13} /> {t.reset}
+          <button
+            type="button"
+            className="challenge-tool-button"
+            onClick={toggleAll}
+            aria-pressed={allRevealed}
+            title={allRevealed ? t.reset : t.revealAll}
+          >
+            {allRevealed ? <RotateCcw size={13} aria-hidden="true" /> : <Eye size={13} aria-hidden="true" />}{' '}
+            <span>{allRevealed ? t.reset : t.revealAll}</span>
           </button>
         </div>
       </div>
