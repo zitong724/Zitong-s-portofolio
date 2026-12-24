@@ -13,40 +13,28 @@ export interface ProjectGroup {
 
 export const PROJECT_GROUPS: ProjectGroup[] = [
   {
-    id: 'product-marketing',
+    id: 'product-operations-marketing',
     name: {
-      en: 'Product Marketing & Go-to-Market',
-      zh: '产品营销与市场进入',
+      en: 'Product Operations & Marketing',
+      zh: '产品运营与营销',
     },
     description: {
-      en: 'Launch, positioning and localization — turning market and advertiser signals into roadmap priorities.',
-      zh: '上市、定位与本地化——把市场与广告主的信号变成产品优先级。',
+      en: 'Process design, tooling and automation — from outreach systems and AI workflows to building service products from zero.',
+      zh: '流程设计、工具与自动化——从商家触达体系、AI 工作流到客服产品从 0 到 1 的建设。',
     },
-    slugs: ['product-marketing-eu', 'apac-inbound-voc'],
+    slugs: ['seller-outreach-system', 'ai-ops-workflow-migration', 'customer-service-im-chatbot'],
   },
   {
-    id: 'product-operations',
+    id: 'client-operations-insights',
     name: {
-      en: 'Product & Business Operations',
-      zh: '产品与业务运营',
+      en: 'Client Operations & Market Insights',
+      zh: '客户运营与市场洞察',
     },
     description: {
-      en: 'Process design, tooling and automation — from a spreadsheet prototype to shipped products, measured by adoption.',
-      zh: '流程设计、工具与自动化——从表格原型做到正式产品，用采用率衡量效果。',
+      en: 'Merchant enablement, education and service quality, informed by customer and market signals.',
+      zh: '商家赋能、教育与服务体验，并以客户和市场洞察指导运营。',
     },
-    slugs: ['budget-planning-tools', 'seller-outreach-system', 'ai-ops-workflow-migration'],
-  },
-  {
-    id: 'client-solutions',
-    name: {
-      en: 'Client Solutions & Account Growth',
-      zh: '客户方案与客户增长',
-    },
-    description: {
-      en: 'Onboarding, enablement and service quality for merchants and advertisers.',
-      zh: '商家与广告主的入驻、赋能与服务体验。',
-    },
-    slugs: ['seller-academy-platforms', 'merchant-education-enablement', 'customer-service-im-chatbot'],
+    slugs: ['seller-academy-platforms', 'merchant-education-enablement', 'apac-inbound-voc'],
   },
   {
     id: 'zero-to-one',
@@ -55,10 +43,10 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
       zh: '业务从 0 到 1',
     },
     description: {
-      en: 'Standing up a market from scratch: team, ways of working, product and revenue.',
-      zh: '从零搭起一个市场：团队、协作方式、产品与收入。',
+      en: 'Standing up markets and products from scratch: launch, team, ways of working and tooling.',
+      zh: '从零搭起市场与产品：上市、团队、协作方式与工具。',
     },
-    slugs: ['eu-business-zero-to-one'],
+    slugs: ['product-marketing-eu', 'eu-business-zero-to-one', 'budget-planning-tools'],
   },
 ];
 
