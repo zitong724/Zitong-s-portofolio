@@ -2,7 +2,6 @@ import { Fragment, type ReactNode } from 'react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
-import { getProjectImage } from '@/data/projectImages';
 import { ProjectHero } from './ProjectHero';
 import { Tags } from './PortfolioViews';
 import { DetailToc, type TocItem } from './DetailToc';
@@ -86,9 +85,8 @@ function Part({ part, germanyProject, germanyDescription, readGermany }: {
 }
 
 export function EuBusinessDetail({ project, activeSection }: { project: Project; activeSection?: string }) {
-  const { language, t, content: { euSections, projects, euOverview } } = useLanguage();
+  const { t, content: { euSections, projects, euOverview } } = useLanguage();
   const germanyProject = projects.find(item => item.slug === 'product-marketing-eu')!;
-  const image = getProjectImage(project.slug, language);
   const tocItems: TocItem[] = [
     { id: 'challenge', label: t.context },
     { id: 'role', label: t.myRole },
@@ -112,13 +110,12 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
       <a className="text-link back-link" href="#projects">
         <ArrowLeft size={17} /> {t.backProjects}
       </a>
-      <ProjectHero project={project} />
-      <header className="detail-header has-project-image">
+      <header className="detail-header">
         <div className="detail-meta eu-detail-meta">
           <span className="detail-meta-item"><Calendar size={12} aria-hidden="true" /> {t.rolePeriod}: {project.period}</span>
           <span className="detail-meta-item"><span>{t.roleTransition.split(' → ')[0]}</span><ArrowRight size={12} aria-hidden="true" /><span>{t.roleTransition.split(' → ')[1]}</span></span>
         </div>
-        <h1 className={image?.hasTitle ? 'visually-hidden' : undefined}>{project.title}</h1>
+        <h1>{project.title}</h1>
         <div className="detail-overview">
           <h2 className="detail-overview-title"><Briefcase size={14} aria-hidden="true" /> {t.overviewLabel}</h2>
           <p className="detail-overview-copy">{project.summary}</p>

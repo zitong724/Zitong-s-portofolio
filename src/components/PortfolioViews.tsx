@@ -1,7 +1,6 @@
 import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
 import { getProjectImage } from '@/data/projectImages';
-import { ProjectHero } from './ProjectHero';
 import { DetailToc, type TocItem } from './DetailToc';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, ChevronDown, Printer, Quote } from 'lucide-react';
@@ -190,8 +189,7 @@ export function HomeContent() {
 }
 
 export function ProjectDetail({ project }: { project: Project }) {
-  const { language, t, content: { projects } } = useLanguage();
-  const image = getProjectImage(project.slug, language);
+  const { t, content: { projects } } = useLanguage();
   const parent = projects.find(item => item.slug === project.parentSlug);
   const nextSlug = getNextProjectSlug(project.slug);
   const tocItems: TocItem[] = [
@@ -213,12 +211,11 @@ export function ProjectDetail({ project }: { project: Project }) {
           <ArrowLeft size={17} />{' '}
           {parent ? t.backEu : t.backProjects}
         </a>
-        <ProjectHero project={project} />
-        <header className={`detail-header${image ? ' has-project-image' : ''}`}>
+        <header className="detail-header">
           <div className="detail-meta project-detail-meta">
             <span className="detail-meta-item"><Calendar size={12} aria-hidden="true" /> {t.rolePeriod}: {project.period}</span>
           </div>
-          <h1 className={image?.hasTitle ? 'visually-hidden' : undefined}>{project.title}</h1>
+          <h1>{project.title}</h1>
           <div className="detail-overview">
             <h2 className="detail-overview-title"><Briefcase size={14} aria-hidden="true" /> {t.overviewLabel}</h2>
             <p className="detail-overview-copy">{project.summary}</p>
