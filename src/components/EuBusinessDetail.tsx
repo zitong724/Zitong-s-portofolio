@@ -2,7 +2,6 @@ import { Fragment, type ReactNode } from 'react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
-import { ProjectHero } from './ProjectHero';
 import { Tags } from './PortfolioViews';
 import { DetailToc, type TocItem } from './DetailToc';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, Lightbulb, Quote } from 'lucide-react';
