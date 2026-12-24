@@ -1,0 +1,88 @@
+import { useState } from 'react';
+import { Eye, RotateCcw, RefreshCw, Lightbulb, Wrench } from 'lucide-react';
+import { useLanguage } from '@/i18n/LanguageContext';
+
+export interface FlipCardData {
+  tag?: string;
+  title?: string;
+  desc: string;
+  solution?: { tag?: string; title?: string; desc: string };
+}
+
+interface ChallengeCardsProps {
+  cards: FlipCardData[];
+}
+
+export function ChallengeCards({ cards }: ChallengeCardsProps) {
+  const { t } = useLanguage();
+  const [flipped, setFlipped] = useState<boolean[]>(() => cards.map(() => false));
+
+  const total = cards.length;
+  if (total === 0) return null;
+
+  const explored = flipped.filter(Boolean).length;
+  const progress = Math.round((explored / total) * 100);
+
+  const toggle = (index: number) =>
+    setFlipped(prev => prev.map((value, i) => (i === index ? !value : value)));
+  const revealAll = () => setFlipped(cards.map(() => true));
+  const reset = () => setFlipped(cards.map(() => false));
+
+  return (
+    <div className="challenge-cards">
+      <div className="challenge-cards-toolbar">
+        <p className="challenge-cards-hint">{t.challengeLead}</p>
+        <div className="challenge-cards-meta">
+          <span className="challenge-cards-count">
+            {explored} / {total} <span className="challenge-cards-sub">{t.explored}</span>
+          </span>
+          <span className="challenge-cards-progress" aria-hidden="true">
+            <span style={{ width: `${progress}%` }} />
+          </span>
+          <button type="button" className="challenge-tool-button" onClick={revealAll}>
+            <Eye size={13} /> {t.revealAll}
+          </button>
+          <button type="button" className="challenge-tool-button" onClick={reset}>
+            <RotateCcw size={13} /> {t.reset}
+          </button>
+        </div>
+      </div>
+      <div className="challenge-card-grid">
+        {cards.map((card, index) => (
+          <button
+            type="button"
+            key={card.title ?? card.desc}
+            className={`flip-card${flipped[index] ? ' is-flipped' : ''}`}
+            aria-pressed={flipped[index]}
+            onClick={() => toggle(index)}
+          >
+            <div className="flip-inner">
+              <div className="flip-face flip-front">
+                {card.tag && (
+                <div className="flip-face-head">
+                  <span className="flip-pill">{card.tag}</span>
+                  <span className="flip-face-icon" aria-hidden="true"><Lightbulb size={15} /></span>
+                </div>
+              )}
+              {card.title && <h3 className="flip-title">{card.title}</h3>}
+              <p className="flip-challenge">{card.desc}</p>
+                <span className="flip-foot">
+                  <RefreshCw size={13} aria-hidden="true" /> {t.tapToReveal}
+                </span>
+              </div>
+              <div className="flip-face flip-back">
+                <div className="flip-face-head">
+                  <span className="flip-pill flip-pill-back">{card.solution?.tag ?? t.solutionLabel}</span>
+                  <span className="flip-face-icon" aria-hidden="true"><Wrench size={15} /></span>
+                </div>
+                {card.solution?.title && <h3 className="flip-title">{card.solution.title}</h3>}
+                <p className="flip-solution">{card.solution?.desc}</p>
+                <span className="flip-foot flip-foot-revealed">{t.solutionRevealed}</span>
+              </div>
+            </div>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}

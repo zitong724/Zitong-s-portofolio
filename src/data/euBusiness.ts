@@ -142,16 +142,6 @@ export const euSections: EuCaseSection[] = [
 export const euOverview = {
   challenge:
     'The European ads business was being built from nothing in 2018, with no settled team, working process or product portfolio.',
-  challengePoints: [
-    'Only a handful of sales people were on board; several roles were still unfilled and no client base existed yet.',
-    'There was no shared way of working across Sales, Client Solutions, Legal, Finance and Sales Operations — for example, one legal reviewer supported 10 sales covering 60 clients, and all contract reviews had to finish within two days.',
-    'The product portfolio had not taken shape, and there was no stable channel between the European team and product teams at HQ.',
-  ],
-  challengeSolutions: [
-    'With sales leadership, I clarified ownership and named contacts for each role, then built training for sales and advertisers.',
-    'I brought Legal, Finance and Sales Operations together, defined ownership and turnaround times, documented SOPs, and set a weekly meeting and review cadence.',
-    'I carried advertiser needs and local compliance requests into product localization, and pushed launches through a stable regional-to-HQ channel.',
-  ],
   role:
     'I started as Europe’s only Client Solutions Manager, helping set up the team and working ways with sales leadership; from June 2019 I moved into regional Product Marketing and kept working directly with advertisers.',
   findings: [
@@ -159,31 +149,55 @@ export const euOverview = {
       category: 'Ways of Working',
       title: 'No shared collaboration structure',
       text: 'Roles across Sales, Client Solutions, Legal, Finance and Sales Operations were muddled, and there was no stable channel between the European team and product teams at HQ.',
+      solution: {
+        title: 'Set up ownership and shared SOPs',
+        desc: 'With sales leadership, I clarified ownership and named contacts across Sales, Client Solutions, Legal, Finance and Sales Operations, documented shared SOPs, and set a weekly meeting and a Europe–HQ review cadence.',
+      },
     },
     {
       category: 'Team Scaling',
       title: 'Fast hiring, no training system',
       text: 'The team hired quickly without onboarding or training content, so a few people repeated the same explanations and new hires learned unevenly.',
+      solution: {
+        title: 'Build a consistent training path',
+        desc: 'I built a knowledge hub with a learning path from auction basics to troubleshooting and scaling, plus account-review guides, so new hires received the same training rather than relying on one or two people to repeat explanations.',
+      },
     },
     {
       category: 'Revenue Structure',
       title: 'Revenue came from a narrow base',
       text: 'Revenue sat with a few leading sellers and easy-to-convert accounts; separating ready demand from Sales impact changed how performance was reviewed.',
+      solution: {
+        title: 'Separate ready demand from Sales impact',
+        desc: 'I compared revenue by salesperson, account and market with reachable demand, separating ready demand from Sales impact so performance was reviewed against the right baseline.',
+      },
     },
     {
       category: 'Market Opportunity',
       title: 'Markets sat below their potential',
       text: 'Comparing revenue by market with reachable demand showed several markets well below their room; that gap map set priorities, targets and review focus.',
+      solution: {
+        title: 'Map the opportunity gap and set targets',
+        desc: 'Comparing revenue by market with attainable opportunity produced a gap map that set regional priorities, targets and review focus; targets were then split by market and salesperson.',
+      },
     },
     {
       category: 'Product Portfolio',
       title: 'No clear product differentiation',
       text: 'Against European competitors the portfolio had real parity gaps, and pitches were not focused on the products that performed best.',
+      solution: {
+        title: 'Compare parity gaps and localize narratives',
+        desc: 'I compared the portfolio with competing platforms to identify parity gaps, brought advertiser needs and compliance requests into localization, and focused pitches on the products that performed best.',
+      },
     },
     {
       category: 'Delivery Performance',
       title: 'Delivery stalled before the audience',
       text: 'Gaming impressions dropped sharply; comparing delivery trends, player profiles and reachable audiences showed many players never saw the ads, which Engineering verified and fixed in the algorithm.',
+      solution: {
+        title: 'Diagnose gaming delivery with Engineering',
+        desc: 'Comparing delivery trends, player profiles and reachable audiences on gaming accounts showed many players never saw the ads; Engineering verified the cause and adjusted the delivery algorithm.',
+      },
     },
   ],
   impact:

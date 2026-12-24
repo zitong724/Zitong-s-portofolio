@@ -2,6 +2,7 @@ import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
 import { getProjectImage } from '@/data/projectImages';
 import { DetailToc, type TocItem } from './DetailToc';
+import { ChallengeCards } from './ChallengeCards';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, ChevronDown, Printer, Quote } from 'lucide-react';
 import { useId, useState } from 'react';
@@ -193,8 +194,7 @@ export function ProjectDetail({ project }: { project: Project }) {
   const parent = projects.find(item => item.slug === project.parentSlug);
   const nextSlug = getNextProjectSlug(project.slug);
   const tocItems: TocItem[] = [
-    { id: 'challenge', label: t.context },
-    { id: 'role', label: t.myRole },
+    { id: 'challenge', label: t.challengesSolutions },
     ...(project.discovery ? [{ id: 'discovery', label: t.discovery }] : []),
     { id: 'actions', label: t.actions },
     { id: 'impact', label: t.outcomes },
@@ -219,32 +219,22 @@ export function ProjectDetail({ project }: { project: Project }) {
           <div className="detail-overview">
             <h2 className="detail-overview-title"><Briefcase size={14} aria-hidden="true" /> {t.overviewLabel}</h2>
             <p className="detail-overview-copy">{project.summary}</p>
+            <p className="detail-overview-role">{project.responsibility}</p>
           </div>
           <Tags items={project.tags} />
         </header>
         <div className="detail-content">
           <section id="challenge">
-            <h2>{t.context}</h2>
+            <h2>{t.challengesSolutions}</h2>
             <p>{project.context}</p>
-            {project.contextPoints && project.contextPoints.length > 0 && (
-              <ul className="challenge-points">
-                {project.contextPoints.map((point, index) => (
-                  <li key={point}>
-                    <p className="challenge-point">{point}</p>
-                    {project.solutions?.[index] && (
-                      <p className="challenge-solution">
-                        <span className="challenge-solution-label">{t.solutionLabel}</span>
-                        {project.solutions[index]}
-                      </p>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            )}
-          </section>
-          <section id="role">
-            <h2>{t.myRole}</h2>
-            <p>{project.responsibility}</p>
+            <ChallengeCards
+              cards={(project.contextPoints ?? []).map((challenge, index) => ({
+                desc: challenge,
+                solution: project.solutions?.[index]
+                  ? { desc: project.solutions[index]! }
+                  : undefined,
+              }))}
+            />
           </section>
           {project.discovery && (
             <section id="discovery">

@@ -3,8 +3,9 @@ import { useLanguage } from '@/i18n/LanguageContext';
 import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
 import { Tags } from './PortfolioViews';
+import { ChallengeCards } from './ChallengeCards';
 import { DetailToc, type TocItem } from './DetailToc';
-import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, Lightbulb, Quote } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, Quote } from 'lucide-react';
 import type { euSections } from '@/data/euBusiness';
 import './euBusiness.css';
 
@@ -87,9 +88,7 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
   const { t, content: { euSections, projects, euOverview } } = useLanguage();
   const germanyProject = projects.find(item => item.slug === 'product-marketing-eu')!;
   const tocItems: TocItem[] = [
-    { id: 'challenge', label: t.context },
-    { id: 'role', label: t.myRole },
-    { id: 'discovery', label: t.discovery },
+    { id: 'challenge', label: t.challengesSolutions },
     {
       id: 'actions',
       label: t.actions,
@@ -118,48 +117,23 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
         <div className="detail-overview">
           <h2 className="detail-overview-title"><Briefcase size={14} aria-hidden="true" /> {t.overviewLabel}</h2>
           <p className="detail-overview-copy">{project.summary}</p>
+          <p className="detail-overview-role">{euOverview.role}</p>
         </div>
         <Tags items={project.tags} />
       </header>
 
       <div className="detail-content eu-overview">
         <section id="challenge">
-          <h2>{t.context}</h2>
+          <h2>{t.challengesSolutions}</h2>
           <p>{euOverview.challenge}</p>
-          <ul className="challenge-points">
-            {euOverview.challengePoints.map((point, index) => (
-              <li key={point}>
-                <p className="challenge-point">{point}</p>
-                {euOverview.challengeSolutions?.[index] && (
-                  <p className="challenge-solution">
-                    <span className="challenge-solution-label">{t.solutionLabel}</span>
-                    {euOverview.challengeSolutions[index]}
-                  </p>
-                )}
-              </li>
-            ))}
-          </ul>
-        </section>
-        <section id="role">
-          <h2>{t.myRole}</h2>
-          <p>{euOverview.role}</p>
-        </section>
-        <section id="discovery">
-          <h2>{t.discovery}</h2>
-          <div className="eu-findings">
-            {euOverview.findings.map(item => (
-              <article className="eu-finding" key={item.title}>
-                <div className="eu-finding-head">
-                  <span className="eu-finding-icon" aria-hidden="true"><Lightbulb size={15} /></span>
-                  {'category' in item && item.category && (
-                    <span className="eu-finding-cat">{item.category}</span>
-                  )}
-                  <h3>{item.title}</h3>
-                </div>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
+          <ChallengeCards
+            cards={euOverview.findings.map(item => ({
+              tag: item.category,
+              title: item.title,
+              desc: item.text,
+              solution: item.solution,
+            }))}
+          />
         </section>
       </div>
 
