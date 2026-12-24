@@ -1,5 +1,6 @@
 import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
+import { PROJECT_GROUPS } from '@/data/projectGroups';
 import { getProjectImage } from '@/data/projectImages';
 import { DetailToc, type TocItem } from './DetailToc';
 import { ChallengeCards } from './ChallengeCards';
@@ -127,34 +128,56 @@ export function HomeContent() {
           <h2>{t.projects}</h2>
           <span className="heading-rule" />
         </div>
-        <div className="project-list">
-          {visibleProjects.map((item, index) => {
-            const image = getProjectImage(item.slug, language);
+        <div className="project-groups">
+          {PROJECT_GROUPS.map((group, groupIndex) => {
+            const groupProjects = group.slugs
+              .map(slug => visibleProjects.find(item => item.slug === slug))
+              .filter((item): item is Project => Boolean(item));
+            if (groupProjects.length === 0) return null;
+            const offset = PROJECT_GROUPS
+              .slice(0, groupIndex)
+              .reduce((total, previous) => total + previous.slugs.length, 0);
             return (
-            <a
-              className="project-row"
-              key={item.slug}
-              href={`#project/${item.slug}`}
-              aria-labelledby={`project-title-${item.slug}`}
-            >
-              <div className={`project-cover ${image ? 'project-cover-image' : `project-cover-${index % 3}`}`} aria-hidden="true">
-                {image ? (
-                  <img src={image.src} alt="" width={image.width} height={image.height} loading="lazy" decoding="async" />
-                ) : (
-                  <span className="project-cover-number">P{index + 1}</span>
-                )}
+              <div className="project-group" key={group.id}>
+                <div className="project-group-head">
+                  <span className="project-group-index">{String(groupIndex + 1).padStart(2, '0')}</span>
+                  <h3 className="project-group-title">{group.name[language]}</h3>
+                  <span className="project-group-rule" />
+                </div>
+                <p className="project-group-desc">{group.description[language]}</p>
+                <div className="project-list">
+                  {groupProjects.map((item, indexInGroup) => {
+                    const number = offset + indexInGroup;
+                    const image = getProjectImage(item.slug, language);
+                    return (
+                      <a
+                        className="project-row"
+                        key={item.slug}
+                        href={`#project/${item.slug}`}
+                        aria-labelledby={`project-title-${item.slug}`}
+                      >
+                        <div className={`project-cover ${image ? 'project-cover-image' : `project-cover-${number % 3}`}`} aria-hidden="true">
+                          {image ? (
+                            <img src={image.src} alt="" width={image.width} height={image.height} loading="lazy" decoding="async" />
+                          ) : (
+                            <span className="project-cover-number">P{number + 1}</span>
+                          )}
+                        </div>
+                        <div className="project-body">
+                          <h3 id={`project-title-${item.slug}`} className={image?.hasTitle ? 'visually-hidden' : undefined}>
+                            {item.title}
+                          </h3>
+                          <p className="row-copy">{item.summary}</p>
+                          <Tags items={item.tags} />
+                          <span className="read-case">
+                            {t.viewProject} <ArrowRight size={15} />
+                          </span>
+                        </div>
+                      </a>
+                    );
+                  })}
+                </div>
               </div>
-              <div className="project-body">
-                <h3 id={`project-title-${item.slug}`} className={image?.hasTitle ? 'visually-hidden' : undefined}>
-                  {item.title}
-                </h3>
-                <p className="row-copy">{item.summary}</p>
-                <Tags items={item.tags} />
-                <span className="read-case">
-                  {t.viewProject} <ArrowRight size={15} />
-                </span>
-              </div>
-            </a>
             );
           })}
         </div>
