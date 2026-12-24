@@ -108,26 +108,23 @@ body { background: var(--paper); color: var(--ink); }
 .portfolio-app[lang="zh-CN"] .detail-toc-title { letter-spacing: .08em; }
 .resume-layout { max-width: 1000px; margin: 0 auto; padding: 64px 64px 70px; }
 .back-link { margin-bottom: 53px; }
-.detail-header { padding-bottom: 36px; border-bottom: 1px solid var(--line); }
+.detail-header { padding-bottom: 0; border-bottom: 0; }
 .detail-header .eyebrow { margin-bottom: 13px; }
 .detail-header h1 { font-size: 42px; line-height: 1.35; font-weight: 650; letter-spacing: -.025em; }
 .detail-lead { color: var(--muted); font-size: 17px; line-height: 1.9; margin-top: 24px; max-width: 730px; }
 .detail-meta { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 23px; font-size: 11px; color: var(--muted); }
 .detail-meta-item { display: inline-flex; align-items: center; gap: 7px; }
-.detail-overview { max-width: 780px; margin-top: 22px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); box-shadow: 0 2px 12px #29241a0a; }
-.detail-overview-title { display: flex; align-items: center; gap: 9px; font-size: 12px; font-weight: 600; color: var(--ink); }
-.detail-overview-title svg { color: var(--accent); }
-.detail-overview-copy { margin-top: 10px; font-size: 15px; line-height: 1.85; color: var(--muted); }
-.detail-header .tags { margin-top: 15px !important; }
+.detail-overview { max-width: 780px; margin-top: 26px; }
+.detail-overview-title { font-size: 16px; font-weight: 600; color: var(--ink); line-height: 1.5; }
+.detail-overview-copy { margin-top: 14px; font-size: 15px; line-height: 1.85; color: var(--muted); }
 /* Document-style reading flow shared with Project 1 (chapter > section > point > body) */
-.project-detail .detail-header { border-bottom: none; padding-bottom: 0; }
 .detail-header .project-detail-meta { margin-top: 0; margin-bottom: 13px; font-size: 10px; letter-spacing: .09em; color: var(--accent); }
 .detail-content { padding-top: 0; }
 .detail-content > section { max-width: 780px; margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); scroll-margin-top: 72px; }
-.detail-content > section:first-child { margin-top: 48px; }
+.detail-content > section:first-child { margin-top: 30px; }
 .detail-content h2 { font-size: 16px; font-weight: 600; color: var(--ink); line-height: 1.5; }
 .detail-content > section > p { color: var(--muted); font-size: 13px; line-height: 1.85; margin-top: 14px; }
-.detail-overview-role { margin-top: 8px; color: var(--muted); font-size: 13px; line-height: 1.85; }
+.detail-overview-role { margin-top: 12px; color: var(--muted); font-size: 15px; line-height: 1.85; }
 .challenge-cards { margin-top: 22px; }
 .challenge-cards-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 20px; margin-bottom: 22px; }
 .challenge-cards-hint { color: var(--muted); font-size: 13px; line-height: 1.8; max-width: 320px; }
@@ -305,11 +302,9 @@ body { background: var(--paper); color: var(--ink); }
   .back-link { margin-bottom: 32px; }
   .detail-header h1 { font-size: 29px; }
   .detail-lead { font-size: 15px; }
-  .detail-header { padding-bottom: 28px; }
   .detail-content > section { margin-top: 40px; padding-top: 22px; scroll-margin-top: 28px; }
-  .detail-content > section:first-child { margin-top: 34px; }
-  .detail-overview { padding: 17px 18px; }
-  .detail-overview-copy { font-size: 14px; }
+  .detail-content > section:first-child { margin-top: 24px; }
+  .detail-overview-copy, .detail-overview-role { font-size: 14px; }
   .detail-point { grid-template-columns: 32px minmax(0, 1fr); gap: 15px; }
   .detail-point-number { width: 30px; height: 30px; border-radius: 8px; font-size: 11px; }
   .challenge-card-grid { grid-template-columns: 1fr; }

@@ -1,6 +1,5 @@
 /* Document-style reading flow: chapter (accent) > section (ink) > point (blue) > body (muted) */
 .eu-detail { --hero-blue: #0c4099; }
-.eu-detail .detail-header { border-bottom: none; }
 .detail-header .eu-detail-meta { margin-top: 0; margin-bottom: 13px; font-size: 10px; letter-spacing: .09em; color: var(--accent); }
 
 /* Chapter navigation: button cards joined by arrows between them */

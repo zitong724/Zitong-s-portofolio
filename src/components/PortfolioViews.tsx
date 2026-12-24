@@ -4,7 +4,7 @@ import { getProjectImage } from '@/data/projectImages';
 import { DetailToc, type TocItem } from './DetailToc';
 import { ChallengeCards } from './ChallengeCards';
 import { useLanguage } from '@/i18n/LanguageContext';
-import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, ChevronDown, Printer, Quote } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Calendar, ChevronDown, Printer, Quote } from 'lucide-react';
 import { useId, useState } from 'react';
 import type { experiences as ExperienceData } from '@/data/portfolio';
 
@@ -217,11 +217,10 @@ export function ProjectDetail({ project }: { project: Project }) {
           </div>
           <h1>{project.title}</h1>
           <div className="detail-overview">
-            <h2 className="detail-overview-title"><Briefcase size={14} aria-hidden="true" /> {t.overviewLabel}</h2>
+            <h2 className="detail-overview-title">{t.overviewLabel}</h2>
             <p className="detail-overview-copy">{project.summary}</p>
             <p className="detail-overview-role">{project.responsibility}</p>
           </div>
-          <Tags items={project.tags} />
         </header>
         <div className="detail-content">
           <section id="challenge">

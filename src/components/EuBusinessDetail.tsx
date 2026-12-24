@@ -2,10 +2,9 @@ import { Fragment, type ReactNode } from 'react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
-import { Tags } from './PortfolioViews';
 import { ChallengeCards } from './ChallengeCards';
 import { DetailToc, type TocItem } from './DetailToc';
-import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, Quote } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Calendar, Quote } from 'lucide-react';
 import type { euSections } from '@/data/euBusiness';
 import './euBusiness.css';
 
@@ -115,11 +114,10 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
         </div>
         <h1>{project.title}</h1>
         <div className="detail-overview">
-          <h2 className="detail-overview-title"><Briefcase size={14} aria-hidden="true" /> {t.overviewLabel}</h2>
+          <h2 className="detail-overview-title">{t.overviewLabel}</h2>
           <p className="detail-overview-copy">{project.summary}</p>
           <p className="detail-overview-role">{euOverview.role}</p>
         </div>
-        <Tags items={project.tags} />
       </header>
 
       <div className="detail-content eu-overview">
