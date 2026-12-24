@@ -4,6 +4,7 @@ import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
 import { getProjectImage } from '@/data/projectImages';
 import { ProjectHero } from './ProjectHero';
+import { Tags } from './PortfolioViews';
 import { DetailToc, type TocItem } from './DetailToc';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, Calendar, Lightbulb, Quote } from 'lucide-react';
 import type { euSections } from '@/data/euBusiness';
@@ -122,12 +123,26 @@ export function EuBusinessDetail({ project, activeSection }: { project: Project;
           <h2 className="detail-overview-title"><Briefcase size={14} aria-hidden="true" /> {t.overviewLabel}</h2>
           <p className="detail-overview-copy">{project.summary}</p>
         </div>
+        <Tags items={project.tags} />
       </header>
 
       <div className="detail-content eu-overview">
         <section id="challenge">
           <h2>{t.context}</h2>
           <p>{euOverview.challenge}</p>
+          <ul className="challenge-points">
+            {euOverview.challengePoints.map((point, index) => (
+              <li key={point}>
+                <p className="challenge-point">{point}</p>
+                {euOverview.challengeSolutions?.[index] && (
+                  <p className="challenge-solution">
+                    <span className="challenge-solution-label">{t.solutionLabel}</span>
+                    {euOverview.challengeSolutions[index]}
+                  </p>
+                )}
+              </li>
+            ))}
+          </ul>
         </section>
         <section id="role">
           <h2>{t.myRole}</h2>

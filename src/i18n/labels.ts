@@ -52,6 +52,7 @@ export const englishLabels = {
   insideCase: 'Inside this case study',
   toc: 'On this page',
   overviewLabel: 'Core Value Overview',
+  solutionLabel: 'Solution',
   germanyDescription: 'Germany was the first performance ads launch market, with the most comprehensive set of activations.',
   readGermany: 'Read the Germany launch case',
 };
@@ -80,6 +81,7 @@ export const chineseLabels: Labels = {
   nextCase: '下一个项目', backExperience: '返回工作经历', printResume: '打印 / 保存 PDF',
   resumeSummary: '简历概要', language: '语言',
   roleTransition: '客户解决方案 → 产品营销', insideCase: '项目章节导航', toc: '本页目录', overviewLabel: '核心工作概述',
+  solutionLabel: '对策',
   germanyDescription: '德国是首个推出效果广告的市场，也开展了最完整的一套上线推广活动。',
   readGermany: '查看德国市场上线项目',
 };

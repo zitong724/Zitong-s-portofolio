@@ -141,9 +141,19 @@ export const euSections: EuCaseSection[] = [
 
 export const euOverview = {
   challenge:
-    'When I was sent to London in 2018, the European team was a handful of people: no client base, several roles unfilled, no collaboration process, and a product portfolio not yet formed.',
+    'The European ads business was being built from nothing in 2018, with no settled team, working process or product portfolio.',
+  challengePoints: [
+    'Only a handful of sales people were on board; several roles were still unfilled and no client base existed yet.',
+    'There was no shared way of working across Sales, Client Solutions, Legal, Finance and Sales Operations — for example, one legal reviewer supported 10 sales covering 60 clients, and all contract reviews had to finish within two days.',
+    'The product portfolio had not taken shape, and there was no stable channel between the European team and product teams at HQ.',
+  ],
+  challengeSolutions: [
+    'With sales leadership, I clarified ownership and named contacts for each role, then built training for sales and advertisers.',
+    'I brought Legal, Finance and Sales Operations together, defined ownership and turnaround times, documented SOPs, and set a weekly meeting and review cadence.',
+    'I carried advertiser needs and local compliance requests into product localization, and pushed launches through a stable regional-to-HQ channel.',
+  ],
   role:
-    'Part of building the business from 0 to 1: I started in Client Solutions, setting up the team and mechanisms with sales leadership, then moved into regional Product Marketing in June 2019 to work directly with advertisers.',
+    'I started as Europe’s only Client Solutions Manager, helping set up the team and working ways with sales leadership; from June 2019 I moved into regional Product Marketing and kept working directly with advertisers.',
   findings: [
     {
       category: 'Ways of Working',

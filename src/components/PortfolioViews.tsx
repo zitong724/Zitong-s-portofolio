@@ -223,11 +223,27 @@ export function ProjectDetail({ project }: { project: Project }) {
             <h2 className="detail-overview-title"><Briefcase size={14} aria-hidden="true" /> {t.overviewLabel}</h2>
             <p className="detail-overview-copy">{project.summary}</p>
           </div>
+          <Tags items={project.tags} />
         </header>
         <div className="detail-content">
           <section id="challenge">
             <h2>{t.context}</h2>
             <p>{project.context}</p>
+            {project.contextPoints && project.contextPoints.length > 0 && (
+              <ul className="challenge-points">
+                {project.contextPoints.map((point, index) => (
+                  <li key={point}>
+                    <p className="challenge-point">{point}</p>
+                    {project.solutions?.[index] && (
+                      <p className="challenge-solution">
+                        <span className="challenge-solution-label">{t.solutionLabel}</span>
+                        {project.solutions[index]}
+                      </p>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            )}
           </section>
           <section id="role">
             <h2>{t.myRole}</h2>
