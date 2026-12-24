@@ -195,8 +195,6 @@ export function ProjectDetail({ project }: { project: Project }) {
   const nextSlug = getNextProjectSlug(project.slug);
   const tocItems: TocItem[] = [
     { id: 'challenge', label: t.challengesSolutions },
-    ...(project.discovery ? [{ id: 'discovery', label: t.discovery }] : []),
-    { id: 'actions', label: t.actions },
     { id: 'impact', label: t.outcomes },
     { id: 'reflection', label: t.learned },
   ];
@@ -227,33 +225,13 @@ export function ProjectDetail({ project }: { project: Project }) {
             <h2>{t.challengesSolutions}</h2>
             <p>{project.context}</p>
             <ChallengeCards
-              cards={(project.contextPoints ?? []).map((challenge, index) => ({
-                desc: challenge,
-                solution: project.solutions?.[index]
-                  ? { desc: project.solutions[index]! }
-                  : undefined,
+              cards={project.challenges.map(card => ({
+                tag: card.tag,
+                title: card.title,
+                desc: card.desc,
+                solution: card.solution,
               }))}
             />
-          </section>
-          {project.discovery && (
-            <section id="discovery">
-              <h2>{t.discovery}</h2>
-              <p>{project.discovery}</p>
-            </section>
-          )}
-          <section id="actions">
-            <h2>{t.actions}</h2>
-            <div className="detail-points">
-              {project.actions.map((item, index) => (
-                <article className="detail-point" key={item.title}>
-                  <span className="detail-point-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-                  <div className="detail-point-body">
-                    <h3>{item.title}</h3>
-                    <p>{item.description}</p>
-                  </div>
-                </article>
-              ))}
-            </div>
           </section>
           <section id="impact">
             <h2>{t.outcomes}</h2>

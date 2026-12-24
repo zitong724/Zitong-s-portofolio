@@ -155,14 +155,6 @@ body { background: var(--paper); color: var(--ink); }
 .flip-solution { color: #f4f7ff; }
 .flip-foot { margin-top: auto; display: inline-flex; align-items: center; gap: 7px; font-size: 11px; color: var(--muted); }
 .flip-foot-revealed { color: #cdd9f5; }
-.detail-points { display: grid; gap: 30px; margin-top: 22px; }
-.detail-point { position: relative; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 22px; }
-.detail-point-number { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 10px; background: var(--tint); color: var(--muted); font-size: 12px; font-weight: 600; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; transition: background .25s, color .25s; }
-.detail-point:hover .detail-point-number { background: var(--accent); color: var(--paper); }
-.detail-point:not(:last-child)::after { content: ''; position: absolute; left: 19px; top: 44px; bottom: -30px; width: 1px; background: var(--line); }
-.detail-point-body { min-width: 0; }
-.detail-point h3 { font-size: 14px; font-weight: 600; line-height: 1.6; margin-bottom: 6px; color: var(--hero-blue); }
-.detail-point p { color: var(--muted); font-size: 13px; line-height: 1.85; }
 .detail-content .project-metrics { max-width: 780px; }
 
 .detail-reflection { position: relative; margin-top: 18px; padding: 22px 24px 22px 56px; border: 1px solid var(--line); border-radius: 10px; background: var(--tint); }
@@ -305,13 +297,10 @@ body { background: var(--paper); color: var(--ink); }
   .detail-content > section { margin-top: 40px; padding-top: 22px; scroll-margin-top: 28px; }
   .detail-content > section:first-child { margin-top: 24px; }
   .detail-overview-copy, .detail-overview-role { font-size: 14px; }
-  .detail-point { grid-template-columns: 32px minmax(0, 1fr); gap: 15px; }
-  .detail-point-number { width: 30px; height: 30px; border-radius: 8px; font-size: 11px; }
   .challenge-card-grid { grid-template-columns: 1fr; }
   .challenge-cards-toolbar { flex-direction: column; align-items: flex-start; gap: 12px; }
   .challenge-cards-meta { flex-wrap: wrap; gap: 12px; }
   .flip-inner { min-height: 300px; }
-  .detail-point:not(:last-child)::after { left: 15px; top: 36px; bottom: -30px; }
   .detail-reflection { padding: 18px 18px 18px 46px; }
   .detail-reflection > svg { left: 17px; top: 18px; }
   .project-metrics { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }

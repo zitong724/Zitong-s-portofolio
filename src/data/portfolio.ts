@@ -145,6 +145,13 @@ export const competencies = [
   'Product operations & process design',
 ];
 
+export interface ProjectChallenge {
+  tag: string;
+  title: string;
+  desc: string;
+  solution: { title: string; desc: string };
+}
+
 export interface Project {
   slug: string;
   title: string;
@@ -153,14 +160,11 @@ export interface Project {
   summary: string;
   tags: string[];
   context: string;
-  contextPoints?: string[];
-  solutions?: string[];
+  challenges: ProjectChallenge[];
   responsibility: string;
-  discovery?: string;
-  actions: { title: string; description: string }[];
+  metrics?: { label: string; value: string }[];
   outcome: string;
   takeaway: string;
-  metrics?: { label: string; value: string }[];
   parentSlug?: string;
   projectSlugs?: string[];
   placeholder?: boolean;
@@ -182,34 +186,41 @@ const projectEntries: Project[] = [
     ],
     context:
       'The European ads business was being built from nothing in 2018, with no settled team, working process or product portfolio.',
-    contextPoints: [
-      'Only a handful of sales people were on board; several roles were still unfilled and no client base existed yet.',
-      'There was no shared way of working across Sales, Client Solutions, Legal, Finance and Sales Operations — for example, one legal reviewer supported 10 sales covering 60 clients, and all contract reviews had to finish within two days.',
-      'The product portfolio had not taken shape, and there was no stable channel between the European team and product teams at HQ.',
-    ],
-    solutions: [
-      'With sales leadership, I clarified ownership and named contacts for each role, then built training for sales and advertisers.',
-      'I brought Legal, Finance and Sales Operations together, defined ownership and turnaround times, documented SOPs, and set a weekly meeting and review cadence.',
-      'I carried advertiser needs and local compliance requests into product localization, and pushed launches through a stable regional-to-HQ channel.',
+    challenges: [
+      {
+        tag: 'Ways of Working',
+        title: 'No shared collaboration structure',
+        desc: 'Roles across Sales, Client Solutions, Legal, Finance and Sales Operations were muddled, and there was no stable channel between the European team and product teams at HQ.',
+        solution: {
+          title: 'Set up ownership and shared SOPs',
+          desc: 'With sales leadership I clarified ownership and named contacts for each role, defined turnaround times, documented shared SOPs, and set a weekly meeting plus a Europe–HQ review cadence.',
+        },
+      },
+      {
+        tag: 'Team Scaling',
+        title: 'Fast hiring, no training system',
+        desc: 'The team hired quickly without onboarding or training content, so a few people repeated the same explanations and new hires learned unevenly.',
+        solution: {
+          title: 'Build a training path that scales',
+          desc: 'I built a knowledge hub with a path from auction basics to troubleshooting and scaling, plus account-review guides; it reached 1,000+ readers and 7,000+ visits and was later used globally.',
+        },
+      },
+      {
+        tag: 'Delivery Performance',
+        title: 'Delivery stalled before the audience',
+        desc: 'Gaming impressions dropped sharply; comparing delivery trends, player profiles and reachable audiences showed many players never saw the ads.',
+        solution: {
+          title: 'Diagnose gaming delivery with Engineering',
+          desc: 'Comparing delivery trends, player profiles and reachable audiences let Engineering confirm the cause and adjust the delivery algorithm; one-to-one reviews then surfaced growth opportunities.',
+        },
+      },
     ],
     responsibility:
       'I started as Europe’s only Client Solutions Manager, helping set up the team and working ways with sales leadership; from June 2019 I moved into regional Product Marketing and kept working directly with advertisers.',
-    actions: [
-      {
-        title: 'Start with a handful of people',
-        description:
-          'Trained sales colleagues in advertising fundamentals, pitched alongside them and helped advertisers optimize campaigns. As the team grew quickly, I agreed on who would handle client requests and built training for sales teams and advertisers.',
-      },
-      {
-        title: 'Break targets down to markets and salespeople',
-        description:
-          'Compared market potential with revenue by product, then worked with sales leaders to split regional targets by market and salesperson. Built dashboards so progress was tracked in regular business reviews.',
-      },
-      {
-        title: 'Adapt the product and diagnose stalled gaming delivery',
-        description:
-          'Brought regional needs into product localization and launches. When impressions fell across several gaming accounts, compared delivery trends, player profiles and reachable audiences so Engineering could confirm the cause and adjust the delivery algorithm.',
-      },
+    metrics: [
+      { label: 'Enablement readers', value: '1,000+' },
+      { label: 'Document visits', value: '7,000+' },
+      { label: 'Launch markets', value: '5' },
     ],
     outcome:
       'Supported launches across Germany, France, Spain, Italy and the Nordics; training and enablement materials reached 1,000+ unique readers and 7,000+ document visits and were later used by teams globally; helped Engineering improve delivery for gaming advertisers.',
@@ -232,41 +243,41 @@ const projectEntries: Project[] = [
     ],
     context:
       'Launching performance ads in Germany had to clear compliance, secure engineering resources and prepare advertisers before go-live.',
-    contextPoints: [
-      'Local compliance requirements had to be met before the product could be offered to German advertisers.',
-      'Demand in Germany had to be estimated to make the case for a higher launch priority and more development resources.',
-      'Selected advertisers had to be onboarded and ready before the alpha launch.',
-    ],
-    solutions: [
-      'Over six months I worked with EU compliance, Legal and HQ product teams to bring performance ads in line with German requirements.',
-      'I partnered with regional sales teams to collect advertisers’ estimated spend, using demand evidence to win a higher launch priority and more engineering resources.',
-      'I built the launch plan with the DE sales head, preparing the first alpha advertisers through onboarding, localized materials and team training.',
+    challenges: [
+      {
+        tag: 'Compliance & Resources',
+        title: 'A compliance gate and a queue for engineers',
+        desc: 'Local compliance requirements had to be met before the product could be offered to German advertisers, and demand in Germany had to be estimated to argue for a higher launch priority and more development resources.',
+        solution: {
+          title: 'Align compliance and win the resources',
+          desc: 'Over six months I worked with EU compliance, Legal and HQ product teams to bring performance ads in line with German requirements. With EU and regional sales teams I collected advertisers’ estimated spend — evidence enough to raise launch priority and secure more engineering resources.',
+        },
+      },
+      {
+        tag: 'Launch Readiness',
+        title: 'Advertisers had to be ready before go-live',
+        desc: 'Selected advertisers had to be onboarded and ready before the alpha launch, while the product itself was still being built.',
+        solution: {
+          title: 'Prepare the plan and the alpha advertisers',
+          desc: 'I led the launch plan with the DE sales head and his team, coordinating cross-functional preparations, advertiser onboarding, localized product materials and commercial team training; 56 alpha advertiser accounts were set up in the first week.',
+        },
+      },
+      {
+        tag: 'Measurement',
+        title: 'Performance questions with no playbook',
+        desc: 'As the alpha launch ran, daily market- and account-level data showed where objectives, bidding, budgets, creative quality and measurement needed clearer guidance.',
+        solution: {
+          title: 'Turn daily data into guidance',
+          desc: 'I ran a one-month launch with daily monitoring and optimization, translated market- and account-level insights into guidance on objectives, bidding, budgets, creative quality and measurement, and worked with Sales, Client Solutions and Product to clear activation blockers and turn feedback into reusable best practices.',
+        },
+      },
     ],
     responsibility:
       'I led the Germany launch end to end: aligning compliance and resources, building the launch plan with the DE sales head, and running the alpha with daily monitoring and optimization.',
-    discovery:
-      'Collecting advertisers’ estimated spend with EU and regional sales teams showed enough demand in Germany to make the case for a higher launch priority and more development resources. As the alpha launch ran, daily market- and account-level data showed where objectives, bidding, budgets, creative quality and measurement needed clearer guidance.',
-    actions: [
-      {
-        title: 'Align compliance and secure development resources',
-        description:
-          'Worked with EU compliance and legal teams and HQ product teams over six months to make performance ads compliant with German requirements. Partnered with EU and other regional sales teams to collect advertisers’ estimated spend in Germany, strengthening the case for a higher launch priority and more development resources.',
-      },
-      {
-        title: 'Prepare the launch and alpha advertisers',
-        description:
-          'While the product was being built, led the launch plan with the DE sales head and his team, preparing selected alpha advertisers. Coordinated cross-functional launch preparations, advertiser onboarding, localized product materials, and commercial team training.',
-      },
-      {
-        title: 'Run and optimize the alpha launch',
-        description:
-          'Ran a one-month launch plan with daily monitoring and optimization, onboarding and setting up 56 alpha advertiser accounts in the first week. Translated market- and account-level insights into actionable guidance on campaign objectives, bidding, budgets, creative quality, and measurement. Worked with Sales, Client Solutions, and Product teams to resolve activation blockers and turn advertiser feedback into reusable best practices.',
-      },
-    ],
     metrics: [
-      { label: 'Alpha advertiser accounts onboarded (week 1)', value: '56' },
-      { label: 'Market CPM increase', value: '~30%' },
-      { label: 'Daily auction revenue (mid-Aug)', value: '~$45K' },
+      { label: 'Alpha accounts onboarded (week 1)', value: '56' },
+      { label: 'Market CPM increase', value: '≈30%' },
+      { label: 'Daily auction revenue (mid-Aug)', value: '≈$45K' },
       { label: 'Rank among 5 major EU markets', value: '#2' },
     ],
     outcome:
@@ -284,31 +295,32 @@ const projectEntries: Project[] = [
     tags: ['Budget Planning', 'Forecasting', 'Productization'],
     context:
       'As the European sales team grew in 2019, the same planning questions came up every day.',
-    contextPoints: [
-      'Sales repeatedly asked what a given budget would deliver, and where to look first when a campaign underperformed.',
-      'Answers relied on individual judgement and repeated manual recalculation, so they could not scale as the team grew.',
-    ],
-    solutions: [
-      'Using budget, market, channel mix and industry as inputs, I built a model that compared allocation options and projected their performance.',
-      'The spreadsheet prototype spread first across European teams, then I turned its logic into product requirements and worked with Engineering to productize it.',
+    challenges: [
+      {
+        tag: 'Repeated Questions',
+        title: 'The same questions, answered by hand',
+        desc: 'Sales repeatedly asked what a given budget would deliver, and where to look first when a campaign underperformed.',
+        solution: {
+          title: 'Turn the judgement into a model',
+          desc: 'Using budget, market, channel mix and industry as inputs, I built a model that generated several allocation options and projected how each would perform, so teams could compare options instead of guessing.',
+        },
+      },
+      {
+        tag: 'Scaling',
+        title: 'Answers that could not scale',
+        desc: 'Answers relied on individual judgement and repeated manual recalculation, so they could not scale as the team grew.',
+        solution: {
+          title: 'Let it spread, then productize it',
+          desc: 'The spreadsheet prototype spread across European teams and then into other regions, which made the case for product investment; I turned its logic into product requirements and worked with Engineering to productize it for more teams.',
+        },
+      },
     ],
     responsibility:
       'I built the calculator prototype and defined its logic, inputs and outputs, then partnered with Engineering to productize it for broader use.',
-    actions: [
-      {
-        title: 'Turn budget planning into a model',
-        description:
-          'For a given budget, target market, channel mix and industry, it generated several allocation options and projected how each would perform, so teams could compare options instead of guessing.',
-      },
-      {
-        title: 'Let the tool spread before scaling it',
-        description:
-          'The calculator caught on across Europe first, then teams in other regions started using it, which helped make the case for product investment.',
-      },
-      {
-        title: 'Work with Engineering on productization',
-        description: 'Translated the logic in the spreadsheet into product requirements, so the tool was easier to use and easier to roll out to more teams.',
-      },
+    metrics: [
+      { label: 'Regions using the tool', value: 'X' },
+      { label: 'Plans built without manual recalculation', value: 'X' },
+      { label: 'Time saved per plan', value: 'X' },
     ],
     outcome:
       'The calculator went from a personal spreadsheet to a planning tool used across Europe and adopted by other regions; the productized version later reached more teams.',
@@ -325,32 +337,28 @@ const projectEntries: Project[] = [
     tags: ['Seller Education', 'Merchant Enablement', 'Platform Operations'],
     context:
       'When TikTok Shop entered nine markets in 2022, merchants had no single place to learn the products.',
-    contextPoints: [
-      'Training materials were scattered across teams, with no shared editorial standard.',
-      'Guidance sat apart from the seller workflow, so merchants had to leave the task at hand to find an answer.',
-    ],
-    solutions: [
-      'With Product and Engineering I launched nine sites, pulled scattered materials into one structure, and set shared editorial standards.',
-      'I mapped tutorials, growth tips and policy guidance to specific steps in the seller portal where merchants needed them.',
+    challenges: [
+      {
+        tag: 'Scattered Content',
+        title: 'No single place, no shared standard',
+        desc: 'Training materials were scattered across teams, with no shared editorial standard, and merchants had no one structure to start from.',
+        solution: {
+          title: 'Launch the sites and set the standards',
+          desc: 'With Product and Engineering I launched nine Seller Academy sites and pulled scattered materials into one structure, then set shared guidelines for writing and publishing so each market could update its own content; quarterly analysis of how sellers navigated the site told Product where to improve and Content what to revise.',
+        },
+      },
+      {
+        tag: 'Workflow',
+        title: 'Guidance sat outside the seller’s task',
+        desc: 'Guidance sat apart from the seller workflow, so merchants had to leave the task at hand to find an answer.',
+        solution: {
+          title: 'Map guidance to the portal steps',
+          desc: 'We mapped tool tutorials, shop management tips, growth plans and policy guidance to the specific steps in the seller portal where merchants needed them.',
+        },
+      },
     ],
     responsibility:
       'I worked with Product and Engineering to launch nine Academy sites, with local teams producing content under shared standards I helped set.',
-    actions: [
-      {
-        title: 'One place to learn in each market',
-        description:
-          'Launched nine Seller Academy sites with Product and Engineering and pulled scattered materials into one structure, so sellers had a starting point instead of searching across teams.',
-      },
-      {
-        title: 'Help local teams publish independently',
-        description:
-          'We created shared guidelines for writing and publishing lessons, so each market could update its own content under the same standards. Quarterly analysis of how sellers navigated the site told Product where to improve and Content what to revise.',
-      },
-      {
-        title: 'Bring guidance into the workflow',
-        description: 'Sellers came to TikTok Shop to sell, so we mapped tool tutorials, shop management tips, growth plans and policy guidance to specific steps in the seller portal, where sellers needed them.',
-      },
-    ],
     outcome:
       'Nine sites launched, with CSAT up 60% and content penetration up 12%. Shared standards and quarterly reports gave Product and Content teams a common basis for deciding what to fix next.',
     takeaway:
@@ -371,33 +379,28 @@ const projectEntries: Project[] = [
     tags: ['Outreach Tools', 'Workflow Design', 'Global Operations'],
     context:
       'Every seller outreach message went through a slow, inconsistent manual process.',
-    contextPoints: [
-      'Local teams created the task, edited the email and sent it themselves, and repetitive editing took too long.',
-      'Delivery failures were handled differently in each market, with no shared contingency plan.',
-    ],
-    solutions: [
-      'I rebuilt the outreach tool to remove repetitive edits and shorten the flow from task creation to send.',
-      'I updated the operating procedures and contingency plan, so every market follows one process for routine sends and failure fallback.',
+    challenges: [
+      {
+        tag: 'Manual Editing',
+        title: 'Repetitive edits before every send',
+        desc: 'Local teams created the task, edited the email and sent it themselves, and repetitive editing took too long.',
+        solution: {
+          title: 'Rebuild the tool around the real steps',
+          desc: 'I walked through each market’s steps for creating a task, found where repetitive editing, waiting and rework piled up, then simplified repetitive edits and improved reliability with the team; editing time alone fell by 70%.',
+        },
+      },
+      {
+        tag: 'Failures',
+        title: 'Every market handled failures differently',
+        desc: 'Delivery failures were handled differently in each market, with no shared contingency plan.',
+        solution: {
+          title: 'One process for sends and failures',
+          desc: 'I revised the operating procedures and the contingency plan, so every market had a standard for routine sends and a fallback when something went wrong; tool stability reached 99%.',
+        },
+      },
     ],
     responsibility:
       'I led the product operations rebuild of the outreach tool, redesigned how regional teams create outreach tasks, and rewrote the failure-response process.',
-    actions: [
-      {
-        title: 'Map what happens before a seller opens an email',
-        description:
-          'Walked through each market’s steps for creating a task and found where repetitive editing, waiting and rework piled up.',
-      },
-      {
-        title: 'Rebuild the outreach tool',
-        description:
-          'With the team, simplified repetitive edits and improved reliability. Editing time alone fell by 70%, before a message was even sent.',
-      },
-      {
-        title: 'Give teams one process for failed sends',
-        description:
-          'Revised operating procedures and the contingency plan, so every market had a standard for routine sends and a fallback when something went wrong.',
-      },
-    ],
     outcome:
       'Email editing time fell 70% and tool stability reached 99%; markets now follow one process for routine sends and failures instead of relying on individual judgement.',
     takeaway:
@@ -405,6 +408,7 @@ const projectEntries: Project[] = [
     metrics: [
       { label: 'Email editing time', value: '−70%' },
       { label: 'Tool stability', value: '99%' },
+      { label: 'Markets on one process', value: 'X' },
     ],
   },
   {
@@ -417,33 +421,41 @@ const projectEntries: Project[] = [
     tags: ['Advertiser Research', 'GTM', 'Voice of Customer'],
     context:
       'Some APAC advertisers paused ads even when orders came in, but one account could not show whether the problem was widespread.',
-    contextPoints: [
-      'Indonesian fashion sellers stopped campaigns after orders arrived, often because stock sat in a warehouse that could not reach the buyer in time.',
-      'Similar problems kept surfacing across accounts; verifying a common pattern required comparing many advertisers at once.',
-    ],
-    solutions: [
-      'The playbook tied campaign pacing and geographic targeting to where stock sat and which warehouses could deliver on time.',
-      'I compared affected accounts to find a common pattern, then took the evidence to Product and Engineering to refine the delivery algorithm.',
+    challenges: [
+      {
+        tag: 'Inventory Reality',
+        title: 'Orders came in, then the ads stopped',
+        desc: 'Indonesian fashion sellers stopped campaigns after orders arrived: the warehouse nearest the buyer often did not hold the item, moving stock takes time, and some sellers needed the cash for their next wholesale order.',
+        solution: {
+          title: 'Plan around where stock sits',
+          desc: 'In the playbook, inventory records guided campaign pacing and geographic targeting: slow down before likely stockouts, and focus on the regions each warehouse could serve on time.',
+        },
+      },
+      {
+        tag: 'Pattern Verification',
+        title: 'One account could not prove a pattern',
+        desc: 'Similar problems kept surfacing across accounts, but a single account could not show whether the issue was widespread; verifying it meant comparing many advertisers at once.',
+        solution: {
+          title: 'Turn a single case into shared evidence',
+          desc: 'With automated campaigns, some e-commerce advertisers spent normally for two days and then struggled to spend their budgets; I compared the affected accounts and took the pattern to Product and Engineering, which helped refine the delivery algorithm.',
+        },
+      },
+      {
+        tag: 'Voice of Customer',
+        title: 'Evidence stopped at the individual case',
+        desc: 'Customer evidence sat with individual teams, so it rarely reached the discussions that set product priorities.',
+        solution: {
+          title: 'Build a route into planning',
+          desc: 'I established a Voice of Customer process in APAC alongside product launch standards, so teams could bring advertiser evidence into prioritization; the approach was later extended to global teams.',
+        },
+      },
     ],
     responsibility:
       'I ran the research and wrote the advertising playbook, then established a Voice of Customer process and launch standards in APAC so customer evidence reached prioritization discussions.',
-    discovery:
-      'A seller might have enough stock overall, but the warehouse closest to the buyer might not have the right item, and moving stock between warehouses takes time; others needed cash for their next wholesale order. Advertising advice only works when it fits where stock sits, how fast it can move and when cash is available.',
-    actions: [
-      {
-        title: 'Plan around the stock on hand',
-        description:
-          'In the playbook, inventory records guided campaign pacing and geographic targeting: slow down before likely stockouts, and focus on regions each warehouse could serve on time.',
-      },
-      {
-        title: 'Turn a single case into a pattern',
-        description:
-          'With automated campaigns, some e-commerce advertisers spent normally for two days and then struggled to spend their budgets. Comparing affected accounts and taking the pattern to Product and Engineering helped refine the delivery algorithm.',
-      },
-      {
-        title: 'Make customer evidence part of planning',
-        description: 'Established a Voice of Customer process in APAC alongside product launch standards, so teams could bring advertiser evidence into prioritization; the approach was later extended to global teams.',
-      },
+    metrics: [
+      { label: 'Major product improvements', value: '12' },
+      { label: 'Advertisers compared in pattern checks', value: 'X' },
+      { label: 'VoC reviews per quarter', value: 'X' },
     ],
     outcome:
       'The playbook went into seller conversations, and across my APAC role I helped deliver 12 major product improvements with cross-functional teams, including a feature that let sellers move settled TikTok Shop earnings into their ad accounts.',
@@ -458,115 +470,96 @@ const projectEntries: Project[] = [
     summary: 'Placeholder case study — details and hero image to be added.',
     tags: [],
     context: 'Placeholder — details to be added.',
-    contextPoints: [],
-    solutions: [],
+    challenges: [],
     responsibility: 'Placeholder — details to be added.',
-    actions: [
-      { title: 'Placeholder', description: 'Details to be added.' },
-    ],
+    metrics: [],
     outcome: 'Placeholder — details to be added.',
     takeaway: 'Placeholder — details to be added.',
     placeholder: true,
   },
   {
-    "slug": "customer-service-im-chatbot",
-    "title": "Building Customer Service Live Chat and a Chatbot",
-    "category": "Local Services · Customer Service",
-    "period": "2025.06 — Present",
-    "summary": "Built live chat and a chatbot from scratch to handle more feedback with less manual work: handling time down 50%, CSAT up 20 percentage points.",
-    "tags": [
-      "Customer Service IM",
-      "Chatbot",
-      "Service Operations"
-    ],
-    "context": "Opening a direct support line would bring more feedback, but it also raised a staffing question.",
-    "contextPoints": [
-      "More merchants would reach out through the new live channel, and it was unclear how many requests actually needed a person.",
-      "Satisfaction and handling time had to be tracked through one shared measurement.",
-    ],
-    "solutions": [
-      "The chatbot resolved common questions before they reached an agent, so manual effort did not grow with volume.",
-      "I aligned one shared measurement for CSAT and handling time, tracked from day one of the launch.",
-    ],
-    "responsibility": "I led the rollout plan, aligned product readiness with the outsourced support team, and contributed to building the live chat and chatbot capabilities.",
-    "actions": [
+    slug: 'customer-service-im-chatbot',
+    title: 'Building Customer Service Live Chat and a Chatbot',
+    category: 'Local Services · Customer Service',
+    period: '2025.06 — Present',
+    summary:
+      'Built live chat and a chatbot from scratch to handle more feedback with less manual work: handling time down 50%, CSAT up 20 percentage points.',
+    tags: ['Customer Service IM', 'Chatbot', 'Service Operations'],
+    context:
+      'Opening a direct support line would bring more feedback, but it also raised a staffing question.',
+    challenges: [
       {
-        "title": "Make it easier to ask for help",
-        "description": "Built instant messaging for merchant support so sellers could reach an agent directly and feedback could be tracked in one channel."
+        tag: 'Volume vs Headcount',
+        title: 'More feedback, unclear how much needs a person',
+        desc: 'More merchants would reach out through the new live channel, and it was unclear how many requests actually needed a person.',
+        solution: {
+          title: 'Let the bot take the routine questions',
+          desc: 'I built instant messaging for merchant support so sellers could reach an agent in one channel, and the chatbot resolved routine questions before they reached an agent, so manual effort did not grow with volume.',
+        },
       },
       {
-        "title": "Let the chatbot take the common questions",
-        "description": "The bot resolved routine questions before they reached an agent, so manual effort did not grow with volume."
+        tag: 'Measurement',
+        title: 'No shared yardstick for satisfaction',
+        desc: 'Satisfaction and handling time had to be tracked through one shared measurement, from day one of the launch.',
+        solution: {
+          title: 'Align the team and the measurement',
+          desc: 'I led the rollout plan and aligned product and outsourced support schedules so agents could take live requests from launch, with one way to track satisfaction and handling time.',
+        },
       },
-      {
-        "title": "Get the support team ready for day one",
-        "description": "Aligned product and outsourced support schedules so agents could take live requests from launch, with one way to track satisfaction and handling time."
-      }
     ],
-    "metrics": [
-      {
-        "label": "CSAT",
-        "value": "+20 ppt"
-      },
-      {
-        "label": "Handling time",
-        "value": "−50%"
-      },
-      {
-        "label": "Chatbot containment rate",
-        "value": "50 ppt"
-      }
+    responsibility:
+      'I led the rollout plan, aligned product readiness with the outsourced support team, and contributed to building the live chat and chatbot capabilities.',
+    metrics: [
+      { label: 'CSAT', value: '+20 ppt' },
+      { label: 'Handling time', value: '−50%' },
+      { label: 'Chatbot containment rate', value: '50 ppt' },
     ],
-    "outcome": "CSAT rose 20 percentage points and handling time fell by half, while we received more feedback with less manual support.",
-    "takeaway": "Live chat and the chatbot are not substitutes: self-service handles the common questions, people handle the complex ones, and the combination improves both experience and efficiency."
+    outcome:
+      'CSAT rose 20 percentage points and handling time fell by half, while we received more feedback with less manual support.',
+    takeaway:
+      'Live chat and the chatbot are not substitutes: self-service handles the common questions, people handle the complex ones, and the combination improves both experience and efficiency.',
   },
   {
-    "slug": "merchant-education-enablement",
-    "title": "Scaling Seller Fulfillment Education in Indonesia",
-    "category": "Local Services · Merchant Education",
-    "period": "2025.06 — Present",
-    "summary": "Made Indonesia’s complex fulfillment rules easy for merchants to follow through AI animations, live webinars and one-on-one guidance, with video completion around 80%.",
-    "tags": [
-      "Merchant Enablement",
-      "AI-assisted Content",
-      "Webinars"
-    ],
-    "context": "Indonesian merchants struggled less with the rules themselves than with seeing their consequences for the customer.",
-    "contextPoints": [
-      "Merchants made everyday decisions without seeing what the customer would experience next.",
-      "Complex fulfillment rules had to be taught at scale, across group sessions and key accounts.",
-    ],
-    "solutions": [
-      "Each lesson opened with what the customer would experience next, linking everyday decisions to their customer impact.",
-      "AI animations scaled the rules for groups, webinars walked merchants through them live, and key account sessions tied the rules to real fulfillment issues.",
-    ],
-    "responsibility": "I designed the lesson formats — AI animations, live webinars and one-on-one key account guidance — and checked whether behaviour changed afterwards.",
-    "actions": [
+    slug: 'merchant-education-enablement',
+    title: 'Scaling Seller Fulfillment Education in Indonesia',
+    category: 'Local Services · Merchant Education',
+    period: '2025.06 — Present',
+    summary:
+      'Made Indonesia’s complex fulfillment rules easy for merchants to follow through AI animations, live webinars and one-on-one guidance, with video completion around 80%.',
+    tags: ['Merchant Enablement', 'AI-assisted Content', 'Webinars'],
+    context:
+      'Indonesian merchants struggled less with the rules themselves than with seeing their consequences for the customer.',
+    challenges: [
       {
-        "title": "Start every lesson with what the customer experiences",
-        "description": "Connected each everyday decision to its effect on the customer, so merchants understood why the step mattered."
+        tag: 'Customer View',
+        title: 'Merchants decided without seeing the customer side',
+        desc: 'Merchants made everyday decisions without seeing what the customer would experience next, so the rules read as platform process rather than consequences.',
+        solution: {
+          title: 'Open every lesson with the customer',
+          desc: 'Each lesson opened with what the customer would experience next, linking everyday decisions to their customer impact, and AI animations made the complex rules easier to follow at scale.',
+        },
       },
       {
-        "title": "Use each format for what it does best",
-        "description": "AI animations made complex rules easier to follow at scale, webinars walked groups through the guidance live, and key account conversations tied the same rules to real fulfillment issues."
+        tag: 'Scale',
+        title: 'Complex rules had to be taught at scale',
+        desc: 'Complex fulfillment rules had to be taught across group sessions and key accounts, without losing the specifics that decide whether a merchant follows them.',
+        solution: {
+          title: 'Use each format for what it does best',
+          desc: 'Webinars walked groups through the guidance live and key account sessions tied the same rules to real fulfillment issues; I then tracked video completion, tool adoption and refunds to decide which lessons needed rework.',
+        },
       },
-      {
-        "title": "Check whether behavior changed afterwards",
-        "description": "Tracked video completion, tool adoption and refunds to decide which lessons needed rework."
-      }
     ],
-    "metrics": [
-      {
-        "label": "Tool adoption",
-        "value": "+40%"
-      },
-      {
-        "label": "Merchant-fault refund rate",
-        "value": "−20%"
-      }
+    responsibility:
+      'I designed the lesson formats — AI animations, live webinars and one-on-one key account guidance — and checked whether behaviour changed afterwards.',
+    metrics: [
+      { label: 'Tool adoption', value: '+40%' },
+      { label: 'Merchant-fault refund rate', value: '−20%' },
+      { label: 'Video completion', value: '≈80%' },
     ],
-    "outcome": "Video completion was about 80%, with satisfaction of 100% for video courses and 90% for webinars; training and direct support contributed to a 40% increase in tool adoption and a 20% drop in the merchant-fault refund rate.",
-    "takeaway": "Rules often fail to land because they are explained as a platform process; explaining consequences from the customer’s side is what makes merchants follow them."
+    outcome:
+      'Video completion was about 80%, with satisfaction of 100% for video courses and 90% for webinars; training and direct support contributed to a 40% increase in tool adoption and a 20% drop in the merchant-fault refund rate.',
+    takeaway:
+      'Rules often fail to land because they are explained as a platform process; explaining consequences from the customer’s side is what makes merchants follow them.',
   },
   {
     slug: 'ai-ops-workflow-migration',
@@ -583,34 +576,41 @@ const projectEntries: Project[] = [
     ],
     context:
       'Operations kept growing in volume and scenario complexity while decisions still relied on individual judgement.',
-    contextPoints: [
-      'Cases were judged one by one, experience was held by individuals, and information stayed scattered across tools.',
-      'Models, evaluation tools and Agents were ready in Product and Engineering, but no one had connected them to real operations tasks.',
-    ],
-    solutions: [
-      'I interviewed operations staff and screened candidate steps by frequency, repeatability and verifiability to choose pilot scenarios.',
-      'I turned the needs into scenario definitions, inputs and outputs, acceptance criteria and the human–AI split, with human review checkpoints and a feedback loop.',
+    challenges: [
+      {
+        tag: 'Discovery',
+        title: 'Judgement lived with individuals',
+        desc: 'Cases were judged one by one, experience was held by individuals, and information stayed scattered across tools; some steps were standard enough for AI, while others first needed more complete information or clearer business standards.',
+        solution: {
+          title: 'Screen steps by frequency and verifiability',
+          desc: 'I interviewed operations staff and mapped how they labelled cases, reviewed decisions and investigated missed risks, then screened candidate steps by frequency, repeatability and verifiability to choose the pilot scenarios.',
+        },
+      },
+      {
+        tag: 'Inputs',
+        title: 'AI was ready, but not connected to real tasks',
+        desc: 'Models, evaluation tools and agents were ready in Product and Engineering, but no one had connected them to the operations work that needed them.',
+        solution: {
+          title: 'Start where the work starts',
+          desc: 'What a reviewer can verify later depends on what was recorded at upload, so I turned the team’s needs into fields contributors complete, information reviewers see and checks the platform runs.',
+        },
+      },
+      {
+        tag: 'Human Checkpoints',
+        title: 'Who verifies the AI’s work',
+        desc: 'Handing a step to AI raised a design question: which decisions the agent owns, and where a person still confirms the result.',
+        solution: {
+          title: 'Design the checkpoints and the feedback loop',
+          desc: 'For each pilot I mapped the steps the agent owns and the points where a person confirms the result, and set up a feedback loop where good cases become templates and failures become evaluation cases.',
+        },
+      },
     ],
     responsibility:
       'I led workflow discovery and turned business needs into scenario definitions, inputs and outputs, acceptance criteria and the human–AI division of labour.',
-    discovery:
-      'Mapping end-to-end tasks showed that some steps were standardized enough for AI, while others first needed more complete information, more stable inputs or clearer business standards. Prioritizing by frequency, repeatability and verifiability pointed to the right pilot scenarios.',
-    actions: [
-      {
-        title: 'Decide what is actually ready for AI',
-        description:
-          'Interviewed operations staff and mapped how they labeled cases, reviewed decisions and investigated missed risks, then screened candidate steps by frequency, repeatability and verifiability.',
-      },
-      {
-        title: 'Start where the work starts',
-        description:
-          'What a reviewer can verify later depends on what was recorded at upload, so I turned the team’s needs into fields contributors complete, information reviewers see and checks the platform runs.',
-      },
-      {
-        title: 'Design who checks the AI’s work',
-        description:
-          'For each pilot I mapped the steps the agent owns and the points where a person confirms the result, and set up a feedback loop where good cases become templates and failures become evaluation cases.',
-      },
+    metrics: [
+      { label: 'Pilot scenarios defined', value: 'X' },
+      { label: 'Human review checkpoints', value: 'X' },
+      { label: 'Cycle-time impact', value: 'X' },
     ],
     outcome:
       'Completed workflow discovery and opportunity identification, and produced a migration plan covering task design, human review checkpoints, rollout enablement and ongoing evaluation. Solution design complete; impact pending validation.',
