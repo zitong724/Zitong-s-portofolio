@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Eye, RotateCcw, RefreshCw, Lightbulb, Wrench } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
 
@@ -11,6 +11,33 @@ export interface FlipCardData {
 
 interface ChallengeCardsProps {
   cards: FlipCardData[];
+}
+
+function ScrollArea({ children }: { children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [flags, setFlags] = useState({ more: false, atEnd: false });
+
+  const measure = () => {
+    const el = ref.current;
+    if (!el) return;
+    const more = el.scrollHeight - el.clientHeight > 2;
+    const atEnd = el.scrollTop + el.clientHeight >= el.scrollHeight - 2;
+    setFlags(prev => (prev.more === more && prev.atEnd === atEnd ? prev : { more, atEnd }));
+  };
+
+  useEffect(() => {
+    measure();
+  });
+
+  return (
+    <div
+      ref={ref}
+      className={`flip-scroll${flags.more && !flags.atEnd ? ' has-more' : ''}`}
+      onScroll={measure}
+    >
+      {children}
+    </div>
+  );
 }
 
 export function ChallengeCards({ cards }: ChallengeCardsProps) {
@@ -65,7 +92,9 @@ export function ChallengeCards({ cards }: ChallengeCardsProps) {
                 </div>
               )}
               {card.title && <h3 className="flip-title">{card.title}</h3>}
-              <p className="flip-challenge">{card.desc}</p>
+                <ScrollArea>
+                  <p className="flip-challenge">{card.desc}</p>
+                </ScrollArea>
                 <span className="flip-foot">
                   <RefreshCw size={13} aria-hidden="true" /> {t.tapToReveal}
                 </span>
@@ -76,13 +105,15 @@ export function ChallengeCards({ cards }: ChallengeCardsProps) {
                   <span className="flip-face-icon" aria-hidden="true"><Wrench size={15} /></span>
                 </div>
                 {card.solution?.title && <h3 className="flip-title">{card.solution.title}</h3>}
-                {card.solution?.points ? (
-                  <ul className="flip-solution-list">
-                    {card.solution.points.map(point => <li key={point}>{point}</li>)}
-                  </ul>
-                ) : (
-                  <p className="flip-solution">{card.solution?.desc}</p>
-                )}
+                <ScrollArea>
+                  {card.solution?.points ? (
+                    <ul className="flip-solution-list">
+                      {card.solution.points.map(point => <li key={point}>{point}</li>)}
+                    </ul>
+                  ) : (
+                    <p className="flip-solution">{card.solution?.desc}</p>
+                  )}
+                </ScrollArea>
                 <span className="flip-foot flip-foot-revealed">{t.solutionRevealed}</span>
               </div>
             </div>
