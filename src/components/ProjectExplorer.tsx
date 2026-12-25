@@ -3,10 +3,13 @@ import { getProjectImage } from '@/data/projectImages';
 import type { Project } from '@/data/portfolio';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { ArrowRight } from 'lucide-react';
-import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 
 /** 「全部」筛选值；其余取值等于 PROJECT_GROUPS 的 group.id */
 const ALL = 'all';
+
+/** 站点顶部固定导航占用的高度（首页当前无固定顶栏，留 0 以便日后加入时统一扣减） */
+const SITE_TOP_OFFSET = 0;
 
 function groupSlugMatch(hash: string): string | null {
   const match = hash.replace(/^#/, '').match(/^projects\/([a-z0-9-]+)$/);
@@ -21,7 +24,6 @@ export function ProjectExplorer({ projects }: { projects: Project[] }) {
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const filterRef = useRef<HTMLDivElement>(null);
   const sentinelRef = useRef<HTMLDivElement>(null);
-  const anchorTop = useRef<number | null>(null);
 
   const tabs = [
     { id: ALL, label: t.allGroups },
@@ -55,19 +57,24 @@ export function ProjectExplorer({ projects }: { projects: Project[] }) {
 
   const selectTab = (id: string) => {
     if (id === active) return;
-    anchorTop.current = filterRef.current?.getBoundingClientRect().top ?? null;
     setActive(id);
   };
 
-  // 切换后把「#projects 标题」附近的位置钉住，避免内容变短导致整页上跳
-  useLayoutEffect(() => {
-    if (anchorTop.current === null) return;
-    const top = filterRef.current?.getBoundingClientRect().top;
-    if (typeof top === 'number') {
-      const delta = top - anchorTop.current;
-      if (Math.abs(delta) > 1) window.scrollBy(0, delta);
-    }
-    anchorTop.current = null;
+  // 切换后（列表已更新）把「精选项目」区块顶部滚回视口顶部：
+  // 仅当区块顶部已滚出视口上方时才滚，避免在顶部点 tab 时抖动
+  useEffect(() => {
+    const section = filterRef.current?.closest('section');
+    if (!section) return;
+    const frame = requestAnimationFrame(() => {
+      const top = section.getBoundingClientRect().top;
+      if (top >= -1) return;
+      const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({
+        top: Math.max(0, window.scrollY + top - SITE_TOP_OFFSET),
+        behavior: reduced ? 'auto' : 'smooth',
+      });
+    });
+    return () => cancelAnimationFrame(frame);
   }, [active]);
 
   const handleKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
