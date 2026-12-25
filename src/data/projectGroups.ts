@@ -46,7 +46,7 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
       en: 'Standing up a market from scratch: team, ways of working, product and revenue.',
       zh: '从零搭起一个市场：团队、协作方式、产品与收入。',
     },
-    slugs: ['product-marketing-eu', 'eu-business-zero-to-one', 'budget-planning-tools'],
+    slugs: ['eu-business-zero-to-one', 'product-marketing-eu', 'budget-planning-tools'],
   },
 ];
 
