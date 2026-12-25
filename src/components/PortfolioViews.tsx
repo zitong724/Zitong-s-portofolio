@@ -57,9 +57,9 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
         )}
         {hasDetails && (
           <div id={detailsId} hidden={!expanded} className="experience-details">
-            <p className="experience-achievement-lead">{item.achievement}</p>
             {item.highlights.length > 0 && (
               <ul className="experience-highlights">
+                <li className="experience-achievement-lead">{t.resultLabel}{item.achievement}</li>
                 {item.highlights.map((text, index) => (
                   <li key={text}>
                     {text}
