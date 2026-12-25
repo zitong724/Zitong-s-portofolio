@@ -11,6 +11,7 @@ export interface FlipCardData {
 
 interface ChallengeCardsProps {
   cards: FlipCardData[];
+  tall?: boolean;
 }
 
 function ScrollArea({ children }: { children: ReactNode }) {
@@ -40,7 +41,7 @@ function ScrollArea({ children }: { children: ReactNode }) {
   );
 }
 
-export function ChallengeCards({ cards }: ChallengeCardsProps) {
+export function ChallengeCards({ cards, tall = false }: ChallengeCardsProps) {
   const { t } = useLanguage();
   const [flipped, setFlipped] = useState<boolean[]>(() => cards.map(() => false));
 
@@ -80,7 +81,7 @@ export function ChallengeCards({ cards }: ChallengeCardsProps) {
           </button>
         </div>
       </div>
-      <div className="challenge-card-grid">
+      <div className={`challenge-card-grid${tall ? ' is-tall' : ''}`}>
         {cards.map((card, index) => (
           <button
             type="button"

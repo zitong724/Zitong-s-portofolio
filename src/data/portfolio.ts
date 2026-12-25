@@ -149,7 +149,7 @@ export interface ProjectChallenge {
   tag: string;
   title: string;
   desc: string;
-  solution: { title: string; desc: string };
+  solution: { title: string; desc?: string; points?: string[] };
 }
 
 export interface Project {
@@ -168,6 +168,7 @@ export interface Project {
   parentSlug?: string;
   projectSlugs?: string[];
   placeholder?: boolean;
+  tallCards?: boolean;
 }
 
 const projectEntries: Project[] = [
@@ -372,44 +373,71 @@ const projectEntries: Project[] = [
   {
     slug: 'seller-outreach-system',
     title: 'Rebuilding the Seller Outreach System',
-    category: 'Outreach Tools · Global Operations',
+    category: 'Outreach Governance · Global Operations',
     period: '2022.04 — 2023.10',
     summary:
-      'Rebuilt the seller outreach tool and its sending process: simpler repetitive edits, better reliability, and one set of practices for routine sends and failures.',
-    tags: ['Outreach Tools', 'Workflow Design', 'Global Operations'],
+      'Seller outreach had turned into a volume game: messages multiplied while fewer sellers read them, and anyone with publish rights could put a popup on every screen. I rebuilt it around market owners, channel tiers and quotas, and an approval flow that has to justify every high-interference send.',
+    tags: ['Outreach Governance', 'Process Design', 'Global Operations'],
+    tallCards: true,
     context:
-      'Every seller outreach message went through a slow, inconsistent manual process.',
+      'Three things were true at once: sellers were drowning in messages, nobody owned the outcome, and the loudest channels were being used as a shortcut.',
     challenges: [
       {
-        tag: 'Manual Editing',
-        title: 'Repetitive edits before every send',
-        desc: 'Local teams created the task, edited the email and sent it themselves, and repetitive editing took too long.',
+        tag: 'Message Overload',
+        title: 'More messages, fewer readers',
+        desc:
+          'Tier-4+ sellers got roughly 5k in-app messages a month, yet 65% of sellers and 10% of Tier-4+ partners opened none of them, and announcements often sat below a 1% open rate. Email volume grew 70× in a year — 171k in March 2022 to 12.2M in March 2023 — while its open rate fell from 38.54% to 8.45% (−30.1pp). Inbox was the most used channel and the least opened, worst in ID, MY, PH and TH, and marketing did worse than store operations. The habit behind it was “the more reach the better”, against an audience already split into not aware, not clear and not interested.',
         solution: {
-          title: 'Rebuild the tool around the real steps',
-          desc: 'I walked through each market’s steps for creating a task, found where repetitive editing, waiting and rework piled up, then simplified repetitive edits and improved reliability with the team; editing time alone fell by 70%.',
+          title: 'Tier the channels, then cap them',
+          points: [
+            'Three interruption tiers: Tier 1 only GEC’s most important notices — SC toast 2/mo, SC popup 3/mo (1 per team), App Push 12/mo (4 per team), email 3/wk.',
+            'Tier 2: SC banner 8/mo, live 7 days each. Tier 3 stays open: 6 announcements a week.',
+            'Priority by importance × urgency: order, appeal, IM and service uncapped but never to All; marketing 2 per user a week; recruitment 1, never to All.',
+            'Message-to-All SOP: PSO, GNE and Ops only — 8 a month, 2 a day max, a written reason and POC sign-off.',
+          ],
         },
       },
       {
-        tag: 'Failures',
-        title: 'Every market handled failures differently',
-        desc: 'Delivery failures were handled differently in each market, with no shared contingency plan.',
+        tag: 'Governance',
+        title: '70+ people could publish, nobody owned the result',
+        desc:
+          '70+ POCs held publish or approval rights — including new hires and interns — across 10+ teams, 9 markets and 8 channels, and no local owner was accountable for the seller experience or the result. Requests collided: four teams sent recall emails, Ops and GNE repeated one policy, three AM POCs each sent up to seven messages a week. Content failed on its own — wrong feature names, machine translation, English copy with Bahasa images, broken links — while the editor did not always save, data was hard to query and POCs kept changing.',
         solution: {
-          title: 'One process for sends and failures',
-          desc: 'I revised the operating procedures and the contingency plan, so every market had a standard for routine sends and a fallback when something went wrong; tool stability reached 99%.',
+          title: 'Give each market an owner, and make approval real',
+          points: [
+            'OMO: a named owner per market with the power to say no, measured on campaign open rate and CSAT — live in six SEA markets (ID, TH, VN, MY, PH, SG) plus CB, SG and TH confirmed.',
+            'Four roles — Publisher, Approver, Owner, Market PSO: publishing centralised now, everyone later within productised permissions; eight recurring owner jobs, from quota gatekeeping to the biweekly sync.',
+            'Approval: Business POC → PR → optional Legal (1–3 days each), then online four-eye sign-off with a checklist; long term, permissions capped by team.',
+          ],
+        },
+      },
+      {
+        tag: 'Channel Abuse',
+        title: 'Popups and push were doing GTM’s job',
+        desc:
+          'High-interference channels became a shortcut for going to market: GNE used popups to close a policy-education OKR, CB Ops used popups to pull sellers into groups, SG PSO pushed an old tool through App Push, and one team asked for a popup every day for a week. Then came the incidents — 90 people mis-sent a UPS deactivation notice to 90k UK sellers, unrecallable, which turned into spam complaints and a PR issue that needed an apology letter; a test email reached 282,481 people (77,028 clicks, 27.27%); a recall email with the wrong subject went to about 110k warm leads.',
+        solution: {
+          title: 'Say what outreach is not for, then tighten the gate',
+          points: [
+            'Principles: outreach is not a universal answer — fix the car before asking people to drive it; let the feature explain itself; less is more; refine the audience; content drives an action.',
+            'Content guidelines: four questions before sending, subject within 10 words, body with time, impact, CTA and reasons, no watermarks, Academy links.',
+            'Bad-case library built from the real incidents; high-interference channels closed to all but GEC’s most important notices; All needs a reason plus POC approval.',
+            'System messages merged and retired so one policy stops arriving three times.',
+          ],
         },
       },
     ],
     responsibility:
-      'I led the product operations rebuild of the outreach tool, redesigned how regional teams create outreach tasks, and rewrote the failure-response process.',
-    outcome:
-      'Email editing time fell 70% and tool stability reached 99%; markets now follow one process for routine sends and failures instead of relying on individual judgement.',
-    takeaway:
-      'The outreach experience is not just the moment someone hits send: every edit before it and every failure after it decides whether a team has to work late.',
+      'As Global Outreach PSO I owned outreach strategy, rules and process governance. In the One-Pager “Outreach teams” split I covered Product-Strategy (frequency caps and quotas, cross-channel logic, message types and priority) plus the content creation, publishing and approval modules of Process. I drafted the One-Pager, Market Owner Manual, Content Creation Guidelines, Message Approval Guidelines, the bad-case collection and the SOP Optimisation Project, confirmed each market’s owner and POCs, explained the popup SOP, and turned monthly data analysis into biweekly syncs and quarterly reviews.',
     metrics: [
-      { label: 'Email editing time', value: '−70%' },
-      { label: 'Tool stability', value: '99%' },
-      { label: 'Markets on one process', value: 'X' },
+      { label: 'Governance documents finalised', value: '6' },
+      { label: 'Markets with an outreach owner', value: '6 SEA + CB' },
+      { label: 'All-audience send ceiling', value: '8 / mo' },
     ],
+    outcome:
+      'Six core governance documents were finalised — the One-Pager, Market Owner Manual, Content Creation Guidelines, Message Approval Guidelines, the bad-case collection and the SOP Optimisation Project — and outreach owners were in place across six SEA markets plus CB, with the SG and TH staffing changes confirmed. Quota ceilings on high-interference channels, a second approval for All-audience sends and online four-eye approval are written into the SOP and running; the three incidents are what pushed all three through. A baseline and a review loop now exist too: channel usage and open rates by market, channel and message type, a full-message analysis across 9.2–9.30, historical benchmarks, and a monthly analysis → biweekly sync → quarterly review → SOP update cycle. The editor rebuild, full-funnel cross-channel data, moving approval fully online, strategy productisation and the Q3 “100% adoption of operational message templates” target are in progress or planned, not finished.',
+    takeaway:
+      'Governance is not one more approval step: it starts with naming who owns the result and what must never be sent. Quotas and tiers only work when someone is actually allowed to say no.',
   },
   {
     slug: 'apac-inbound-voc',
