@@ -180,6 +180,7 @@ export interface Project {
   projectSlugs?: string[];
   placeholder?: boolean;
   tallCards?: boolean;
+  loopSummary?: string;
   model?: ProjectModel;
 }
 
@@ -546,6 +547,8 @@ const projectEntries: Project[] = [
         },
       },
     ],
+    loopSummary:
+      'The loop is four stages: collect (regional interviews and market visits, recurring issues from support tickets, customer context and scenarios from sales), consolidate and verify (one description and product classification, merging similar feedback within and across regions, filling evidence gaps), review (product teams calibrate the need, set priority and name an owner), and track delivery (needs more evidence, in review, adopted, in build or testing, live — plus validation and rollout after launch). What product cannot solve moves to education, guidance or operational support, and the manual work that remains becomes the next round of platform requirements.',
     responsibility:
       'I led VOC as the project owner: defining the goal and first-phase scope, splitting the four-stage SOP across teams, setting research and requirement standards, running reviews and biweekly follow-ups, and specifying the platform — AI-assisted analysis and dashboards. On the research side I built the three-step interview preparation and separated business-led from product-led studies; on the delivery side I pushed requirements into product iteration and tracked validation and adoption after launch.',
     metrics: [
@@ -557,32 +560,6 @@ const projectEntries: Project[] = [
       'The loop runs end to end: one intake, regional and cross-region merging rules, shared statuses and biweekly reviews; regional teams used it to push a number of requirements through, some now live across payment experience, campaign setup and management, creative performance reporting and lead signal passback. Live features keep going through testing, sales and customer communication and adoption tracking, and problems that cannot be solved by product move into education, guidance or operational support. Research left behind interview preparation templates, an interview standard and a requirement quality framework that separate the solution a customer proposes from the problem to solve. On the platform side, requirements and an AI parsing pilot are done — structured pain-point categories, causes and verbatims with defined quality checks — while the full platform and wider channel integration are still being built in stages.',
     takeaway:
       'Customer voice is worth little as a pile of feedback; it matters once it can be verified into a pattern, argued into a priority, and checked again after launch. Build the loop first — then there is something worth productising.',
-    model: {
-      tocLabel: 'The loop',
-      title: 'One loop that connects customer voice to product decisions',
-      subtitle: 'Four stages, each with an owner, a deliverable and a status.',
-      pillars: [
-        {
-          label: 'Inputs',
-          role: 'One entry point first',
-          items: ['Regional interviews and market visits', 'Sales conversations', 'Support tickets', 'Internal product testing', 'Usage and performance data'],
-        },
-        {
-          label: 'Rules and standards',
-          role: 'Make the input usable',
-          items: ['Requirement template with evidence', 'Regional and cross-region merging', 'Shared status definitions', 'Biweekly review', 'Monthly recognition'],
-        },
-      ],
-      flowTitle: 'The four stages',
-      flowNote: 'Every stage has an owner, a deliverable and a status',
-      steps: [
-        { title: 'Collect', desc: 'Interviews · tickets · sales context' },
-        { title: 'Consolidate and verify', desc: 'One description · merge · evidence' },
-        { title: 'Review', desc: 'Priority · owner · product action' },
-        { title: 'Track delivery', desc: 'Status · validation · adoption' },
-      ],
-      loop: 'After launch the team keeps watching adoption and impact; problems product cannot solve move to education or operational support, and the manual work that remains becomes the next platform requirement (AI analysis plus dashboards).',
-    },
   },
   {
     slug: 'voc-system',

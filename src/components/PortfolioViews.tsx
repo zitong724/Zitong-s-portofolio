@@ -181,6 +181,9 @@ export function ProjectDetail({ project }: { project: Project }) {
             {project.responsibility ? (
               <p className="detail-overview-role">{project.responsibility}</p>
             ) : null}
+            {project.loopSummary ? (
+              <p className="detail-overview-role">{project.loopSummary}</p>
+            ) : null}
           </div>
         </header>
         <div className="detail-content">
