@@ -565,7 +565,7 @@ const projectEntries: Project[] = [
     slug: 'ai-ops-workflow-migration',
     title: 'Migrating Operations Workflows to AI',
     category: 'AI Product Operations · Workflow Design',
-    period: 'To be added',
+    period: '2026.01 — 2026.06',
     summary:
       'Found the steps in real operations workflows that suited AI, turned the needs into product requirements, and designed the human checkpoints and feedback loop around them.',
     tags: [

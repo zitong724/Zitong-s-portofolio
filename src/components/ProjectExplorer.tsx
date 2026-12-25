@@ -1,9 +1,9 @@
-import { PROJECT_GROUPS, getProjectNumber } from '@/data/projectGroups';
+import { PROJECT_GROUPS, PROJECT_ORDER, getProjectNumber } from '@/data/projectGroups';
 import { getProjectImage } from '@/data/projectImages';
 import type { Project } from '@/data/portfolio';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { ArrowRight } from 'lucide-react';
-import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
+import { Fragment, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
 
 /** 「全部」筛选值；其余取值等于 PROJECT_GROUPS 的 group.id */
 const ALL = 'all';
@@ -17,8 +17,10 @@ function groupSlugMatch(hash: string): string | null {
 export function ProjectExplorer({ projects }: { projects: Project[] }) {
   const { language, t } = useLanguage();
   const [active, setActive] = useState<string>(ALL);
+  const [stuck, setStuck] = useState(false);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const filterRef = useRef<HTMLDivElement>(null);
+  const sentinelRef = useRef<HTMLDivElement>(null);
   const anchorTop = useRef<number | null>(null);
 
   const tabs = [
@@ -35,6 +37,20 @@ export function ProjectExplorer({ projects }: { projects: Project[] }) {
     applyHash();
     window.addEventListener('hashchange', applyHash);
     return () => window.removeEventListener('hashchange', applyHash);
+  }, []);
+
+  // 吸顶状态：哨兵滚出视口顶部即代表 tab 栏已吸附，用于加底色与分隔线
+  useEffect(() => {
+    const sentinel = sentinelRef.current;
+    if (!sentinel || typeof IntersectionObserver === 'undefined') return;
+    const observer = new IntersectionObserver(
+      entries => {
+        setStuck(!entries[0]?.isIntersecting);
+      },
+      { rootMargin: '0px', threshold: 0 },
+    );
+    observer.observe(sentinel);
+    return () => observer.disconnect();
   }, []);
 
   const selectTab = (id: string) => {
@@ -63,32 +79,50 @@ export function ProjectExplorer({ projects }: { projects: Project[] }) {
     else if (event.key === 'End') next = tabs.length - 1;
     else return;
     event.preventDefault();
-    const target = tabs[next].id;
-    selectTab(target);
+    selectTab(tabs[next].id);
     tabRefs.current[next]?.focus();
   };
 
-  const visibleGroups = active === ALL ? PROJECT_GROUPS : PROJECT_GROUPS.filter(group => group.id === active);
+  // 分组信息只由 tab 承担：All 平铺 P1–P9，选中分组只平铺该组 3 行
+  const visibleSlugs = active === ALL
+    ? PROJECT_ORDER
+    : PROJECT_GROUPS.find(group => group.id === active)?.slugs ?? [];
+  const visibleRows = visibleSlugs
+    .map(slug => projects.find(item => item.slug === slug))
+    .filter((item): item is Project => Boolean(item));
 
   return (
     <>
-      <div className="project-filter" role="tablist" aria-label={t.projectFilter} ref={filterRef} onKeyDown={handleKeyDown}>
+      <div className="project-filter-sentinel" aria-hidden="true" ref={sentinelRef} />
+      <div
+        className={`project-filter${stuck ? ' is-stuck' : ''}`}
+        role="tablist"
+        aria-label={t.projectFilter}
+        ref={filterRef}
+        onKeyDown={handleKeyDown}
+      >
         {tabs.map((tab, index) => (
-          <button
-            key={tab.id}
-            type="button"
-            role="tab"
-            id={`project-tab-${tab.id}`}
-            aria-selected={active === tab.id}
-            aria-controls="projects-panel"
-            tabIndex={active === tab.id ? 0 : -1}
-            ref={element => {
-              tabRefs.current[index] = element;
-            }}
-            onClick={() => selectTab(tab.id)}
-          >
-            {tab.label}
-          </button>
+          <Fragment key={tab.id}>
+            {index > 0 && (
+              <span className="project-filter-sep" aria-hidden="true">
+                →
+              </span>
+            )}
+            <button
+              type="button"
+              role="tab"
+              id={`project-tab-${tab.id}`}
+              aria-selected={active === tab.id}
+              aria-controls="projects-panel"
+              tabIndex={active === tab.id ? 0 : -1}
+              ref={element => {
+                tabRefs.current[index] = element;
+              }}
+              onClick={() => selectTab(tab.id)}
+            >
+              {tab.label}
+            </button>
+          </Fragment>
         ))}
       </div>
       <div
@@ -99,61 +133,37 @@ export function ProjectExplorer({ projects }: { projects: Project[] }) {
         aria-labelledby={`project-tab-${active}`}
         tabIndex={-1}
       >
-        <div className={`project-groups${active === ALL ? '' : ' is-filtered'}`}>
-          {visibleGroups.map(group => {
-            const groupProjects = group.slugs
-              .map(slug => projects.find(item => item.slug === slug))
-              .filter((item): item is Project => Boolean(item));
-            if (groupProjects.length === 0) return null;
+        <div className="project-list">
+          {visibleRows.map(item => {
+            const number = getProjectNumber(item.slug) - 1;
+            const image = getProjectImage(item.slug, language);
             return (
-              <div className="project-group" key={group.id}>
-                {active === ALL && (
-                  <>
-                    <div className="project-group-head">
-                      <span className="project-group-index">
-                        {String(PROJECT_GROUPS.findIndex(item => item.id === group.id) + 1).padStart(2, '0')}
-                      </span>
-                      <h3 className="project-group-title">{group.name[language]}</h3>
-                      <span className="project-group-rule" />
-                    </div>
-                    <p className="project-group-desc">{group.description[language]}</p>
-                  </>
-                )}
-                <div className="project-list">
-                  {groupProjects.map(item => {
-                    const number = getProjectNumber(item.slug) - 1;
-                    const image = getProjectImage(item.slug, language);
-                    return (
-                      <a
-                        className="project-row"
-                        key={item.slug}
-                        href={`#project/${item.slug}`}
-                        aria-labelledby={`project-title-${item.slug}`}
-                      >
-                        <div className={`project-cover ${image ? 'project-cover-image' : `project-cover-${number % 3}`}`} aria-hidden="true">
-                          {image ? (
-                            <img src={image.src} alt="" width={image.width} height={image.height} loading="lazy" decoding="async" />
-                          ) : (
-                            <span className="project-cover-number">P{number + 1}</span>
-                          )}
-                        </div>
-                        <div className="project-body">
-                          <h3 id={`project-title-${item.slug}`} className={image?.hasTitle ? 'visually-hidden' : undefined}>
-                            {item.title}
-                          </h3>
-                          <p className="row-copy">{item.summary}</p>
-                          <ul className="tags" aria-label={t.focusAreas}>
-                            {item.tags.map(tag => <li key={tag}>{tag}</li>)}
-                          </ul>
-                          <span className="read-case">
-                            {t.viewProject} <ArrowRight size={15} />
-                          </span>
-                        </div>
-                      </a>
-                    );
-                  })}
+              <a
+                className="project-row"
+                key={item.slug}
+                href={`#project/${item.slug}`}
+                aria-labelledby={`project-title-${item.slug}`}
+              >
+                <div className={`project-cover ${image ? 'project-cover-image' : `project-cover-${number % 3}`}`} aria-hidden="true">
+                  {image ? (
+                    <img src={image.src} alt="" width={image.width} height={image.height} loading="lazy" decoding="async" />
+                  ) : (
+                    <span className="project-cover-number">P{number + 1}</span>
+                  )}
                 </div>
-              </div>
+                <div className="project-body">
+                  <h3 id={`project-title-${item.slug}`} className={image?.hasTitle ? 'visually-hidden' : undefined}>
+                    {item.title}
+                  </h3>
+                  <p className="row-copy">{item.summary}</p>
+                  <ul className="tags" aria-label={t.focusAreas}>
+                    {item.tags.map(tag => <li key={tag}>{tag}</li>)}
+                  </ul>
+                  <span className="read-case">
+                    {t.viewProject} <ArrowRight size={15} />
+                  </span>
+                </div>
+              </a>
             );
           })}
         </div>
