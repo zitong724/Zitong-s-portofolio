@@ -65,7 +65,7 @@ body { background: var(--paper); color: var(--ink); }
 .experience-row h3 { font-size: 19px; line-height: 1.5; font-weight: 650; }
 .job-role { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.8; }
 .row-copy { font-size: 14px; color: var(--muted); line-height: 1.85; margin-top: 14px; }
-.experience-achievement { font-size: 13.5px; color: var(--ink); font-weight: 500; line-height: 1.8; margin-top: 8px; max-width: 640px; }
+.experience-achievement { font-size: 13.5px; color: var(--ink); font-weight: 400; line-height: 1.8; margin-top: 8px; max-width: 640px; }
 .job-location { color: var(--muted); font-size: 10px; margin-top: 4px; }
 .experience-highlights { display: grid; gap: 11px; margin-top: 18px !important; color: var(--muted); font-size: 13px; line-height: 1.9; }
 .experience-highlights li { position: relative; padding-left: 13px; }
