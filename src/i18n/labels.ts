@@ -58,6 +58,8 @@ export const englishLabels = {
   explored: 'Explored',
   tapToReveal: 'Tap to reveal solution',
   solutionRevealed: 'Solution revealed',
+  projectFilter: 'Filter selected projects by category',
+  allGroups: 'All',
 };
 
 export type Labels = Record<keyof typeof englishLabels, string>;
@@ -92,4 +94,6 @@ export const chineseLabels: Labels = {
   explored: '已查看',
   tapToReveal: '点击查看对策',
   solutionRevealed: '对策已揭示',
+  projectFilter: '按分类筛选精选项目',
+  allGroups: '全部',
 };

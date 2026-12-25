@@ -1,24 +1,12 @@
 import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
-import { PROJECT_GROUPS } from '@/data/projectGroups';
-import { getProjectImage } from '@/data/projectImages';
 import { DetailToc, type TocItem } from './DetailToc';
+import { ProjectExplorer } from './ProjectExplorer';
 import { ChallengeCards } from './ChallengeCards';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Calendar, ChevronDown, Printer, Quote } from 'lucide-react';
 import { useId, useState } from 'react';
 import type { experiences as ExperienceData } from '@/data/portfolio';
-
-export function Tags({ items }: { items: string[] }) {
-  const { t } = useLanguage();
-  return (
-    <ul className="tags" aria-label={t.focusAreas}>
-      {items.map(tag => (
-        <li key={tag}>{tag}</li>
-      ))}
-    </ul>
-  );
-}
 
 function ProjectMetrics({ items }: { items: Project['metrics'] }) {
   const { t } = useLanguage();
@@ -84,7 +72,7 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
 }
 
 export function HomeContent() {
-  const { language, t, content: { profile, projects, experiences, education } } = useLanguage();
+  const { t, content: { profile, projects, experiences, education } } = useLanguage();
   const visibleProjects = projects.filter(item => !item.placeholder);
   return (
     <>
@@ -128,59 +116,7 @@ export function HomeContent() {
           <h2>{t.projects}</h2>
           <span className="heading-rule" />
         </div>
-        <div className="project-groups">
-          {PROJECT_GROUPS.map((group, groupIndex) => {
-            const groupProjects = group.slugs
-              .map(slug => visibleProjects.find(item => item.slug === slug))
-              .filter((item): item is Project => Boolean(item));
-            if (groupProjects.length === 0) return null;
-            const offset = PROJECT_GROUPS
-              .slice(0, groupIndex)
-              .reduce((total, previous) => total + previous.slugs.length, 0);
-            return (
-              <div className="project-group" key={group.id}>
-                <div className="project-group-head">
-                  <span className="project-group-index">{String(groupIndex + 1).padStart(2, '0')}</span>
-                  <h3 className="project-group-title">{group.name[language]}</h3>
-                  <span className="project-group-rule" />
-                </div>
-                <p className="project-group-desc">{group.description[language]}</p>
-                <div className="project-list">
-                  {groupProjects.map((item, indexInGroup) => {
-                    const number = offset + indexInGroup;
-                    const image = getProjectImage(item.slug, language);
-                    return (
-                      <a
-                        className="project-row"
-                        key={item.slug}
-                        href={`#project/${item.slug}`}
-                        aria-labelledby={`project-title-${item.slug}`}
-                      >
-                        <div className={`project-cover ${image ? 'project-cover-image' : `project-cover-${number % 3}`}`} aria-hidden="true">
-                          {image ? (
-                            <img src={image.src} alt="" width={image.width} height={image.height} loading="lazy" decoding="async" />
-                          ) : (
-                            <span className="project-cover-number">P{number + 1}</span>
-                          )}
-                        </div>
-                        <div className="project-body">
-                          <h3 id={`project-title-${item.slug}`} className={image?.hasTitle ? 'visually-hidden' : undefined}>
-                            {item.title}
-                          </h3>
-                          <p className="row-copy">{item.summary}</p>
-                          <Tags items={item.tags} />
-                          <span className="read-case">
-                            {t.viewProject} <ArrowRight size={15} />
-                          </span>
-                        </div>
-                      </a>
-                    );
-                  })}
-                </div>
-              </div>
-            );
-          })}
-        </div>
+        <ProjectExplorer projects={visibleProjects} />
       </section>
       <section id="education" className="content-section">
         <div className="section-heading">

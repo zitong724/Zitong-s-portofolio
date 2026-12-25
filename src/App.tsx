@@ -55,7 +55,11 @@ export default function Page() {
     } else if (isDetail) {
       document.getElementById('main-content')?.focus({ preventScroll: true });
       window.scrollTo({ top: 0, behavior: 'instant' });
-    } else if (hash)
+    } else if (hash.startsWith('projects/'))
+      document
+        .getElementById('projects')
+        ?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    else if (hash)
       document
         .getElementById(hash)
         ?.scrollIntoView({ behavior: 'instant', block: 'start' });
