@@ -42,7 +42,7 @@ export const experiences: Experience[] = [
       'Built a live chat system for customer support and a chatbot, increasing the volume of customer feedback while reducing the need for manual support; delivered CSAT +20 ppt, handling time −50%, chatbot containment rate 50 ppt.',
     ],
     clients: [] as string[],
-    projectSlugs: ['customer-service-im-chatbot', 'merchant-education-enablement'],
+    projectSlugs: ['customer-service-im-chatbot'],
   },
   {
     period: '2023.10 — 2025.06',
@@ -548,48 +548,6 @@ const projectEntries: Project[] = [
       'Live chat and the chatbot are not substitutes: self-service handles the common questions, people handle the complex ones, and the combination improves both experience and efficiency.',
   },
   {
-    slug: 'merchant-education-enablement',
-    title: 'Scaling Seller Fulfillment Education in Indonesia',
-    category: 'Local Services · Merchant Education',
-    period: '2025.06 — Present',
-    summary:
-      'Made Indonesia’s complex fulfillment rules easy for merchants to follow through AI animations, live webinars and one-on-one guidance, with video completion around 80%.',
-    tags: ['Merchant Enablement', 'AI-assisted Content', 'Webinars'],
-    context:
-      'Indonesian merchants struggled less with the rules themselves than with seeing their consequences for the customer.',
-    challenges: [
-      {
-        tag: 'Customer View',
-        title: 'Merchants decided without seeing the customer side',
-        desc: 'Merchants made everyday decisions without seeing what the customer would experience next, so the rules read as platform process rather than consequences.',
-        solution: {
-          title: 'Open every lesson with the customer',
-          desc: 'Each lesson opened with what the customer would experience next, linking everyday decisions to their customer impact, and AI animations made the complex rules easier to follow at scale.',
-        },
-      },
-      {
-        tag: 'Scale',
-        title: 'Complex rules had to be taught at scale',
-        desc: 'Complex fulfillment rules had to be taught across group sessions and key accounts, without losing the specifics that decide whether a merchant follows them.',
-        solution: {
-          title: 'Use each format for what it does best',
-          desc: 'Webinars walked groups through the guidance live and key account sessions tied the same rules to real fulfillment issues; I then tracked video completion, tool adoption and refunds to decide which lessons needed rework.',
-        },
-      },
-    ],
-    responsibility:
-      'I designed the lesson formats — AI animations, live webinars and one-on-one key account guidance — and checked whether behaviour changed afterwards.',
-    metrics: [
-      { label: 'Tool adoption', value: '+40%' },
-      { label: 'Merchant-fault refund rate', value: '−20%' },
-      { label: 'Video completion', value: '≈80%' },
-    ],
-    outcome:
-      'Video completion was about 80%, with satisfaction of 100% for video courses and 90% for webinars; training and direct support contributed to a 40% increase in tool adoption and a 20% drop in the merchant-fault refund rate.',
-    takeaway:
-      'Rules often fail to land because they are explained as a platform process; explaining consequences from the customer’s side is what makes merchants follow them.',
-  },
-  {
     slug: 'ai-ops-workflow-migration',
     title: 'Migrating Operations Workflows to AI',
     category: 'AI Product Operations · Workflow Design',
@@ -655,7 +613,6 @@ const projectOrder = [
   'seller-academy-platforms',
   'seller-outreach-system',
   'customer-service-im-chatbot',
-  'merchant-education-enablement',
   'ai-ops-workflow-migration',
   'voc-system',
 ];

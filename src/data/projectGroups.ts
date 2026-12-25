@@ -31,10 +31,10 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
       zh: '客户运营与行业洞察',
     },
     description: {
-      en: 'Merchant education at scale, fulfillment training and industry insight — turning what clients need into programs and product priorities.',
-      zh: '商家教育的规模化、履约培训与行业洞察——把客户需求变成培训项目与产品优先级。',
+      en: 'Scaling merchant education and turning client insight into product priorities.',
+      zh: '商家教育的规模化，以及把客户洞察变成产品优先级。',
     },
-    slugs: ['seller-academy-platforms', 'merchant-education-enablement', 'apac-inbound-voc'],
+    slugs: ['seller-academy-platforms', 'apac-inbound-voc'],
   },
   {
     id: 'zero-to-one',

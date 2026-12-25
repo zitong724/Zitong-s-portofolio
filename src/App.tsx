@@ -31,10 +31,7 @@ export default function Page() {
 
   useEffect(() => {
     const handleHash = () => {
-      const current = window.location.hash.slice(1);
-      const next = current.replace(/^project\/merchant-enablement-customer-service(?=\/|$)/, 'project/merchant-education-enablement');
-      if (next !== current) window.history.replaceState(window.history.state, '', `#${next}`);
-      setHash(next);
+      setHash(window.location.hash.slice(1));
     };
     handleHash();
     window.addEventListener('hashchange', handleHash);

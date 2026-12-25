@@ -4,8 +4,6 @@ import outreachEn from '@/assets/seller-outreach-system.webp';
 import outreachZh from '@/assets/seller-outreach-system.zh.webp';
 import apacEn from '@/assets/apac-inbound-voc.webp';
 import apacZh from '@/assets/apac-inbound-voc.zh.webp';
-import merchantEn from '@/assets/merchant-education-enablement.webp';
-import merchantZh from '@/assets/merchant-education-enablement.zh.webp';
 import sellerEduEn from '@/assets/seller-academy-platforms.webp';
 import sellerEduZh from '@/assets/seller-academy-platforms.zh.webp';
 import planningEn from '@/assets/budget-planning-tools.webp';
@@ -33,7 +31,6 @@ const projectImages: Record<string, Record<Language, ProjectImage>> = {
   'eu-business-zero-to-one': { en: image(euBusinessEn), zh: image(euBusinessZh) },
   'seller-outreach-system': { en: image(outreachEn), zh: image(outreachZh) },
   'apac-inbound-voc': { en: image(apacEn), zh: image(apacZh) },
-  'merchant-education-enablement': { en: image(merchantEn), zh: image(merchantZh) },
   'seller-academy-platforms': { en: image(sellerEduEn), zh: image(sellerEduZh) },
   'budget-planning-tools': { en: image(planningEn), zh: image(planningZh) },
   'customer-service-im-chatbot': { en: image(customerServiceEn), zh: image(customerServiceZh) },
