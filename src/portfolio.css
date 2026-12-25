@@ -455,3 +455,7 @@ body { background: var(--paper); color: var(--ink); }
   .model-step p { grid-area: d; margin-top: 4px; }
   .model-step-arrow { display: none; }
 }
+
+.experience-inline-link { display: inline-flex; align-items: baseline; gap: 3px; margin-left: 8px; font-size: 12px; color: var(--accent); text-decoration: none; white-space: nowrap; }
+.experience-inline-link:hover { text-decoration: underline; }
+.experience-inline-link > svg { align-self: center; }

@@ -24,6 +24,7 @@ export interface Experience {
   highlights: string[];
   clients: string[];
   projectSlugs: string[];
+  projectLinks?: { highlight: number; slug: string }[];
 }
 
 export const experiences: Experience[] = [
@@ -40,9 +41,14 @@ export const experiences: Experience[] = [
     highlights: [
       'Merchant education & enablement: improved overall fulfillment performance. Contributed to a 40% increase in tool adoption and a 20% reduction in the merchant-fault refund rate through key account guidance and scalable education delivery to more merchants, such as using AI to significantly improve content quality and delivering webinars.',
       'Customer service tool operations: led the rollout of customer service instant messaging and a chatbot, contributing to a 60% reduction in complaint rate and a 50% reduction in handling time.',
+      'Model platform operations: led AI workflow research and migration for the review and labelling team, defining the product operations standard and metric set before and after launch, and supporting four AI product lines at rollout.',
     ],
     clients: [] as string[],
     projectSlugs: ['customer-service-im-chatbot', 'ai-ops-workflow-migration'],
+    projectLinks: [
+      { highlight: 1, slug: 'customer-service-im-chatbot' },
+      { highlight: 2, slug: 'ai-ops-workflow-migration' },
+    ],
   },
   {
     period: '2023.10 — 2025.06',
@@ -61,6 +67,7 @@ export const experiences: Experience[] = [
     ],
     clients: [] as string[],
     projectSlugs: ['apac-inbound-voc', 'voc-system'],
+    projectLinks: [{ highlight: 0, slug: 'apac-inbound-voc' }],
   },
   {
     period: '2022.04 — 2023.10',
@@ -77,6 +84,10 @@ export const experiences: Experience[] = [
     ],
     clients: [] as string[],
     projectSlugs: ['seller-academy-platforms', 'seller-outreach-system'],
+    projectLinks: [
+      { highlight: 0, slug: 'seller-outreach-system' },
+      { highlight: 1, slug: 'seller-academy-platforms' },
+    ],
   },
   {
     period: '2018.06 — 2022.03',
@@ -97,6 +108,11 @@ export const experiences: Experience[] = [
     ],
     clients: [] as string[],
     projectSlugs: ['eu-business-zero-to-one', 'product-marketing-eu', 'budget-planning-tools'],
+    projectLinks: [
+      { highlight: 0, slug: 'eu-business-zero-to-one' },
+      { highlight: 2, slug: 'product-marketing-eu' },
+      { highlight: 4, slug: 'budget-planning-tools' },
+    ],
   },
   {
     period: '2017.06 — 2018.06',

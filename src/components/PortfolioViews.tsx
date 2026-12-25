@@ -26,7 +26,15 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
   const related = (item.projectSlugs ?? [])
     .map(slug => projects.find(project => project.slug === slug))
     .filter((project): project is Project => project !== undefined && !project.placeholder);
-  const hasDetails = item.highlights.length > 0 || related.length > 0;
+  const linkMap = new Map<number, Project[]>();
+  (item.projectLinks ?? []).forEach(link => {
+    const target = related.find(project => project.slug === link.slug);
+    if (!target) return;
+    linkMap.set(link.highlight, [...(linkMap.get(link.highlight) ?? []), target]);
+  });
+  const linkedSlugs = new Set([...linkMap.values()].flat().map(project => project.slug));
+  const leftover = related.filter(project => !linkedSlugs.has(project.slug));
+  const hasDetails = item.highlights.length > 0 || leftover.length > 0;
   return (
     <article className={`experience-row${expanded ? ' is-expanded' : ''}`}>
       <p className="period">{item.period}</p>
@@ -51,13 +59,24 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
         {hasDetails && (
           <div id={detailsId} hidden={!expanded} className="experience-details">
             {item.highlights.length > 0 && (
-              <ul className="experience-highlights">{item.highlights.map(text => <li key={text}>{text}</li>)}</ul>
+              <ul className="experience-highlights">
+                {item.highlights.map((text, index) => (
+                  <li key={text}>
+                    {text}
+                    {(linkMap.get(index) ?? []).map(project => (
+                      <a className="experience-inline-link" key={project.slug} href={`#project/${project.slug}`}>
+                        {t.viewDetail}<ArrowUpRight size={12} aria-hidden="true" />
+                      </a>
+                    ))}
+                  </li>
+                ))}
+              </ul>
             )}
-            {related.length > 0 && (
+            {leftover.length > 0 && (
               <div className="experience-projects">
                 <span className="experience-projects-label">{t.relatedProjects}</span>
                 <div className="experience-projects-links">
-                  {related.map(project => (
+                  {leftover.map(project => (
                     <a className="experience-project-link" key={project.slug} href={`#project/${project.slug}`}>
                       {project.title}<ArrowUpRight size={13} aria-hidden="true" />
                     </a>
