@@ -390,7 +390,7 @@ const projectTranslations: Record<string, ProjectTranslation> = {
   },
   'ai-ops-workflow-migration': {
     title: '运营工作流向 AI 迁移', category: 'AI 产品运营 · 工作流设计',
-    summary: '从运营团队的真实工作流里找出适合交给 AI 的环节，把需求变成产品要求，并设计人工验收与反馈闭环。',
+    summary: '深度调研运营团队的真实工作流，选择可以通过 AI 提效的环节。',
     tags: ['AI 产品运营', '工作流迁移', '用户赋能', '持续优化'],
     context: '业务量与场景复杂度持续上升，判断仍依赖个人经验。',
     challenges: [
@@ -422,7 +422,7 @@ const projectTranslations: Record<string, ProjectTranslation> = {
         },
       },
     ],
-    responsibility: '我主导工作流调研，把业务需求转化为场景定义、输入输出、验收标准与人机分工。',
+    responsibility: '',
     metrics: [
       { label: '定义试点场景', value: 'X' },
       { label: '人工复核节点', value: 'X' },

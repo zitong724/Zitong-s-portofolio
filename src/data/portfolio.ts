@@ -567,7 +567,7 @@ const projectEntries: Project[] = [
     category: 'AI Product Operations · Workflow Design',
     period: '2026.01 — 2026.06',
     summary:
-      'Found the steps in real operations workflows that suited AI, turned the needs into product requirements, and designed the human checkpoints and feedback loop around them.',
+      'Deep-dived into the operations team’s real workflows to pick the steps where AI could improve efficiency.',
     tags: [
       'AI Product Operations',
       'Workflow Migration',
@@ -605,8 +605,7 @@ const projectEntries: Project[] = [
         },
       },
     ],
-    responsibility:
-      'I led workflow discovery and turned business needs into scenario definitions, inputs and outputs, acceptance criteria and the human–AI division of labour.',
+    responsibility: '',
     metrics: [
       { label: 'Pilot scenarios defined', value: 'X' },
       { label: 'Human review checkpoints', value: 'X' },
