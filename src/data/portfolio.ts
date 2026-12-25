@@ -480,54 +480,109 @@ const projectEntries: Project[] = [
   },
   {
     slug: 'apac-inbound-voc',
-    title: 'Turning Customer Insights into Product Marketing in APAC',
-    category: 'Advertiser Research · Product Marketing',
+    title: 'From Customer Voice to Product Decisions',
+    category: 'Customer Research · VOC Loop · Platform Design',
     period: '2023.10 — 2025.06',
     summary:
-      'Started from research into why Indonesian sellers paused ads even when orders came in, wrote the playbook, then turned customer evidence into an APAC feedback mechanism that shaped product priorities.',
-    tags: ['Advertiser Research', 'GTM', 'Voice of Customer'],
+      'Across APAC, customer problems and verbatims sat in different teams, regions and product lines: qualitative feedback and quantitative data did not check each other, and nobody could tell a one-off request from a problem worth prioritising. I ran 100+ advertiser interviews to understand how they actually run their business, then built the loop that turns that voice into product decisions — and moved the loop onto a platform.',
+    tags: ['Customer Research', 'VOC Operations', 'Platform Design'],
     context:
-      'Some APAC advertisers paused ads even when orders came in, but one account could not show whether the problem was widespread.',
+      'Customer voice existed everywhere — regional interviews, sales calls, support tickets, internal product testing and performance data — but it was owned by no one, and nothing said which problems were worth solving first.',
     challenges: [
       {
-        tag: 'Inventory Reality',
-        title: 'Orders came in, then the ads stopped',
-        desc: 'Indonesian fashion sellers stopped campaigns after orders arrived: the warehouse nearest the buyer often did not hold the item, moving stock takes time, and some sellers needed the cash for their next wholesale order.',
+        tag: 'Scattered Inputs',
+        title: 'The voice was everywhere, owned by no one',
+        desc: 'Findings sat with different teams, regions and product lines, and qualitative feedback rarely met quantitative data. Once submitted, feedback had no clear owner, status or next step, so a customer problem could not reliably reach a product decision.',
         solution: {
-          title: 'Plan around where stock sits',
-          desc: 'In the playbook, inventory records guided campaign pacing and geographic targeting: slow down before likely stockouts, and focus on the regions each warehouse could serve on time.',
+          title: 'One entry point, four stages',
+          desc: 'I split VOC into collection, consolidation and validation, review, and delivery tracking, wrote the end-to-end SOP, and agreed the split across regional product marketing, customer service, sales, product business teams and HQ.',
+          points: [
+            'One requirement intake with shared statuses: needs more evidence, in review, adopted, in build or testing, live.',
+            'Consolidation ownership split by region and across regions, so the same issue is not filed twice in two teams.',
+            'Biweekly reviews with HQ to keep every open requirement moving, plus a monthly recognition scheme for quality of input rather than volume.',
+          ],
         },
       },
       {
-        tag: 'Pattern Verification',
-        title: 'One account could not prove a pattern',
-        desc: 'Similar problems kept surfacing across accounts, but a single account could not show whether the issue was widespread; verifying it meant comparing many advertisers at once.',
+        tag: 'Research Depth',
+        title: 'We asked about features, not the business',
+        desc: 'Interviews were framed around a preset product question. But a customer naming a feature is only describing one way to solve their problem — in Indonesia, sellers paused ads after orders arrived simply because the stock sat in the wrong warehouse and cash had to go into the next wholesale order.',
         solution: {
-          title: 'Turn a single case into shared evidence',
-          desc: 'With automated campaigns, some e-commerce advertisers spent normally for two days and then struggled to spend their budgets; I compared the affected accounts and took the pattern to Product and Engineering, which helped refine the delivery algorithm.',
+          title: 'Study the business first, then the product',
+          desc: 'I extended research from a single ad feature to business model, product and service mix, acquisition path, user journey and success criteria, and separated business-led from product-led studies so not every interview orbited a product question.',
+          points: [
+            'Three steps before every interview: analyse existing usage and performance data, align customer background and known issues with sales, then tailor the questions.',
+            'Facts the data can answer are closed before the interview; the conversation goes after causes, expectations and how the customer decides.',
+            'Product questions get merged into a suitable business interview, so one customer is not interviewed by five teams in a row.',
+          ],
         },
       },
       {
-        tag: 'Voice of Customer',
-        title: 'Evidence stopped at the individual case',
-        desc: 'Customer evidence sat with individual teams, so it rarely reached the discussions that set product priorities.',
+        tag: 'Requirement Quality',
+        title: 'Customers bring solutions, not problems',
+        desc: 'A single deep interview can explain why something happens, but it cannot show how widespread it is. Without that check, a handful of feature requests turn straight into a product plan.',
         solution: {
-          title: 'Build a route into planning',
-          desc: 'I established a Voice of Customer process in APAC alongside product launch standards, so teams could bring advertiser evidence into prioritization; the approach was later extended to global teams.',
+          title: 'Verify both ways before it becomes a requirement',
+          desc: 'Qualitative work explains the scenario and the cause; usage, adoption and performance data show reach and impact — and anomalies in the data send the team back to the customer. Both had to agree before a requirement moved.',
+          points: [
+            'Four questions on every requirement: what is the customer really trying to do, why do current options fail, why has an existing capability not been adopted, and would the proposed fix actually solve it?',
+            'A requirement template that demands the task, the problem, the suggested direction, the importance and verifiable evidence.',
+            'Case escalation template for key accounts: business background, the real problem, the customer’s bar for success, product performance and supporting evidence.',
+          ],
+        },
+      },
+      {
+        tag: 'Operating Load',
+        title: 'Manual merging did not scale',
+        desc: 'As channels and contributors grew, searching past material, merging similar issues, chasing evidence and writing requirement summaries became the bulk of the work — and a few deep interviews still could not say how common a problem was.',
+        solution: {
+          title: 'Turn the SOP into a platform',
+          desc: 'I wrote the product requirements for a VOC platform with two core modules, and pushed an AI parsing pilot alongside it.',
+          points: [
+            'AI-assisted analysis: pool interviews, research notes, tickets and daily conversations; search past feedback, pull verbatims, cluster similar pain points and supply evidence for a requirement.',
+            'Visual dashboards: start from usage funnel and performance data, then layer qualitative feedback and customer profiles to see where problems cluster and who to research next.',
+            'Supporting operations: product naming, multilingual aliases, product relationship mapping, knowledge material and source lists — plus quality checks on merging and evidence.',
+          ],
         },
       },
     ],
     responsibility:
-      'I ran the research and wrote the advertising playbook, then established a Voice of Customer process and launch standards in APAC so customer evidence reached prioritization discussions.',
+      'I led VOC as the project owner: defining the goal and first-phase scope, splitting the four-stage SOP across teams, setting research and requirement standards, running reviews and biweekly follow-ups, and specifying the platform — AI-assisted analysis and dashboards. On the research side I built the three-step interview preparation and separated business-led from product-led studies; on the delivery side I pushed requirements into product iteration and tracked validation and adoption after launch.',
     metrics: [
-      { label: 'Major product improvements', value: '12' },
-      { label: 'Advertisers compared in pattern checks', value: 'X' },
-      { label: 'VoC reviews per quarter', value: 'X' },
+      { label: 'In-depth advertiser interviews', value: '100+' },
+      { label: 'Stages in the VOC loop', value: '4' },
+      { label: 'Shipped requirement areas', value: '4' },
     ],
     outcome:
-      'The playbook went into seller conversations, and across my APAC role I helped deliver 12 major product improvements with cross-functional teams, including a feature that let sellers move settled TikTok Shop earnings into their ad accounts.',
+      'The loop runs end to end: one intake, regional and cross-region merging rules, shared statuses and biweekly reviews; regional teams used it to push a number of requirements through, some now live across payment experience, campaign setup and management, creative performance reporting and lead signal passback. Live features keep going through testing, sales and customer communication and adoption tracking, and problems that cannot be solved by product move into education, guidance or operational support. Research left behind interview preparation templates, an interview standard and a requirement quality framework that separate the solution a customer proposes from the problem to solve. On the platform side, requirements and an AI parsing pilot are done — structured pain-point categories, causes and verbatims with defined quality checks — while the full platform and wider channel integration are still being built in stages.',
     takeaway:
-      'Customer feedback is worth little as a single complaint; it matters once it is verified into a pattern and brought into prioritization. The mechanism matters more than the individual case.',
+      'Customer voice is worth little as a pile of feedback; it matters once it can be verified into a pattern, argued into a priority, and checked again after launch. Build the loop first — then there is something worth productising.',
+    model: {
+      tocLabel: 'The loop',
+      title: 'One loop that connects customer voice to product decisions',
+      subtitle: 'Four stages, each with an owner, a deliverable and a status.',
+      pillars: [
+        {
+          label: 'Inputs',
+          role: 'One entry point first',
+          items: ['Regional interviews and market visits', 'Sales conversations', 'Support tickets', 'Internal product testing', 'Usage and performance data'],
+        },
+        {
+          label: 'Rules and standards',
+          role: 'Make the input usable',
+          items: ['Requirement template with evidence', 'Regional and cross-region merging', 'Shared status definitions', 'Biweekly review', 'Monthly recognition'],
+        },
+      ],
+      flowTitle: 'The four stages',
+      flowNote: 'Every stage has an owner, a deliverable and a status',
+      steps: [
+        { title: 'Collect', desc: 'Interviews · tickets · sales context' },
+        { title: 'Consolidate and verify', desc: 'One description · merge · evidence' },
+        { title: 'Review', desc: 'Priority · owner · product action' },
+        { title: 'Track delivery', desc: 'Status · validation · adoption' },
+      ],
+      loop: 'After launch the team keeps watching adoption and impact; problems product cannot solve move to education or operational support, and the manual work that remains becomes the next platform requirement (AI analysis plus dashboards).',
+    },
   },
   {
     slug: 'voc-system',
