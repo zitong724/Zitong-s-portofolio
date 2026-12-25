@@ -36,10 +36,10 @@ export const experiences: Experience[] = [
     description:
       'Built customer support tools and developed training for merchants on order fulfillment.',
     achievement:
-      'The training and account support contributed to a 20% drop in the merchant-fault refund rate; customer service handling time fell by 50% after the launch of live chat and a chatbot.',
+      'Key account guidance and scalable education lifted tool adoption by 40% and cut the merchant-fault refund rate by 20%; service instant messaging and a chatbot cut the complaint rate by 60% and handling time by 50%.',
     highlights: [
-      'Improved overall fulfillment performance through key account guidance and training programs for merchants across markets, including AI-assisted content and webinars; contributed to a 40% increase in tool adoption and a 20% reduction in the merchant-fault refund rate.',
-      'Built a live chat system for customer support and a chatbot, increasing the volume of customer feedback while reducing the need for manual support; delivered CSAT +20 ppt, handling time −50%, chatbot containment rate 50 ppt.',
+      'Merchant education & enablement: improved overall fulfillment performance. Contributed to a 40% increase in tool adoption and a 20% reduction in the merchant-fault refund rate through key account guidance and scalable education delivery to more merchants, such as using AI to significantly improve content quality and delivering webinars.',
+      'Customer service tool operations: led the rollout of customer service instant messaging and a chatbot, contributing to a 60% reduction in complaint rate and a 50% reduction in handling time.',
     ],
     clients: [] as string[],
     projectSlugs: ['customer-service-im-chatbot', 'ai-ops-workflow-migration'],
@@ -53,11 +53,11 @@ export const experiences: Experience[] = [
     description:
       'Led product marketing for TikTok Ads’ small and medium-sized advertisers in Asia Pacific.',
     achievement:
-      'Worked with Sales to understand how advertisers ran their businesses, then turned those findings into industry playbooks, regional launch plans and product recommendations.',
+      'Advertiser research with Sales shaped product and go-to-market decisions: customer feedback became 12 major product improvements, and regional ad revenue grew 50% year on year.',
     highlights: [
-      'Partnered with Sales to interview advertisers about their business models and the barriers they faced when using advertising products.',
-      'Developed campaign recommendations based on sellers’ inventory, warehouse coverage and promotional calendars.',
-      'Worked with Product and Engineering to investigate why some automated e-commerce campaigns struggled to spend their budgets.',
+      'Advertiser research: led the team, in partnership with Sales, to conduct 100+ advertiser interviews across beauty, education, fashion and travel, understand how their businesses operate, and identify advertising solutions suited to their needs.',
+      'Revenue growth: grew regional ad revenue 50% YoY by tailoring e-commerce advertisers’ campaigns and creative strategies to their product mix, promotional calendars and fulfillment capacity.',
+      'GTM & product adoption: established product launch criteria, an adoption target breakdown framework, GTM standards and a voice-of-customer process in APAC, later adopted by global teams; worked with cross-functional teams to turn customer feedback into 12 major product improvements.',
     ],
     clients: [] as string[],
     projectSlugs: ['apac-inbound-voc', 'voc-system'],
@@ -70,10 +70,10 @@ export const experiences: Experience[] = [
     location: 'Shanghai',
     description:
       'Improved the tools regional teams used to create and distribute merchant communications.',
-    achievement: 'Launched Seller Academy platforms across multiple markets.',
+    achievement: 'Launched Seller Academy platforms across 9 markets, lifting merchant satisfaction by 60% and content penetration by 12%.',
     highlights: [
-      'Simplified how regional teams prepared and distributed merchant communications, reducing repetitive editing work.',
-      'Supported Seller Academy operations and improvements so merchants could find and use practical guidance in their everyday work.',
+      'Outreach tools optimization: led improvements to merchant outreach tools, cutting email editing time by 70%; standardized task creation, approval workflows and contingency procedures across global teams.',
+      'Merchant academy platforms: launched and optimized 9 Seller Academy websites, increasing CSAT by 60% and content penetration by 12%.',
     ],
     clients: [] as string[],
     projectSlugs: ['seller-academy-platforms', 'seller-outreach-system'],
@@ -87,12 +87,13 @@ export const experiences: Experience[] = [
     description:
       'Selected from headquarters for an expatriate assignment in London to help build TikTok’s European advertising business from the ground up, moving from client solutions into product marketing. I worked with gaming and e-commerce advertisers on campaign performance.',
     achievement:
-      'Helped launch performance ads in Germany and developed planning tools and training for regional teams.',
+      'Launched performance ads in Germany, contributing to $90M in advertising revenue over 8 months, and turned planning tools and training into assets global teams could reuse.',
     highlights: [
-      'Partnered with Sales on advertiser pitches and campaign optimization for gaming and e-commerce clients.',
-      'Built an Excel prototype for budget planning and reporting, then worked with engineers to turn it into scalable planning tools.',
-      'Created product training and business planning resources for regional teams, including sales enablement on advertising products.',
-      'Helped set up day-to-day business operations and cross-functional ways of working as the European team grew.',
+      'Account management: partnered with Sales and advertisers from multiple industries across the UK, DACH and FR — including Apple, Sony Pictures, Gismart, SayGames and Huawei — on performance analysis and optimization, budget planning, QBRs, compliance and product solutions, creator partnerships, and event execution.',
+      'Product adoption: built “Optimization School,” a performance advertising knowledge hub used by global teams, reaching an internal audience of 1,000 and generating 8,000 views; developed and delivered advertiser training on ad products and campaign fundamentals, increasing performance ads adoption to 90%.',
+      'Germany market launch: partnered with Sales to launch performance ads, contributing to $90M in advertising revenue over 8 months through key-account pitches, campaign optimization, and advertiser education at scale.',
+      'EU operation setup: defined key business metrics, set up cross-functional collaboration models and SOPs, and established data-driven performance tracking and operations.',
+      'Built tools: independently built Excel-based budget planning, forecasting, and reporting tools as MVPs; after adoption by hundreds of users globally, partnered with engineers to productize them into scalable internal tools.',
     ],
     clients: [] as string[],
     projectSlugs: ['eu-business-zero-to-one', 'product-marketing-eu', 'budget-planning-tools'],
