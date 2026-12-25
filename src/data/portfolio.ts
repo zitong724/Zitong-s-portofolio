@@ -35,7 +35,7 @@ export const experiences: Experience[] = [
     role: 'Product Operations',
     location: 'Beijing',
     description:
-      'Built customer support tools and developed training for merchants on order fulfillment.',
+      'Ran product operations for internal operations tools, merchant service tools and fulfillment tooling, and built the process and tooling that manage the product requirement lifecycle.',
     achievement:
       'Key account guidance and scalable education lifted tool adoption by 40% and cut the merchant-fault refund rate by 20%; service instant messaging and a chatbot cut the complaint rate by 60% and handling time by 50%.',
     highlights: [
@@ -96,7 +96,7 @@ export const experiences: Experience[] = [
     role: 'Client Solutions Manager → Product Marketing Manager',
     location: 'London',
     description:
-      'Selected from headquarters for an expatriate assignment in London to help build TikTok’s European advertising business from the ground up, moving from client solutions into product marketing. I worked with gaming and e-commerce advertisers on campaign performance.',
+      'Selected from headquarters for an expatriate assignment in London to help build TikTok’s European advertising business from the ground up, moving from client solutions into product marketing.',
     achievement:
       'Launched performance ads in Germany, contributing to $90M in advertising revenue over 8 months, and turned planning tools and training into assets global teams could reuse.',
     highlights: [

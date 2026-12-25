@@ -19,7 +19,7 @@ type ExperienceTranslation = Omit<(typeof english.experiences)[number], 'period'
 const experienceTranslations: ExperienceTranslation[] = [
   {
     company: 'TikTok 本地生活', role: '产品运营', location: '北京',
-    description: '负责商家履约培训和客服产品建设。',
+    description: '负责内部运营工具、商家客服与履约工具的产品运营，并搭建产品需求生命周期管理的流程与工具。',
     achievement: '重点客户指导与可规模化培训带动工具采用提升 40%、商家责任退款率下降 20%；在线客服与客服机器人上线后，投诉率下降 60%、处理时长缩短 50%。',
     highlights: [
       '商家教育与赋能：通过重点客户指导、面向更多市场商家的可规模化培训（用 AI 显著提升内容质量、线上研讨会）改善整体履约表现，工具采用提升 40%、商家责任退款率下降 20%。',
@@ -48,7 +48,7 @@ const experienceTranslations: ExperienceTranslation[] = [
   },
   {
     company: 'TikTok 广告 · 欧洲', role: '客户解决方案经理 → 产品营销经理', location: '伦敦',
-    description: '从总部被选派外派至伦敦，参与 TikTok 欧洲广告业务的早期建设，先后负责客户解决方案和产品营销，为游戏及电商广告主分析投放表现。',
+    description: '从总部被选派外派至伦敦，参与 TikTok 欧洲广告业务的早期建设，先后负责客户解决方案和产品营销。',
     achievement: '推动效果广告在德国上线，8 个月贡献 9000 万美元广告收入；把规划工具与培训做成全球团队可复用的资产。',
     highlights: [
       '客户管理：与销售及英国、DACH、法国多行业广告主合作（含 Apple、Sony Pictures、Gismart、SayGames、华为），负责投放分析与优化、预算规划、季度业务复盘、合规与产品方案、达人合作及活动执行。',

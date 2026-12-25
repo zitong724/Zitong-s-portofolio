@@ -48,7 +48,7 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
           )}
         </div>
         <p className="job-role">{item.role}<span className="role-divider" aria-hidden="true">|</span><span className="inline-location">{item.location}</span></p>
-        <p className="experience-achievement">{item.achievement}</p>
+        <p className="experience-achievement">{item.description}</p>
         {item.clients.length > 0 && (
           <p className="experience-clients">
             <span className="experience-clients-label">{t.clientsLabel}</span>
@@ -57,6 +57,7 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
         )}
         {hasDetails && (
           <div id={detailsId} hidden={!expanded} className="experience-details">
+            <p className="experience-achievement-lead">{item.achievement}</p>
             {item.highlights.length > 0 && (
               <ul className="experience-highlights">
                 {item.highlights.map((text, index) => (
