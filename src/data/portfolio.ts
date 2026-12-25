@@ -376,7 +376,7 @@ const projectEntries: Project[] = [
     category: 'Outreach Governance · Global Operations',
     period: '2022.04 — 2023.10',
     summary:
-      'Seller outreach had turned into a volume game: messages multiplied while fewer sellers read them, and anyone with publish rights could put a popup on every screen. I rebuilt it around market owners, channel tiers and quotas, and an approval flow that has to justify every high-interference send.',
+      'Outreach used to be every team for itself: each team pushed policy, product, campaign and education messages through its own tools and channels, and nobody owned what a single seller actually received. I rebuilt the product and the way it was run together — one standard for content and distribution, with each market free to execute.',
     tags: ['Outreach Governance', 'Process Design', 'Global Operations'],
     tallCards: true,
     context:
@@ -427,7 +427,8 @@ const projectEntries: Project[] = [
         },
       },
     ],
-    responsibility: 'As Global Outreach PSO I started by mapping how outreach actually worked, then worked with Product and Engineering to rebuild the outreach tools and roll them out. I also flagged the risks and the stakes to leadership and asked them to assign a counterpart in each market to govern the situation with me. I owned frequency caps and quotas, cross-channel logic, message types and priority, and produced the content creation guidelines, message approval guidelines and bad-case collection, and kicked off the SOP optimisation project. On the ground I confirmed each market’s owner and POCs, explained the popup SOP, joined biweekly syncs and quarterly reviews, and delivered the monthly outreach data analysis.',
+    responsibility:
+      'I owned problem diagnosis, requirement consolidation and prioritisation, cross-team delivery, the design of the market owner model and the content and approval standards, plus outreach performance analysis and day-to-day tool support. Scope covered in-app messages, announcements, email, home page placements and app push, and the same standards were written to cover creator and partner communications too. Shared product capability and operating rules gave every market a baseline, while localisation, coordination and execution sat with local teams and were adjusted through ongoing performance reviews.',
     metrics: [
       { label: 'Governance documents finalised', value: '6' },
       { label: 'Markets with an outreach owner', value: '6 SEA + CB' },
