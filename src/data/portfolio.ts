@@ -622,10 +622,10 @@ const projectEntries: Project[] = [
   {
     slug: 'ai-ops-workflow-migration',
     title: 'Migrating Operations Workflows to AI',
-    category: 'AI Product Operations · Workflow Design',
+    category: 'AI Product Operations · Workflow Migration',
     period: '2026.01 — 2026.06',
     summary:
-      'Deep-dived into the operations team’s real workflows to pick the steps where AI could improve efficiency.',
+      'Adoption of the review and labelling team’s operations tools sat at 100%, while depth stayed shallow: review standards were maintained by hand in documents, recheck labelling meant stitching information across several systems, and once a new tool went live nobody could see how it was actually used. I mapped ten high-frequency workflows, then defined a product operations standard for moving from an old workflow to an AI one — align before launch, then train, track, collect feedback and iterate — with a metric set for each tool.',
     tags: [
       'AI Product Operations',
       'Workflow Migration',
@@ -633,46 +633,58 @@ const projectEntries: Project[] = [
       'Continuous Optimization',
     ],
     context:
-      'Operations kept growing in volume and scenario complexity while decisions still relied on individual judgement.',
+      'Review and labelling work kept growing in volume and scenario complexity, while tools were adopted on paper but bypassed in daily work.',
     challenges: [
       {
-        tag: 'Discovery',
-        title: 'Judgement lived with individuals',
-        desc: 'Cases were judged one by one, experience was held by individuals, and information stayed scattered across tools; some steps were standard enough for AI, while others first needed more complete information or clearer business standards.',
+        tag: 'Depth of Use',
+        title: 'Everyone had the tool, few used it deeply',
+        desc: 'Tool penetration was 100% but depth was shallow: some analysts ran fewer than 100 queries a year, and even with dashboards or SQL available, usage stayed low. Ten-plus routine steps still ran on documents and manual handoffs.',
         solution: {
-          title: 'Screen steps by frequency and verifiability',
-          desc: 'I interviewed operations staff and mapped how they labelled cases, reviewed decisions and investigated missed risks, then screened candidate steps by frequency, repeatability and verifiability to choose the pilot scenarios.',
+          title: 'Map the work, not the tool',
+          desc: 'I interviewed ten operators and broke each workflow into action, pain point, frequency and effort, so every scenario carried a number: how often it ran, how many cases, how long it took, how many people it held.',
         },
       },
       {
-        tag: 'Inputs',
-        title: 'AI was ready, but not connected to real tasks',
-        desc: 'Models, evaluation tools and agents were ready in Product and Engineering, but no one had connected them to the operations work that needed them.',
+        tag: 'Process Gaps',
+        title: 'The process never lived in the system',
+        desc: 'Review standards lived per site: 13 documents × 6 sites for one domain, refreshed three to four times a month and taking a full-time person, with no way to confirm accuracy or flag edits; recheck labelling added 400–600 cases a week.',
         solution: {
-          title: 'Start where the work starts',
-          desc: 'What a reviewer can verify later depends on what was recorded at upload, so I turned the team’s needs into fields contributors complete, information reviewers see and checks the platform runs.',
+          title: 'Translate offline SOPs into product capability',
+          desc: 'Entry and exit standards that lived in documents became upload fields, information shown on the review page and platform checks; where productisation was not yet possible, the offline SOP ran first to prove feasibility before it entered the backlog.',
         },
       },
       {
-        tag: 'Human Checkpoints',
-        title: 'Who verifies the AI’s work',
-        desc: 'Handing a step to AI raised a design question: which decisions the agent owns, and where a person still confirms the result.',
+        tag: 'Migration Risk',
+        title: 'Switching the workflow is riskier than adding features',
+        desc: 'An earlier analytics tool launched without aligning expectations or explaining its value; operators kept their workarounds, and adoption stayed poor. AI chains add uncertainty, and modules only work if their granularity and handoffs align first.',
         solution: {
-          title: 'Design the checkpoints and the feedback loop',
-          desc: 'For each pilot I mapped the steps the agent owns and the points where a person confirms the result, and set up a feedback loop where good cases become templates and failures become evaluation cases.',
+          title: 'Manage the handover on both sides of launch',
+          desc: 'Before launch: research the existing workflow and upload templates, align what each module passes on, and settle expectations and timeline (usable MVP versus long-term). After launch: training, usage tracking, feedback and iteration run together.',
+        },
+      },
+      {
+        tag: 'Data Visibility',
+        title: 'No one could see how the tools were used',
+        desc: 'Most new tools had no tracking and no underlying tables, so usage was invisible: whether a tool worked could only be guessed, and improvement could not be driven by data.',
+        solution: {
+          title: 'Define the metrics, then ask for the tracking',
+          desc: 'Metrics were set per tool across performance, penetration and satisfaction — volume and accuracy for the sample and case library, turnaround and coverage for evaluation, automatic-decision and human-review rates for agents — plus dashboards by team, user and tool.',
         },
       },
     ],
-    responsibility: '',
+    responsibility:
+      'I owned the full path from discovery to rollout for the model platform: leading workflow research, defining what a platform product operations owner is accountable for and the metric set, translating operations needs into product and algorithm requirements, pushing for tracking and dashboards, running training and SOP communication, and sampling cases to set iteration priorities. Scope covered the sample and case library, the knowledge base, model evaluation and agent management.',
     metrics: [
-      { label: 'Pilot scenarios defined', value: 'X' },
-      { label: 'Human review checkpoints', value: 'X' },
-      { label: 'Cycle-time impact', value: 'X' },
+      { label: 'High-frequency workflows mapped', value: '10' },
+      { label: 'Requirements with a named owner', value: '10' },
+      { label: 'AI product lines supported at rollout', value: '4' },
     ],
     outcome:
-      'Completed workflow discovery and opportunity identification, and produced a migration plan covering task design, human review checkpoints, rollout enablement and ongoing evaluation. Solution design complete; impact pending validation.',
+      'The discovery report broke ten workflows down end to end with a user-by-user view of responsibilities, tools and usage, and became ten requirements with named owners. The product operations framework — align before launch, then train, track, collect feedback and iterate — plus the four-tool metric table became the team standard. Four AI product lines were trained, tracked and interviewed, with a running SOP that links sample library, agents, evaluation and case library. Tracking requests, dashboards, case sampling, reusable templates and a quarterly satisfaction survey formed the data loop. Final efficiency gains from the migration are still being validated.',
     takeaway:
-      'Migrating workflows to AI is an operations design problem as much as a technical one: value comes from connecting real tasks, clear standards, human checkpoints and a feedback loop.',
+      'The value of an AI tool depends less on what it can do than on how well the old workflow is handed over: expectations, standards, data and feedback have to be connected first, or the tool is simply bypassed.',
+    loopSummary:
+      'Day to day the loop is: watch the core metrics on the dashboards, read the good and bad cases, turn good cases into templates on the platform, run regular user interviews and a quarterly satisfaction survey, then feed the result back into the SOP and the next product iteration.',
   },
 ];
 

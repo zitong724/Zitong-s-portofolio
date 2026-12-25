@@ -21,7 +21,7 @@ function ScrollArea({ children }: { children: ReactNode }) {
   const measure = () => {
     const el = ref.current;
     if (!el) return;
-    const more = el.scrollHeight - el.clientHeight > 2;
+    const more = el.scrollHeight - el.clientHeight > 6;
     const atEnd = el.scrollTop + el.clientHeight >= el.scrollHeight - 2;
     setFlags(prev => (prev.more === more && prev.atEnd === atEnd ? prev : { more, atEnd }));
   };
