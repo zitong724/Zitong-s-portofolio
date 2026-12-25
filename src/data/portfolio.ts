@@ -42,7 +42,7 @@ export const experiences: Experience[] = [
       'Built a live chat system for customer support and a chatbot, increasing the volume of customer feedback while reducing the need for manual support; delivered CSAT +20 ppt, handling time −50%, chatbot containment rate 50 ppt.',
     ],
     clients: [] as string[],
-    projectSlugs: ['customer-service-im-chatbot'],
+    projectSlugs: ['customer-service-im-chatbot', 'ai-ops-workflow-migration'],
   },
   {
     period: '2023.10 — 2025.06',
