@@ -48,7 +48,6 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
           )}
         </div>
         <p className="job-role">{item.role}<span className="role-divider" aria-hidden="true">|</span><span className="inline-location">{item.location}</span></p>
-        <p className="row-copy">{item.description}</p>
         <p className="experience-achievement">{item.achievement}</p>
         {item.clients.length > 0 && (
           <p className="experience-clients">
