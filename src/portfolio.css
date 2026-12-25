@@ -233,10 +233,10 @@ body { background: var(--paper); color: var(--ink); }
 .experience-details { margin-top: 15px; border-top: 1px solid var(--line); }
 .project-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
 .project-filter-sentinel { height: 1px; margin-bottom: -1px; }
-.project-filter { --filter-line-soft: #eee9e1; position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px; margin: -10px 0 22px; padding: 14px 0 12px; background: var(--paper); border-bottom: 1px solid transparent; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -ms-overflow-style: none; transition: border-color .2s ease, box-shadow .2s ease; }
+.project-filter { --filter-line-soft: #eee9e1; position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 8px; margin: -10px 0 22px; padding: 14px 0 12px; background: var(--paper); border-bottom: 1px solid transparent; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -ms-overflow-style: none; transition: border-color .2s ease, box-shadow .2s ease; }
 .project-filter::-webkit-scrollbar { display: none; }
 .project-filter.is-stuck { border-bottom-color: var(--line); box-shadow: 0 8px 16px -16px #29241a55; }
-.project-filter button { flex: none; padding: 10px 18px; border: 1px solid var(--filter-line-soft); border-radius: 8px; background: var(--surface); color: var(--muted); font-size: 13px; font-weight: 500; letter-spacing: .02em; line-height: 1.5; white-space: nowrap; transition: color .2s ease, border-color .2s ease, background-color .2s ease; }
+.project-filter button { flex: none; padding: 10px 13px; border: 1px solid var(--filter-line-soft); border-radius: 8px; background: var(--surface); color: var(--muted); font-size: 12.5px; font-weight: 500; letter-spacing: .02em; line-height: 1.5; white-space: nowrap; transition: color .2s ease, border-color .2s ease, background-color .2s ease; }
 .portfolio-app[lang="zh-CN"] .project-filter button { letter-spacing: .01em; }
 .project-filter button:hover { color: var(--ink); border-color: #d9d2c7; }
 .project-filter button[aria-selected="true"] { color: #fff; background: var(--accent); border-color: var(--accent); font-weight: 600; }
