@@ -233,15 +233,13 @@ body { background: var(--paper); color: var(--ink); }
 .experience-details { margin-top: 15px; border-top: 1px solid var(--line); }
 .project-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
 .project-filter-sentinel { height: 1px; margin-bottom: -1px; }
-.project-filter { --filter-line-soft: #eee9e1; position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 8px; margin: -10px 0 22px; padding: 14px 0 12px; background: var(--paper); border-bottom: 1px solid transparent; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -ms-overflow-style: none; transition: border-color .2s ease, box-shadow .2s ease; }
-.project-filter::-webkit-scrollbar { display: none; }
+.project-filter { --filter-line-soft: #eee9e1; position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: -10px 0 22px; padding: 14px 0 12px; background: var(--paper); border-bottom: 1px solid transparent; transition: border-color .2s ease, box-shadow .2s ease; }
 .project-filter.is-stuck { border-bottom-color: var(--line); box-shadow: 0 8px 16px -16px #29241a55; }
-.project-filter button { flex: none; padding: 10px 13px; border: 1px solid var(--filter-line-soft); border-radius: 8px; background: var(--surface); color: var(--muted); font-size: 12.5px; font-weight: 500; letter-spacing: .02em; line-height: 1.5; white-space: nowrap; transition: color .2s ease, border-color .2s ease, background-color .2s ease; }
-.portfolio-app[lang="zh-CN"] .project-filter button { letter-spacing: .01em; }
+.project-filter button { min-width: 0; padding: 10px 6px; border: 1px solid var(--filter-line-soft); border-radius: 4px; background: var(--surface); color: var(--muted); font-size: 11.5px; font-weight: 500; letter-spacing: 0; line-height: 1.45; text-align: center; overflow-wrap: anywhere; white-space: normal; transition: color .2s ease, border-color .2s ease, background-color .2s ease; }
+.portfolio-app[lang="zh-CN"] .project-filter button { font-size: 12px; letter-spacing: .01em; white-space: nowrap; }
 .project-filter button:hover { color: var(--ink); border-color: #d9d2c7; }
 .project-filter button[aria-selected="true"] { color: #fff; background: var(--accent); border-color: var(--accent); font-weight: 600; }
 .project-filter button[aria-selected="true"]:hover { color: #fff; border-color: #a9542f; background: #a9542f; }
-.project-filter-sep { flex: none; display: flex; align-items: center; color: var(--muted); font-size: 12px; line-height: 1; opacity: .55; user-select: none; }
 .project-panel { animation: project-panel-in .28s ease both; }
 @keyframes project-panel-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .project-cover { height: 155px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; border-bottom: 1px solid var(--line); background-color: #f4f2ee; background-image: radial-gradient(#c6c0b5 1px, transparent 1px); background-size: 12px 12px; }
@@ -384,9 +382,9 @@ body { background: var(--paper); color: var(--ink); }
   .about-paragraphs .intro-paragraph + .intro-paragraph { margin-top: 12px; }
   .experience-achievement { font-size: 13px; max-width: none; }
   .experience-details .experience-projects { margin-top: 14px; }
-  .project-filter { gap: 8px; margin: 0 -27px 18px; padding: 10px 27px; scroll-padding: 0 27px; }
-  .project-filter button { padding: 8px 13px; font-size: 11.5px; border-radius: 7px; }
-  .project-filter-sep { font-size: 11px; }
+  .project-filter { gap: 6px; margin: 0 -27px 18px; padding: 10px 4px; }
+  .project-filter button { padding: 8px 2px; font-size: 10px; }
+  .portfolio-app[lang="zh-CN"] .project-filter button { font-size: 10px; letter-spacing: -.045em; }
 }
 @media (max-width: 360px) {
   .mobile-header { padding-left: 18px; padding-right: 18px; }

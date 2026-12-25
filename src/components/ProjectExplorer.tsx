@@ -3,7 +3,7 @@ import { getProjectImage } from '@/data/projectImages';
 import type { Project } from '@/data/portfolio';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { ArrowRight } from 'lucide-react';
-import { Fragment, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
 
 /** 「全部」筛选值；其余取值等于 PROJECT_GROUPS 的 group.id */
 const ALL = 'all';
@@ -102,27 +102,21 @@ export function ProjectExplorer({ projects }: { projects: Project[] }) {
         onKeyDown={handleKeyDown}
       >
         {tabs.map((tab, index) => (
-          <Fragment key={tab.id}>
-            {index > 0 && (
-              <span className="project-filter-sep" aria-hidden="true">
-                →
-              </span>
-            )}
-            <button
-              type="button"
-              role="tab"
-              id={`project-tab-${tab.id}`}
-              aria-selected={active === tab.id}
-              aria-controls="projects-panel"
-              tabIndex={active === tab.id ? 0 : -1}
-              ref={element => {
-                tabRefs.current[index] = element;
-              }}
-              onClick={() => selectTab(tab.id)}
-            >
-              {tab.label}
-            </button>
-          </Fragment>
+          <button
+            key={tab.id}
+            type="button"
+            role="tab"
+            id={`project-tab-${tab.id}`}
+            aria-selected={active === tab.id}
+            aria-controls="projects-panel"
+            tabIndex={active === tab.id ? 0 : -1}
+            ref={element => {
+              tabRefs.current[index] = element;
+            }}
+            onClick={() => selectTab(tab.id)}
+          >
+            {tab.label}
+          </button>
         ))}
       </div>
       <div
