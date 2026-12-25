@@ -152,6 +152,17 @@ export interface ProjectChallenge {
   solution: { title: string; desc?: string; points?: string[] };
 }
 
+export interface ProjectModel {
+  tocLabel: string;
+  title: string;
+  subtitle: string;
+  pillars: { label: string; role: string; items: string[] }[];
+  flowTitle: string;
+  flowNote: string;
+  steps: { title: string; desc: string }[];
+  loop: string;
+}
+
 export interface Project {
   slug: string;
   title: string;
@@ -169,6 +180,7 @@ export interface Project {
   projectSlugs?: string[];
   placeholder?: boolean;
   tallCards?: boolean;
+  model?: ProjectModel;
 }
 
 const projectEntries: Project[] = [
@@ -429,6 +441,33 @@ const projectEntries: Project[] = [
     ],
     responsibility:
       'I owned problem diagnosis, requirement consolidation and prioritisation, cross-team delivery, the design of the market owner model and the content and approval standards, plus outreach performance analysis and day-to-day tool support. Scope covered in-app messages, announcements, email, home page placements and app push, and the same standards were written to cover creator and partner communications too. Shared product capability and operating rules gave every market a baseline, while localisation, coordination and execution sat with local teams and were adjusted through ongoing performance reviews.',
+    model: {
+      tocLabel: 'Operating model',
+      title: 'One shared foundation, so every market can run its own outreach',
+      subtitle: 'Product capability and operating rules built together; each market owns local execution and the seller experience.',
+      pillars: [
+        {
+          label: 'Product capability',
+          role: 'Define and drive the build',
+          items: ['Editing and templates', 'Audience and channels', 'Permissions and approval', 'Distribution strategy', 'Data, preview and testing'],
+        },
+        {
+          label: 'Operating model',
+          role: 'One standard, stated clearly',
+          items: ['Content standards', 'Review ownership', 'Channel and audience rules', 'Market owners', 'Collaboration and review cadence'],
+        },
+      ],
+      flowTitle: 'Each market executes',
+      flowNote: 'Localisation, cross-team coordination and accountability for the result',
+      steps: [
+        { title: 'Set the objective', desc: 'Audience · necessity · action' },
+        { title: 'Localise the content', desc: 'Language · presentation · landing page' },
+        { title: 'Review content and setup', desc: 'Business sign-off · local gatekeeping' },
+        { title: 'Coordinate and publish', desc: 'Channel · audience · priority' },
+        { title: 'Review performance', desc: 'Volume · quality · business action' },
+      ],
+      loop: 'Data and usage feedback flow back: local content, scheduling and rules get adjusted, and the gaps become the next round of product requirements.',
+    },
     metrics: [
       { label: 'Governance documents finalised', value: '6' },
       { label: 'Markets with an outreach owner', value: '6 SEA + CB' },
