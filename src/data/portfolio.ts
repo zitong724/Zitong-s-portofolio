@@ -100,17 +100,17 @@ export const experiences: Experience[] = [
     achievement:
       'Launched performance ads in Germany, contributing to $90M in advertising revenue over 8 months, and turned planning tools and training into assets global teams could reuse.',
     highlights: [
-      'Account management: partnered with Sales and advertisers from multiple industries across the UK, DACH and FR — including Apple, Sony Pictures, Gismart, SayGames and Huawei — on performance analysis and optimization, budget planning, QBRs, compliance and product solutions, creator partnerships, and event execution.',
-      'Product adoption: built “Optimization School,” a performance advertising knowledge hub used by global teams, reaching an internal audience of 1,000 and generating 8,000 views; developed and delivered advertiser training on ad products and campaign fundamentals, increasing performance ads adoption to 90%.',
+      'Europe market zero to one: defined key business metrics, set up cross-functional collaboration models and SOPs, and established data-driven performance tracking and operations.',
       'Germany market launch: partnered with Sales to launch performance ads, contributing to $90M in advertising revenue over 8 months through key-account pitches, campaign optimization, and advertiser education at scale.',
-      'EU operation setup: defined key business metrics, set up cross-functional collaboration models and SOPs, and established data-driven performance tracking and operations.',
+      'Product adoption: built “Optimization School,” a performance advertising knowledge hub used by global teams, reaching an internal audience of 1,000 and generating 8,000 views; developed and delivered advertiser training on ad products and campaign fundamentals, increasing performance ads adoption to 90%.',
+      'Account management: partnered with Sales and advertisers from multiple industries across the UK, DACH and FR — including Apple, Sony Pictures, Gismart, SayGames and Huawei — on performance analysis and optimization, budget planning, QBRs, compliance and product solutions, creator partnerships, and event execution.',
       'Built tools: independently built Excel-based budget planning, forecasting, and reporting tools as MVPs; after adoption by hundreds of users globally, partnered with engineers to productize them into scalable internal tools.',
     ],
     clients: [] as string[],
     projectSlugs: ['eu-business-zero-to-one', 'product-marketing-eu', 'budget-planning-tools'],
     projectLinks: [
       { highlight: 0, slug: 'eu-business-zero-to-one' },
-      { highlight: 2, slug: 'product-marketing-eu' },
+      { highlight: 1, slug: 'product-marketing-eu' },
       { highlight: 4, slug: 'budget-planning-tools' },
     ],
   },
