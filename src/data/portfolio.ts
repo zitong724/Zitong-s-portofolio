@@ -427,8 +427,7 @@ const projectEntries: Project[] = [
         },
       },
     ],
-    responsibility:
-      'As Global Outreach PSO I owned outreach strategy, rules and process governance. In the One-Pager “Outreach teams” split I covered Product-Strategy (frequency caps and quotas, cross-channel logic, message types and priority) plus the content creation, publishing and approval modules of Process. I drafted the One-Pager, Market Owner Manual, Content Creation Guidelines, Message Approval Guidelines, the bad-case collection and the SOP Optimisation Project, confirmed each market’s owner and POCs, explained the popup SOP, and turned monthly data analysis into biweekly syncs and quarterly reviews.',
+    responsibility: 'As Global Outreach PSO I started by mapping how outreach actually worked, then worked with Product and Engineering to rebuild the outreach tools and roll them out. I also flagged the risks and the stakes to leadership and asked them to assign a counterpart in each market to govern the situation with me. I owned frequency caps and quotas, cross-channel logic, message types and priority, and produced the content creation guidelines, message approval guidelines and bad-case collection, and kicked off the SOP optimisation project. On the ground I confirmed each market’s owner and POCs, explained the popup SOP, joined biweekly syncs and quarterly reviews, and delivered the monthly outreach data analysis.',
     metrics: [
       { label: 'Governance documents finalised', value: '6' },
       { label: 'Markets with an outreach owner', value: '6 SEA + CB' },

@@ -291,7 +291,7 @@ const projectTranslations: Record<string, ProjectTranslation> = {
         },
       },
     ],
-    responsibility: '我在 Global Outreach PSO 负责触达策略、规则与流程治理。在 One-Pager「Outreach teams」分工表中负责 Product-Strategy（频控与配额、跨渠道、消息类型与优先级）以及 Process 的内容制作、发布、审批三个模块。主导起草 One-Pager、市场 Owner 手册、内容制作规范、消息审批规范、问题案例集与 SOP 优化项目；确认各市场 Owner 与 POC、解释弹窗 SOP、参与双周同步与季度复盘，并输出月度触达数据分析报告。',
+    responsibility: '作为 Global Outreach PSO，我先全面梳理了触达现状，随后与产研团队合作重构触达工具并推动落地；同时把风险点和触达的重要性向管理层明确提出，请管理层为各市场指定对接人，与我共同推进治理。职责上，我对频控与配额、跨渠道、消息类型与优先级负责，制作内容制作规范、消息审批规范与问题案例集，并发起 SOP 优化项目；落地推进中，我确认各市场 Owner 与对接人、讲解弹窗 SOP、参与双周同步与季度复盘，并输出月度触达数据分析报告。',
     metrics: [
       { label: '核心治理文档成稿', value: '6' },
       { label: '落地触达负责人的市场', value: '6 SEA + CB' },
