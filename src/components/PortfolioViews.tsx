@@ -3,7 +3,6 @@ import { getNextProjectSlug } from '@/data/projectOrder';
 import { DetailToc, type TocItem } from './DetailToc';
 import { ProjectExplorer } from './ProjectExplorer';
 import { ChallengeCards } from './ChallengeCards';
-import { ProjectModel } from './ProjectModel';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Calendar, ChevronDown, Printer, Quote } from 'lucide-react';
 import { useId, useState } from 'react';
@@ -173,7 +172,6 @@ export function ProjectDetail({ project }: { project: Project }) {
   const nextSlug = getNextProjectSlug(project.slug);
   const tocItems: TocItem[] = [
     { id: 'challenge', label: t.challengesSolutions },
-    ...(project.model ? [{ id: 'model', label: project.model.tocLabel }] : []),
     { id: 'impact', label: t.outcomes },
     { id: 'reflection', label: t.learned },
   ];
@@ -219,12 +217,6 @@ export function ProjectDetail({ project }: { project: Project }) {
               }))}
             />
           </section>
-          {project.model ? (
-            <section id="model" className="detail-section-model">
-              <h2>{project.model.tocLabel}</h2>
-              <ProjectModel model={project.model} />
-            </section>
-          ) : null}
           <section id="impact">
             <h2>{t.outcomes}</h2>
             <ProjectMetrics items={project.metrics} />
