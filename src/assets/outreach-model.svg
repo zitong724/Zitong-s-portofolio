@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1062" height="450" viewBox="0 0 1062 450">
+<rect x="0" y="103.59" width="1062" height="150.08" fill="#f8f4ee"/>
+<rect x="0" y="299.27000000000004" width="1062" height="150.72999999999996" rx="14" fill="#f1ebe2"/>
+<rect x="22" y="16" width="16" height="1.6" fill="#b8603c"/>
+<text x="45" y="20.6" font-size="9.5" font-weight="600" letter-spacing="1.3" fill="#b8603c">OPERATING MODEL</text>
+<text x="22" y="51.54" font-size="18" font-weight="600" fill="#2b2825" letter-spacing="-0.2">One shared foundation, so every market can run its own outreach</text>
+<text x="22" y="75.965" font-size="12.5" fill="#6c6863">Product capability and operating rules built together; each market owns local execution and the merchant experience.</text>
+<text x="22" y="133.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">Each market executes</text>
+<text x="748.1941528320312" y="133.39000000000001" font-size="11" fill="#6c6863">Localisation · cross-team coordination · accountability</text>
+<line x1="33" y1="153.59" x2="847.4" y2="153.59" stroke="#e6ded2" stroke-width="1"/>
+<circle cx="33" cy="153.59" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="33" y="156.99" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">01</text>
+<text x="22" y="192.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">Set the objective</text>
+<text x="22" y="212.37" font-size="11" fill="#6c6863">Audience · necessity · action</text>
+<circle cx="236.6" cy="153.59" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="236.6" y="156.99" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">02</text>
+<text x="225.6" y="192.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">Localise the content</text>
+<text x="225.6" y="212.37" font-size="11" fill="#6c6863">Language · presentation · landing</text>
+<text x="225.6" y="229.42000000000002" font-size="11" fill="#6c6863">page</text>
+<circle cx="440.2" cy="153.59" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="440.2" y="156.99" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">03</text>
+<text x="429.2" y="192.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">Review content and setup</text>
+<text x="429.2" y="212.37" font-size="11" fill="#6c6863">Business sign-off · local</text>
+<text x="429.2" y="229.42000000000002" font-size="11" fill="#6c6863">gatekeeping</text>
+<circle cx="643.8" cy="153.59" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="643.8" y="156.99" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">04</text>
+<text x="632.8" y="192.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">Coordinate and publish</text>
+<text x="632.8" y="212.37" font-size="11" fill="#6c6863">Channel · audience · priority</text>
+<circle cx="847.4" cy="153.59" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="847.4" y="156.99" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">05</text>
+<text x="836.4" y="192.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">Review performance</text>
+<text x="836.4" y="212.37" font-size="11" fill="#6c6863">Volume · quality · business action</text>
+<line x1="22" y1="253.67000000000002" x2="1040" y2="253.67000000000002" stroke="#dcd2c2" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="22" y="278.47" font-size="11" font-weight="600" fill="#b8603c" letter-spacing="0.4">Feedback loop</text>
+<text x="110.78141784667969" y="278.47" font-size="11" fill="#6c6863">Local content, scheduling and rules get adjusted; gaps become the next round of product requirements</text>
+<text x="22" y="327.27000000000004" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#b8603c">SHARED FOUNDATION</text>
+<text x="22" y="362.15000000000003" font-size="13.5" font-weight="600" fill="#2b2825">Product capability</text>
+<text x="22" y="380.52500000000003" font-size="10.5" fill="#b8603c">Define and drive the build</text>
+<rect x="222" y="347.27000000000004" width="142.41526794433594" height="24" rx="12" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="293.20763397216797" y="363.41" text-anchor="middle" font-size="11.5" fill="#494440">Editing and templates</text>
+<rect x="371.41526794433594" y="347.27000000000004" width="148.32620239257812" height="24" rx="12" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="445.578369140625" y="363.41" text-anchor="middle" font-size="11.5" fill="#494440">Audience and channels</text>
+<rect x="526.7414703369141" y="347.27000000000004" width="163.58653259277344" height="24" rx="12" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="608.5347366333008" y="363.41" text-anchor="middle" font-size="11.5" fill="#494440">Permissions and approval</text>
+<rect x="697.3280029296875" y="347.27000000000004" width="134.66433715820312" height="24" rx="12" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="764.6601715087891" y="363.41" text-anchor="middle" font-size="11.5" fill="#494440">Distribution strategy</text>
+<rect x="838.9923400878906" y="347.27000000000004" width="161.34405517578125" height="24" rx="12" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="919.6643676757812" y="363.41" text-anchor="middle" font-size="11.5" fill="#494440">Data, preview and testing</text>
+<text x="22" y="412.40500000000003" font-size="13.5" font-weight="600" fill="#2b2825">Operating model</text>
+<text x="22" y="430.78000000000003" font-size="10.5" fill="#b8603c">One standard, stated clearly</text>
+<rect x="222" y="397.52500000000003" width="123.39445495605469" height="24" rx="12" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="283.69722747802734" y="413.665" text-anchor="middle" font-size="11.5" fill="#494440">Content standards</text>
+<rect x="352.3944549560547" y="397.52500000000003" width="122.20997619628906" height="24" rx="12" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="413.4994430541992" y="413.665" text-anchor="middle" font-size="11.5" fill="#494440">Review ownership</text>
+<rect x="481.60443115234375" y="397.52500000000003" width="173.6949462890625" height="24" rx="12" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="568.451904296875" y="413.665" text-anchor="middle" font-size="11.5" fill="#494440">Channel and audience rules</text>
+<rect x="662.2993774414062" y="397.52500000000003" width="103.09715270996094" height="24" rx="12" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="713.8479537963867" y="413.665" text-anchor="middle" font-size="11.5" fill="#494440">Market owners</text>
+<rect x="772.3965301513672" y="397.52500000000003" width="208.20608520507812" height="24" rx="12" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="876.4995727539062" y="413.665" text-anchor="middle" font-size="11.5" fill="#494440">Collaboration and review cadence</text>
+</svg>

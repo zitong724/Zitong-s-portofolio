@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="622" viewBox="0 0 350 622">
+<rect x="0" y="88.02" width="350" height="282.00000000000006" fill="#f8f4ee"/>
+<rect x="0" y="409.22" width="350" height="212.77999999999997" rx="12" fill="#f1ebe2"/>
+<rect x="16" y="14" width="16" height="1.6" fill="#b8603c"/>
+<text x="39" y="18.6" font-size="9" font-weight="600" letter-spacing="1.3" fill="#b8603c">运作模型</text>
+<text x="16" y="46.31" font-size="14.5" font-weight="600" fill="#2b2825" letter-spacing="-0.2">统一基础，支撑各市场自主触达</text>
+<text x="16" y="65.935" font-size="10.5" fill="#6c6863">产品能力与运营机制同步建设，市场负责当地执行与商家体验。</text>
+<text x="16" y="115.62" font-size="12" font-weight="600" fill="#2b2825">各市场自主执行</text>
+<text x="16" y="131.77" font-size="9.5" fill="#6c6863">本地化 · 跨团队协调 · 效果责任</text>
+<circle cx="27" cy="150.17" r="10" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="27" y="153.36999999999998" text-anchor="middle" font-size="9" font-weight="600" fill="#b8603c">01</text>
+<text x="47" y="162.86999999999998" font-size="11.5" font-weight="600" fill="#2b2825">明确业务目标</text>
+<text x="47" y="176.45" font-size="9.5" fill="#6c6863">受众 · 必要性 · 行动</text>
+<line x1="27" y1="160.17" x2="27" y2="173.34" stroke="#e6ded2" stroke-width="1"/>
+<circle cx="27" cy="193.34" r="10" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="27" y="196.54" text-anchor="middle" font-size="9" font-weight="600" fill="#b8603c">02</text>
+<text x="47" y="206.04" font-size="11.5" font-weight="600" fill="#2b2825">本地化内容</text>
+<text x="47" y="219.62" font-size="9.5" fill="#6c6863">语言 · 呈现 · 落地页</text>
+<line x1="27" y1="203.34" x2="27" y2="216.51000000000002" stroke="#e6ded2" stroke-width="1"/>
+<circle cx="27" cy="236.51000000000002" r="10" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="27" y="239.71" text-anchor="middle" font-size="9" font-weight="600" fill="#b8603c">03</text>
+<text x="47" y="249.21" font-size="11.5" font-weight="600" fill="#2b2825">内容与配置复核</text>
+<text x="47" y="262.79" font-size="9.5" fill="#6c6863">业务确认 · 当地把关</text>
+<line x1="27" y1="246.51000000000002" x2="27" y2="259.68" stroke="#e6ded2" stroke-width="1"/>
+<circle cx="27" cy="279.68" r="10" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="27" y="282.88" text-anchor="middle" font-size="9" font-weight="600" fill="#b8603c">04</text>
+<text x="47" y="292.38" font-size="11.5" font-weight="600" fill="#2b2825">协调排期与发布</text>
+<text x="47" y="305.96000000000004" font-size="9.5" fill="#6c6863">渠道 · 人群 · 优先级</text>
+<line x1="27" y1="289.68" x2="27" y2="302.85" stroke="#e6ded2" stroke-width="1"/>
+<circle cx="27" cy="322.85" r="10" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="27" y="326.05" text-anchor="middle" font-size="9" font-weight="600" fill="#b8603c">05</text>
+<text x="47" y="335.55" font-size="11.5" font-weight="600" fill="#2b2825">效果复盘</text>
+<text x="47" y="349.13000000000005" font-size="9.5" fill="#6c6863">数量 · 质量 · 业务动作</text>
+<line x1="16" y1="370.02000000000004" x2="334" y2="370.02000000000004" stroke="#dcd2c2" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="16" y="391.62000000000006" font-size="9.5" font-weight="600" fill="#b8603c" letter-spacing="0.4">数据回流</text>
+<text x="64.0001220703125" y="391.62000000000006" font-size="9.5" fill="#6c6863">调整本地内容、排期与规则，进入下一轮产品改进需求</text>
+<text x="16" y="435.22" font-size="9" font-weight="600" letter-spacing="1.2" fill="#b8603c">统一基础</text>
+<text x="16" y="461.57000000000005" font-size="11.5" font-weight="600" fill="#2b2825">产品能力</text>
+<text x="69.99951171875" y="461.57000000000005" font-size="9.5" fill="#b8603c">定义并推动建设</text>
+<rect x="16" y="474.47" width="63.500152587890625" height="21" rx="10.5" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="47.75007629394531" y="488.39000000000004" text-anchor="middle" font-size="9.5" fill="#494440">编辑与模板</text>
+<rect x="86.50015258789062" y="474.47" width="63.500152587890625" height="21" rx="10.5" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="118.25022888183594" y="488.39000000000004" text-anchor="middle" font-size="9.5" fill="#494440">受众与渠道</text>
+<rect x="157.00030517578125" y="474.47" width="63.500152587890625" height="21" rx="10.5" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="188.75038146972656" y="488.39000000000004" text-anchor="middle" font-size="9.5" fill="#494440">权限与审批</text>
+<rect x="227.50045776367188" y="474.47" width="54.0001220703125" height="21" rx="10.5" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="254.50051879882812" y="488.39000000000004" text-anchor="middle" font-size="9.5" fill="#494440">分发策略</text>
+<rect x="16" y="502.47" width="82.50021362304688" height="21" rx="10.5" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="57.25010681152344" y="516.39" text-anchor="middle" font-size="9.5" fill="#494440">数据与预览测试</text>
+<text x="16" y="545.82" font-size="11.5" font-weight="600" fill="#2b2825">运营机制</text>
+<text x="69.99951171875" y="545.82" font-size="9.5" fill="#b8603c">明确统一要求</text>
+<rect x="16" y="558.72" width="54.0001220703125" height="21" rx="10.5" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="43.00006103515625" y="572.64" text-anchor="middle" font-size="9.5" fill="#494440">内容标准</text>
+<rect x="77.0001220703125" y="558.72" width="54.0001220703125" height="21" rx="10.5" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="104.00018310546875" y="572.64" text-anchor="middle" font-size="9.5" fill="#494440">审核职责</text>
+<rect x="138.000244140625" y="558.72" width="82.50021362304688" height="21" rx="10.5" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="179.25035095214844" y="572.64" text-anchor="middle" font-size="9.5" fill="#494440">渠道与人群规则</text>
+<rect x="227.50045776367188" y="558.72" width="63.500152587890625" height="21" rx="10.5" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="259.2505340576172" y="572.64" text-anchor="middle" font-size="9.5" fill="#494440">市场负责人</text>
+<rect x="16" y="586.72" width="82.50021362304688" height="21" rx="10.5" fill="#fdfcfa" stroke="#e6ded2"/>
+<text x="57.25010681152344" y="600.64" text-anchor="middle" font-size="9.5" fill="#494440">协作与复盘机制</text>
+</svg>
