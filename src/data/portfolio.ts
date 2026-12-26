@@ -406,16 +406,16 @@ const projectEntries: Project[] = [
     category: 'Outreach Governance · Global Operations',
     period: '2022.08 — 2023.10',
     summary:
-      'Outreach used to be every team for itself: each team pushed policy, product, campaign and education messages through its own tools and channels, and nobody owned what a single seller actually received or whether it worked.',
+      'Outreach used to be every team for itself: each team pushed policy, product, campaign and education messages through its own tools and channels, and nobody owned what a single merchant actually received or whether it worked.',
     tags: ['Outreach Governance', 'Process Design', 'Global Operations'],
     tallCards: true,
     context:
-      'Three things were true at once: sellers were drowning in messages, nobody owned the outcome, and the loudest channels were being used as a shortcut.',
+      'Three things were true at once: merchants were drowning in messages, nobody owned the outcome, and the loudest channels were being used as a shortcut.',
     challenges: [{
         tag: 'Message Overload',
         title: 'More messages, fewer readers',
         desc:
-          'In the worst cases sellers got close to a thousand in-app messages a month, yet more than half opened none, and announcements opened below 1%. On some channels volume grew dozens of times in a year, and open rates fell with it. Outreach ran on “the more reach the better”.',
+          'In the worst cases merchants got close to a thousand in-app messages a month, yet more than half opened none, and announcements opened below 1%. On some channels volume grew dozens of times in a year, and open rates fell with it. Outreach ran on “the more reach the better”.',
         solution: {
           title: 'Tier the channels, then cap them',
           points: [
@@ -430,7 +430,7 @@ const projectEntries: Project[] = [
         tag: 'Governance',
         title: 'Many could publish, nobody owned the result',
         desc:
-          'Publish and approval rights sat with dozens of roles, new hires included, across ten-plus teams, nine markets and eight channels, with no local owner accountable for the seller experience. Requests collided and content errors went out unchecked.',
+          'Publish and approval rights sat with dozens of roles, new hires included, across ten-plus teams, nine markets and eight channels, with no local owner accountable for the merchant experience. Requests collided and content errors went out unchecked.',
         solution: {
           title: 'Give each market an owner, and make approval real',
           points: [
@@ -462,7 +462,7 @@ const projectEntries: Project[] = [
     model: {
       tocLabel: 'Operating model',
       title: 'One shared foundation, so every market can run its own outreach',
-      subtitle: 'Product capability and operating rules built together; each market owns local execution and the seller experience.',
+      subtitle: 'Product capability and operating rules built together; each market owns local execution and the merchant experience.',
       pillars: [
         {
           label: 'Product capability',
