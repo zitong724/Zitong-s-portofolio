@@ -419,7 +419,7 @@ const projectEntries: Project[] = [
         tag: 'Tooling',
         title: 'The tools sped nothing up and blocked nothing',
         desc:
-          'One designed email took tens of minutes of manual editing, so output depended on headcount. Caps and approvals ran on habit and offline threads, with nothing enforced in the product — even a complete content and approval process could not be controlled across teams and markets.',
+          'One designed email took tens of minutes of manual editing, so output depended on headcount. Caps and approvals ran on habit and offline threads, with no effective safeguards in the product — even a complete content and approval process could not be controlled across teams and markets.',
         solution: {
           title: 'Build the rules into the tool',
           points: [
