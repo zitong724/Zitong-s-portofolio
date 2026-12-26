@@ -484,7 +484,7 @@ const projectEntries: Project[] = [
     responsibility:
       'My role was to rebuild the product and its operating model together: mapping what was broken in the existing product and processes, shaping the optimisation plan with the product team, and making the case to leadership for why outreach mattered — which won more engineering capacity and the support of every market owner for the changes that followed.',
     model: {
-      tocLabel: 'Operating model',
+      tocLabel: 'Shared foundation',
       title: 'One shared foundation, so every market can run its own outreach',
       subtitle: 'Product capability and operating rules built together; each market owns local execution and the merchant experience.',
       pillars: [

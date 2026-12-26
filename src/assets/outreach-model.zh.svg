@@ -1,59 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1062" height="433" viewBox="0 0 1062 433">
-<rect x="0" y="103.59" width="1062" height="133.03" fill="#f8f4ee"/>
-<rect x="0" y="282.22" width="1062" height="150.77999999999997" rx="14" fill="#f1ebe2"/>
-<rect x="22" y="16" width="16" height="1.6" fill="#b8603c"/>
-<text x="45" y="20.6" font-size="9.5" font-weight="600" letter-spacing="1.3" fill="#b8603c">运作模型</text>
-<text x="22" y="51.54" font-size="18" font-weight="600" fill="#2b2825" letter-spacing="-0.2">统一基础，支撑各市场自主触达</text>
-<text x="22" y="75.965" font-size="12.5" fill="#6c6863">产品能力与运营机制同步建设，市场负责当地执行与商家体验。</text>
-<text x="22" y="133.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">各市场自主执行</text>
-<text x="876.1451110839844" y="133.39000000000001" font-size="11" fill="#6c6863">本地化 · 跨团队协调 · 效果责任</text>
-<line x1="33" y1="153.59" x2="847.4" y2="153.59" stroke="#e6ded2" stroke-width="1"/>
-<circle cx="33" cy="153.59" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
-<text x="33" y="156.99" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">01</text>
-<text x="22" y="192.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">明确业务目标</text>
-<text x="22" y="212.37" font-size="11" fill="#6c6863">受众 · 必要性 · 行动</text>
-<circle cx="236.6" cy="153.59" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
-<text x="236.6" y="156.99" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">02</text>
-<text x="225.6" y="192.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">本地化内容</text>
-<text x="225.6" y="212.37" font-size="11" fill="#6c6863">语言 · 呈现 · 落地页</text>
-<circle cx="440.2" cy="153.59" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
-<text x="440.2" y="156.99" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">03</text>
-<text x="429.2" y="192.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">内容与配置复核</text>
-<text x="429.2" y="212.37" font-size="11" fill="#6c6863">业务确认 · 当地把关</text>
-<circle cx="643.8" cy="153.59" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
-<text x="643.8" y="156.99" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">04</text>
-<text x="632.8" y="192.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">协调排期与发布</text>
-<text x="632.8" y="212.37" font-size="11" fill="#6c6863">渠道 · 人群 · 优先级</text>
-<circle cx="847.4" cy="153.59" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
-<text x="847.4" y="156.99" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">05</text>
-<text x="836.4" y="192.39000000000001" font-size="13.5" font-weight="600" fill="#2b2825">效果复盘</text>
-<text x="836.4" y="212.37" font-size="11" fill="#6c6863">数量 · 质量 · 业务动作</text>
-<line x1="22" y1="236.62" x2="1040" y2="236.62" stroke="#dcd2c2" stroke-width="1" stroke-dasharray="3 4"/>
-<text x="22" y="261.42" font-size="11" font-weight="600" fill="#b8603c" letter-spacing="0.4">数据回流</text>
-<text x="75.99969482421875" y="261.42" font-size="11" fill="#6c6863">调整本地内容、排期与规则，进入下一轮产品改进需求</text>
-<text x="22" y="310.22" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#b8603c">统一基础</text>
-<text x="22" y="345.1" font-size="13.5" font-weight="600" fill="#2b2825">产品能力</text>
-<text x="22" y="363.475" font-size="10.5" fill="#b8603c">定义并推动建设</text>
-<line x1="172" y1="331.22" x2="172" y2="353.22" stroke="#e6ded2" stroke-width="1"/>
-<text x="172" y="346.36" font-size="12" fill="#494440">编辑与模板</text>
-<line x1="345.6" y1="331.22" x2="345.6" y2="353.22" stroke="#e6ded2" stroke-width="1"/>
-<text x="359.6" y="346.36" font-size="12" fill="#494440">受众与渠道</text>
-<line x1="519.2" y1="331.22" x2="519.2" y2="353.22" stroke="#e6ded2" stroke-width="1"/>
-<text x="533.2" y="346.36" font-size="12" fill="#494440">权限与审批</text>
-<line x1="692.8" y1="331.22" x2="692.8" y2="353.22" stroke="#e6ded2" stroke-width="1"/>
-<text x="706.8" y="346.36" font-size="12" fill="#494440">分发策略</text>
-<line x1="866.4" y1="331.22" x2="866.4" y2="353.22" stroke="#e6ded2" stroke-width="1"/>
-<text x="880.4" y="346.36" font-size="12" fill="#494440">数据与预览测试</text>
-<text x="22" y="395.355" font-size="13.5" font-weight="600" fill="#2b2825">运营机制</text>
-<text x="22" y="413.73" font-size="10.5" fill="#b8603c">明确统一要求</text>
-<line x1="172" y1="381.475" x2="172" y2="403.475" stroke="#e6ded2" stroke-width="1"/>
-<text x="172" y="396.615" font-size="12" fill="#494440">内容标准</text>
-<line x1="345.6" y1="381.475" x2="345.6" y2="403.475" stroke="#e6ded2" stroke-width="1"/>
-<text x="359.6" y="396.615" font-size="12" fill="#494440">审核职责</text>
-<line x1="519.2" y1="381.475" x2="519.2" y2="403.475" stroke="#e6ded2" stroke-width="1"/>
-<text x="533.2" y="396.615" font-size="12" fill="#494440">渠道与人群规则</text>
-<line x1="692.8" y1="381.475" x2="692.8" y2="403.475" stroke="#e6ded2" stroke-width="1"/>
-<text x="706.8" y="396.615" font-size="12" fill="#494440">市场负责人</text>
-<line x1="866.4" y1="381.475" x2="866.4" y2="403.475" stroke="#e6ded2" stroke-width="1"/>
-<text x="880.4" y="396.615" font-size="12" fill="#494440">协作与复盘机制</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1062" height="393" viewBox="0 0 1062 393">
+<rect x="0" y="63.49000000000001" width="1062" height="133.03" fill="#f8f4ee"/>
+<rect x="0" y="242.12" width="1062" height="150.88" rx="14" fill="#f1ebe2"/>
+<text x="22" y="35.89" font-size="14.5"><tspan fill="#6c6863">产品能力与运营机制同步建设，市场负责当地执行与商家体验。 </tspan><tspan font-weight="600" fill="#2b2825">统一基础，支撑各市场自主触达</tspan></text>
+<text x="22" y="93.29" font-size="13.5" font-weight="600" fill="#2b2825">各市场自主执行</text>
+<text x="876.1451110839844" y="93.29" font-size="11" fill="#6c6863">本地化 · 跨团队协调 · 效果责任</text>
+<line x1="33" y1="113.49000000000001" x2="847.4" y2="113.49000000000001" stroke="#e6ded2" stroke-width="1"/>
+<circle cx="33" cy="113.49000000000001" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="33" y="116.89000000000001" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">01</text>
+<text x="22" y="152.29000000000002" font-size="13.5" font-weight="600" fill="#2b2825">明确业务目标</text>
+<text x="22" y="172.27" font-size="11" fill="#6c6863">受众 · 必要性 · 行动</text>
+<circle cx="236.6" cy="113.49000000000001" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="236.6" y="116.89000000000001" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">02</text>
+<text x="225.6" y="152.29000000000002" font-size="13.5" font-weight="600" fill="#2b2825">本地化内容</text>
+<text x="225.6" y="172.27" font-size="11" fill="#6c6863">语言 · 呈现 · 落地页</text>
+<circle cx="440.2" cy="113.49000000000001" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="440.2" y="116.89000000000001" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">03</text>
+<text x="429.2" y="152.29000000000002" font-size="13.5" font-weight="600" fill="#2b2825">内容与配置复核</text>
+<text x="429.2" y="172.27" font-size="11" fill="#6c6863">业务确认 · 当地把关</text>
+<circle cx="643.8" cy="113.49000000000001" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="643.8" y="116.89000000000001" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">04</text>
+<text x="632.8" y="152.29000000000002" font-size="13.5" font-weight="600" fill="#2b2825">协调排期与发布</text>
+<text x="632.8" y="172.27" font-size="11" fill="#6c6863">渠道 · 人群 · 优先级</text>
+<circle cx="847.4" cy="113.49000000000001" r="11" fill="#fdfcfa" stroke="#b8603c" stroke-width="1"/>
+<text x="847.4" y="116.89000000000001" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b8603c">05</text>
+<text x="836.4" y="152.29000000000002" font-size="13.5" font-weight="600" fill="#2b2825">效果复盘</text>
+<text x="836.4" y="172.27" font-size="11" fill="#6c6863">数量 · 质量 · 业务动作</text>
+<line x1="22" y1="196.52" x2="1040" y2="196.52" stroke="#dcd2c2" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="22" y="221.32000000000002" font-size="11" font-weight="600" fill="#b8603c" letter-spacing="0.4">数据回流</text>
+<text x="75.99969482421875" y="221.32000000000002" font-size="11" fill="#6c6863">调整本地内容、排期与规则，进入下一轮产品改进需求</text>
+<text x="22" y="270.12" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#b8603c">统一基础</text>
+<text x="22" y="305" font-size="13.5" font-weight="600" fill="#2b2825">产品能力</text>
+<text x="22" y="323.375" font-size="10.5" fill="#b8603c">定义并推动建设</text>
+<line x1="172" y1="291.12" x2="172" y2="313.12" stroke="#e6ded2" stroke-width="1"/>
+<text x="172" y="306.26" font-size="12" fill="#494440">编辑与模板</text>
+<line x1="345.6" y1="291.12" x2="345.6" y2="313.12" stroke="#e6ded2" stroke-width="1"/>
+<text x="359.6" y="306.26" font-size="12" fill="#494440">受众与渠道</text>
+<line x1="519.2" y1="291.12" x2="519.2" y2="313.12" stroke="#e6ded2" stroke-width="1"/>
+<text x="533.2" y="306.26" font-size="12" fill="#494440">权限与审批</text>
+<line x1="692.8" y1="291.12" x2="692.8" y2="313.12" stroke="#e6ded2" stroke-width="1"/>
+<text x="706.8" y="306.26" font-size="12" fill="#494440">分发策略</text>
+<line x1="866.4" y1="291.12" x2="866.4" y2="313.12" stroke="#e6ded2" stroke-width="1"/>
+<text x="880.4" y="306.26" font-size="12" fill="#494440">数据与预览测试</text>
+<text x="22" y="355.255" font-size="13.5" font-weight="600" fill="#2b2825">运营机制</text>
+<text x="22" y="373.63" font-size="10.5" fill="#b8603c">明确统一要求</text>
+<line x1="172" y1="341.375" x2="172" y2="363.375" stroke="#e6ded2" stroke-width="1"/>
+<text x="172" y="356.515" font-size="12" fill="#494440">内容标准</text>
+<line x1="345.6" y1="341.375" x2="345.6" y2="363.375" stroke="#e6ded2" stroke-width="1"/>
+<text x="359.6" y="356.515" font-size="12" fill="#494440">审核职责</text>
+<line x1="519.2" y1="341.375" x2="519.2" y2="363.375" stroke="#e6ded2" stroke-width="1"/>
+<text x="533.2" y="356.515" font-size="12" fill="#494440">渠道与人群规则</text>
+<line x1="692.8" y1="341.375" x2="692.8" y2="363.375" stroke="#e6ded2" stroke-width="1"/>
+<text x="706.8" y="356.515" font-size="12" fill="#494440">市场负责人</text>
+<line x1="866.4" y1="341.375" x2="866.4" y2="363.375" stroke="#e6ded2" stroke-width="1"/>
+<text x="880.4" y="356.515" font-size="12" fill="#494440">协作与复盘机制</text>
 </svg>
