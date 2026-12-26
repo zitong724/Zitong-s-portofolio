@@ -446,9 +446,9 @@ const projectEntries: Project[] = [
       },
       {
         tag: 'Channel Abuse',
-        title: 'High-interference channels became a shortcut',
+        title: 'High-interference channels were used to game a metric',
         desc:
-          'High-interference channels became a shortcut: forced popups pushed merchants to pages irrelevant to running their business, just to hit a team’s own page-visit target. Every team thought its message mattered most, so the channel was overused, drew complaints and lost its effect.',
+          'Forced popups pushed merchants to pages irrelevant to running their business, just to hit a team’s own page-visit number. Every team thought its message mattered most, so the channel was overused, drew complaints and lost its effect.',
         solution: {
           title: 'Say what outreach is not for, then tighten the gate',
           points: [
