@@ -413,7 +413,7 @@ const projectEntries: Project[] = [
     tags: ['Outreach Governance', 'Process Design', 'Global Operations'],
     tallCards: true,
     context:
-      'Three things were true at once: merchants were drowning in messages, nobody owned the outcome, and the loudest channels were being used as a shortcut.',
+      'The tools were inefficient to use, frequency caps and approvals rested on individual discipline and loose offline processes with nothing enforced in the product, and no team shared the same view of what outreach was for. The result: merchants drowned in messages, the loudest channels became a shortcut, and nobody owned the outcome.',
     challenges: [{
         tag: 'Message Overload',
         title: 'More messages, fewer readers',
