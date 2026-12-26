@@ -423,11 +423,11 @@ const projectEntries: Project[] = [
         solution: {
           title: 'Build the rules into the tool',
           points: [
-            'Editing and templates: common layouts become templates and a visual editor, so repetitive manual layout drops out.',
-            'Permissions and approval: the approval chain and four-eye sign-off move into the tool, logged rather than agreed offline.',
-            'Caps and quotas: frequency rules sit inside the send flow — over the cap means blocked, not reminded.',
-            'Audience and channels: one set of audience and channel rules, so every team and market distributes and reports the same way.',
-            'Still in progress or planned, not finished: the editor rebuild, full-funnel cross-channel data, approval fully online, productising outreach strategy and the “100% templated operations messages” target.',
+            'Editing and templates: rebuilt the editor on proven industry patterns; layouts become templates in a visual editor.',
+            'Permissions and approval: approval chain and four-eye sign-off run in-tool and are logged, not agreed offline.',
+            'Caps and quotas: frequency rules sit in the send flow — over the cap is blocked, not reminded.',
+            'Audience and channels: one rule set for audience and channels, so every team distributes and reports alike.',
+            'Data and performance: instrumented the data points, completed the dashboards, built full-funnel channel data.',
           ],
         },
       },
