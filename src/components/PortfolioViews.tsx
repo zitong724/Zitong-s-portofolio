@@ -172,8 +172,8 @@ export function ProjectDetail({ project }: { project: Project }) {
   const parent = projects.find(item => item.slug === project.parentSlug);
   const nextSlug = getNextProjectSlug(project.slug);
   const tocItems: TocItem[] = [
-    ...(project.model ? [{ id: 'model', label: project.model.tocLabel }] : []),
     { id: 'challenge', label: t.challengesSolutions },
+    ...(project.model ? [{ id: 'model', label: project.model.tocLabel }] : []),
     { id: 'impact', label: t.outcomes },
     { id: 'reflection', label: t.learned },
   ];
@@ -205,12 +205,6 @@ export function ProjectDetail({ project }: { project: Project }) {
           </div>
         </header>
         <div className="detail-content">
-          {project.model ? (
-            <section id="model" className="detail-section-model">
-              <h2>{project.model.tocLabel}</h2>
-              <ProjectModel model={project.model} />
-            </section>
-          ) : null}
           <section id="challenge">
             <h2>{t.challengesSolutions}</h2>
             <p>{project.context}</p>
@@ -225,6 +219,12 @@ export function ProjectDetail({ project }: { project: Project }) {
               }))}
             />
           </section>
+          {project.model ? (
+            <section id="model" className="detail-section-model">
+              <h2>{project.model.tocLabel}</h2>
+              <ProjectModel model={project.model} />
+            </section>
+          ) : null}
           <section id="impact">
             <h2>{t.outcomes}</h2>
             <ProjectMetrics items={project.metrics} />
