@@ -402,7 +402,7 @@ const projectEntries: Project[] = [
   },
   {
     slug: 'seller-outreach-system',
-    title: 'Rebuilding the Seller Outreach System',
+    title: 'Rebuilding Merchant Outreach Tools and Workflows',
     category: 'Outreach Governance · Global Operations',
     period: '2022.04 — 2023.10',
     summary:
