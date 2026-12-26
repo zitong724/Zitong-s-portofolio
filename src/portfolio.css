@@ -94,7 +94,7 @@ body { background: var(--paper); color: var(--ink); }
 .content-footer a:hover { color: var(--accent); }
 .mobile-header { display: none; }
 /* Detail pages: fixed left rail (TOC) + single reading column */
-.detail-layout { display: block; max-width: none; margin: 0; padding: 64px clamp(48px, 3vw, 72px) 70px clamp(316px, 25vw, 396px); }
+.detail-layout { display: block; max-width: none; margin: 0; padding: 64px clamp(72px, 4.5vw, 108px) 70px clamp(316px, 25vw, 396px); }
 .detail-body { width: 100%; max-width: 1320px; }
 .detail-toc { position: fixed; top: 0; left: 0; bottom: 0; z-index: 20; width: 260px; padding: 72px 28px 32px 40px; border-right: 1px solid var(--line); background: var(--paper); font-size: 13px; line-height: 1.6; }
 .detail-toc-title { margin: 0 0 18px 16px; font-size: 10px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
@@ -350,7 +350,7 @@ body { background: var(--paper); color: var(--ink); }
 }
 @media (min-width: 761px) and (max-width: 1200px) {
   .resume-layout { padding-left: 160px; padding-right: 40px; }
-  .detail-layout { padding: 48px 40px 70px 284px; }
+  .detail-layout { padding: 48px 60px 70px 284px; }
   .detail-toc { width: 240px; padding-left: 32px; }
   .floating-language { left: 32px; }
 }
