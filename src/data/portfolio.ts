@@ -365,7 +365,7 @@ const projectEntries: Project[] = [
     category: 'Seller Education · Platform Operations',
     period: '2022.04 — 2023.10',
     summary:
-      'Seller education depended on a central team to produce and publish content: local teams had to queue for resources to update a course, and guidance sat apart from the steps where sellers actually work. Nine markets needed Academy sites at once, with no content model that balanced shared standards and local ownership.',
+      'Seller education depended on a central team to produce and publish, so local teams queued to update a course. Nine markets needed Academy sites at once, with no model that balanced shared standards and local ownership.',
     tags: ['Seller Education', 'Merchant Enablement', 'Platform Operations'],
     context:
       'When TikTok Shop entered nine markets in 2022, merchants had no single place to learn the products.',
@@ -407,19 +407,19 @@ const projectEntries: Project[] = [
     category: 'Outreach Governance · Global Operations',
     period: '2022.08 — 2023.10',
     overviewLead:
-      'Frequent turnover in the outreach product and product operations teams turned the area into a no-man’s land: tools went unused, channels had no effective review gate and processes never settled. Each team spoke for itself — nobody owned what a single merchant actually received, and no local owner was accountable for the result — so the merchant experience kept paying for it.',
+      'Frequent turnover left outreach a no-man’s land: tools went unused, channels had no effective gate, processes never settled. Nobody owned what a single merchant actually received, and no local owner was accountable for the result.',
     summary:
       'Outreach used to be every team for itself: each team pushed policy, product, campaign and education messages through its own tools and channels, and nobody owned what a single merchant actually received or whether it worked.',
     tags: ['Outreach Governance', 'Process Design', 'Global Operations'],
     tallCards: true,
     context:
-      'The tools were inefficient to use, frequency caps and approvals rested on individual discipline and loose offline processes with nothing enforced in the product, and no team shared the same view of what outreach was for. The result: merchants drowned in messages, the loudest channels became a shortcut, and nobody owned the outcome.',
+      'Tools were slow to use, caps and approvals rested on individual discipline with nothing enforced in the product, and no team agreed on what outreach was for. Merchants drowned in messages, the loudest channels became a shortcut, and nobody owned the outcome.',
     challenges: [
       {
         tag: 'Tooling',
         title: 'The tools sped nothing up and blocked nothing',
         desc:
-          'One designed email took tens of minutes of manual editing, so output depended on headcount. Caps and approvals ran on habit and offline threads, with no effective safeguards in the product — even a complete content and approval process could not be controlled across teams and markets.',
+          'One designed email took tens of minutes of manual editing, so output depended on headcount. Caps and approvals ran on habit and offline threads, with no effective safeguards in the product — unmanageable across teams and markets.',
         solution: {
           title: 'Build the rules into the tool',
           points: [
@@ -450,7 +450,7 @@ const projectEntries: Project[] = [
         tag: 'Governance',
         title: 'Many could publish, nobody owned the result',
         desc:
-          'Publish and approval rights sat with dozens of roles, new hires included, across ten-plus teams, nine markets and eight channels, with no local owner accountable for the merchant experience. Requests collided and content errors went out unchecked.',
+          'Publish and approval rights sat with dozens of roles across ten-plus teams, nine markets and eight channels, with no local owner accountable for the result: teams sent the same message twice, policies hit merchants again and again, and product names, translations and links went out unchecked.',
         solution: {
           title: 'Give each market an owner, and make approval real',
           points: [
@@ -480,7 +480,7 @@ const projectEntries: Project[] = [
       },
     ],
     responsibility:
-      'My role was to rebuild the product and its operating model together: mapping what was broken in the existing product and processes, shaping the optimisation plan with the product team, and making the case to leadership for why outreach mattered — which won more engineering capacity and the support of every market owner for the changes that followed.',
+      'My role was to rebuild the product and its operating model together: mapping what was broken, shaping the plan with the product team, making the case to leadership for engineering capacity, and getting every market owner to land it.',
     model: {
       tocLabel: 'Shared foundation',
       title: 'One shared foundation, so every market can run its own outreach',
@@ -514,7 +514,7 @@ const projectEntries: Project[] = [
       { label: 'Information consistency', value: '0% → 70%' },
     ],
     outcome:
-      'The scattered channel management paths were consolidated into one full-funnel SOP of 10+ checkpoints, and I made the case to leadership for what outreach is worth — which won engineering capacity for the tool rebuild and closed the gaps in the operating mechanism. The SOP was then localised for the Southeast Asia and the Europe/US teams, so each market executes locally on one shared foundation. Platform stability reached 99%, editing time per email fell 70%, and consistency in what a merchant actually received rose from 0% to 70%.',
+      'Scattered channel management paths became one full-funnel SOP of 10+ checkpoints, and the case I made to leadership won engineering capacity for the rebuild and closed the gaps in the operating mechanism; the SOP was then localised for Southeast Asia and Europe/US. Result: platform stability 99%, editing time per email −70%, consistency in what a merchant receives 0% → 70%.',
     takeaway:
       'Governance is not one more approval step: it starts with naming who owns the result and what must never be sent. Quotas and tiers only work when someone is actually allowed to say no.',
   },
@@ -587,16 +587,16 @@ const projectEntries: Project[] = [
       },
     ],
     loopSummary:
-      'The loop is four stages: collect (regional interviews and market visits, recurring issues from support tickets, customer context and scenarios from sales), consolidate and verify (one description and product classification, merging similar feedback within and across regions, filling evidence gaps), review (product teams calibrate the need, set priority and name an owner), and track delivery (needs more evidence, in review, adopted, in build or testing, live — plus validation and rollout after launch). What product cannot solve moves to education, guidance or operational support, and the manual work that remains becomes the next round of platform requirements.',
+      'Four stages: collect (regional interviews, market visits, recurring support issues, context from sales), consolidate and verify (one description and classification, merging similar feedback, filling evidence gaps), review (calibrate the need, set priority, name an owner), track delivery (by status, with validation and rollout after launch). What product cannot solve becomes education, guidance or operational support.',
     responsibility:
-      'My role was to own VOC as the project owner and turn customer voice into product decisions: I ran 100+ advertiser interviews to understand how they actually run their business, then defined the goal and first-phase scope, split the four-stage SOP across teams, set research and requirement standards, ran reviews and biweekly follow-ups, and specified the platform (AI-assisted analysis and dashboards) that the loop now runs on. On the research side I built the three-step interview preparation and separated business-led from product-led studies; on the delivery side I pushed requirements into product iteration and tracked validation and adoption after launch.',
+      'As project owner I turned customer voice into product decisions: ran 100+ advertiser interviews to see how they actually run their business, defined the goal and first-phase scope, split the four stages across teams, set research and requirement standards, ran reviews and biweekly follow-ups, and specified the platform (AI-assisted analysis and dashboards) the loop runs on.',
     metrics: [
       { label: 'In-depth advertiser interviews', value: '100+' },
       { label: 'Stages in the VOC loop', value: '4' },
       { label: 'Shipped requirement areas', value: '4' },
     ],
     outcome:
-      'The loop became a standing routine for regional teams: one intake, regional and cross-region merging rules, shared statuses and biweekly reviews; a number of requirements went through it, some now live across payment experience, campaign setup and management, creative performance reporting and lead signal passback. Live features keep going through testing, sales and customer communication and adoption tracking, and problems that cannot be solved by product move into education, guidance or operational support. Research left behind interview preparation templates, an interview standard and a requirement quality framework that separate the solution a customer proposes from the problem to solve. On the platform side, requirements and an AI parsing pilot produced structured pain-point categories, causes and verbatims, with defined quality checks.',
+      'The loop became a standing routine for regional teams: one intake, merging rules, shared statuses and biweekly reviews carried a number of requirements to launch across payment experience, campaign setup, creative reporting and lead passback; what product cannot solve becomes education or operational support. Research left interview templates and a requirement quality framework, and the platform pilot turned pain points, causes and verbatims into structured data.',
     takeaway:
       'Customer voice is worth little as a pile of feedback; it matters once it can be verified into a pattern, argued into a priority, and checked again after launch. Build the loop first — then there is something worth productising.',
   },
@@ -718,7 +718,7 @@ const projectEntries: Project[] = [
       { label: 'AI product lines supported at rollout', value: '4' },
     ],
     outcome:
-      'The discovery report broke ten workflows down end to end with a user-by-user view of responsibilities, tools and usage, and became ten requirements with named owners. The product operations framework — align before launch, then train, track, collect feedback and iterate — plus the four-tool metric table became the team standard. Four AI product lines were trained, tracked and interviewed, with a running SOP that links sample library, agents, evaluation and case library. Tracking requests, dashboards, case sampling, reusable templates and a quarterly satisfaction survey formed the data loop. Final efficiency gains from the migration are still being validated.',
+      'The discovery report broke ten workflows down end to end and became ten requirements with named owners; the launch framework and the four-tool metric table became the team standard; four AI product lines ran through training, tracking and interviews on one linked SOP (sample library → agents → evaluation → case library). Final efficiency gains are still being validated.',
     takeaway:
       'The value of an AI tool depends less on what it can do than on how well the old workflow is handed over: expectations, standards, data and feedback have to be connected first, or the tool is simply bypassed.',
     loopSummary:
