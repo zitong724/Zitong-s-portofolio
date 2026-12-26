@@ -641,7 +641,7 @@ const projectEntries: Project[] = [
     category: 'AI Product Operations · Workflow Migration',
     period: '2026.01 — 2026.06',
     summary:
-      'Adoption of the review and labelling team’s operations tools sat at 100%, while depth stayed shallow: review standards were maintained by hand in documents, recheck labelling meant stitching information across several systems, and once a new tool went live nobody could see how it was actually used.',
+      'Much of the operations work looked ready for AI, but nobody had mapped a workflow end to end: the scenes lived in individual experience, and there was no way to tell which steps AI could actually take over.',
     tags: [
       'AI Product Operations',
       'Workflow Migration',
@@ -689,7 +689,7 @@ const projectEntries: Project[] = [
       },
     ],
     responsibility:
-      'My role was to own the full path from discovery to rollout as the model platform’s product operations owner: mapping the ten high-frequency workflows, defining the standard for moving from an old workflow to an AI one — align before launch, then train, track, collect feedback and iterate — with a metric set for each tool. In practice that meant leading workflow research, translating operations needs into product and algorithm requirements, pushing for tracking and dashboards, running training and SOP communication, and sampling cases to set iteration priorities, across the sample and case library, the knowledge base, model evaluation and agent management.',
+      'My role was to interview operators about how the work really runs, break the ten high-frequency workflows apart, name the scenes AI could take over, then work with the algorithm and engineering teams to rebuild those workflows with agents, drive the feature build and roll the tools out to the operations team.',
     metrics: [
       { label: 'High-frequency workflows mapped', value: '10' },
       { label: 'Requirements with a named owner', value: '10' },
