@@ -186,6 +186,7 @@ export interface Project {
   category: string;
   period: string;
   summary: string;
+  overviewLead?: string;
   tags: string[];
   context: string;
   challenges: ProjectChallenge[];
@@ -405,6 +406,8 @@ const projectEntries: Project[] = [
     title: 'Rebuilding Merchant Outreach Tools and Workflows',
     category: 'Outreach Governance · Global Operations',
     period: '2022.08 — 2023.10',
+    overviewLead:
+      'Frequent turnover in the outreach product and product operations teams meant the tools went underused, channels had no effective review gate and processes never settled — and the merchant experience kept paying for it.',
     summary:
       'Outreach used to be every team for itself: each team pushed policy, product, campaign and education messages through its own tools and channels, and nobody owned what a single merchant actually received or whether it worked.',
     tags: ['Outreach Governance', 'Process Design', 'Global Operations'],

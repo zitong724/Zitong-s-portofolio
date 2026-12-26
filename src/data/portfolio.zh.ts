@@ -247,6 +247,7 @@ const projectTranslations: Record<string, ProjectTranslation> = {
   },
   'seller-outreach-system': {
     title: '重构商家触达工具与流程', category: '触达治理 · 全球运营',
+overviewLead: '触达产品与产品运营团队频繁换人，工具用不起来、渠道缺少有效的审核拦截、流程也没有沉淀，商家体验因此持续受损。',
     summary: '商家触达一度是各团队各说各话：每个团队用自己的工具和渠道推政策、产品、活动与教育信息，没有人对同一个商家究竟收到什么负责，也没有本地负责人对最终效果负责。',
     tags: ['触达治理', '流程设计', '全球运营'],
     context: '同一时间有三件事同时成立：商家被消息淹没、没有人对结果负责、最高干扰的渠道被当成捷径。',
