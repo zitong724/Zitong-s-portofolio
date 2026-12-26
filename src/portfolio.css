@@ -171,7 +171,6 @@ body { background: var(--paper); color: var(--ink); }
 .flip-scroll:hover::-webkit-scrollbar-thumb, .flip-scroll:focus-within::-webkit-scrollbar-thumb { background: #cfc4ad; }
 .flip-back .flip-scroll:hover::-webkit-scrollbar-thumb, .flip-back .flip-scroll:focus-within::-webkit-scrollbar-thumb { background: #ffffff59; }
 .flip-foot { margin-top: auto; display: inline-flex; align-items: center; gap: 7px; font-size: 11px; color: var(--muted); flex: none; }
-.flip-foot-revealed { color: #cdd9f5; }
 .detail-content .project-metrics { max-width: none; }
 
 .detail-reflection { position: relative; margin-top: 18px; padding: 22px 24px 22px 56px; border: 1px solid var(--line); border-radius: 10px; background: var(--tint); }

@@ -124,7 +124,6 @@ export function ChallengeCards({ cards, tall = false }: ChallengeCardsProps) {
                     <p className="flip-solution">{card.solution?.desc}</p>
                   )}
                 </ScrollArea>
-                <span className="flip-foot flip-foot-revealed">{t.solutionRevealed}</span>
               </div>
             </div>
           </button>

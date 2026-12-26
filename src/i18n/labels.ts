@@ -58,7 +58,6 @@ export const englishLabels = {
   reset: 'Reset',
   explored: 'Explored',
   tapToReveal: 'Tap to reveal solution',
-  solutionRevealed: 'Solution revealed',
   projectFilter: 'Filter selected projects by category',
   allGroups: 'All',
 };
@@ -94,7 +93,6 @@ export const chineseLabels: Labels = {
   reset: '重置',
   explored: '已查看',
   tapToReveal: '点击查看对策',
-  solutionRevealed: '对策已揭示',
   projectFilter: '按分类筛选精选项目',
   allGroups: '全部',
 };
