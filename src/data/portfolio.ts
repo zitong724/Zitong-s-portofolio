@@ -404,7 +404,7 @@ const projectEntries: Project[] = [
     slug: 'seller-outreach-system',
     title: 'Rebuilding Merchant Outreach Tools and Workflows',
     category: 'Outreach Governance · Global Operations',
-    period: '2022.04 — 2023.10',
+    period: '2022.08 — 2023.10',
     summary:
       'Outreach used to be every team for itself: each team pushed policy, product, campaign and education messages through its own tools and channels, and nobody owned what a single seller actually received or whether it worked.',
     tags: ['Outreach Governance', 'Process Design', 'Global Operations'],
