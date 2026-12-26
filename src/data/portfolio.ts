@@ -407,7 +407,7 @@ const projectEntries: Project[] = [
     category: 'Outreach Governance · Global Operations',
     period: '2022.08 — 2023.10',
     overviewLead:
-      'Frequent turnover in the outreach product and product operations teams meant the tools went underused, channels had no effective review gate and processes never settled — and the merchant experience kept paying for it.',
+      'Frequent turnover in the outreach product and product operations teams turned the area into a no-man’s land: tools went unused, channels had no effective review gate and processes never settled. Each team spoke for itself — nobody owned what a single merchant actually received, and no local owner was accountable for the result — so the merchant experience kept paying for it.',
     summary:
       'Outreach used to be every team for itself: each team pushed policy, product, campaign and education messages through its own tools and channels, and nobody owned what a single merchant actually received or whether it worked.',
     tags: ['Outreach Governance', 'Process Design', 'Global Operations'],
@@ -461,7 +461,7 @@ const projectEntries: Project[] = [
       },
     ],
     responsibility:
-      'My role was to rebuild the product and the way it was run together: diagnosing the business problem, consolidating requirements and setting priorities, driving cross-team delivery, designing the market owner model and the content and approval standards, and owning outreach performance analysis and day-to-day tool support. Scope covered in-app messages, announcements, email, home page placements and app push, plus creator and partner communications; shared product capability and operating rules gave every market a baseline, while localisation, coordination and execution sat with local teams and were adjusted through ongoing performance reviews.',
+      'My role was to rebuild the product and its operating model together: mapping what was broken in the existing product and processes, shaping the optimisation plan with the product team, and making the case to leadership for why outreach mattered — which won more engineering capacity and the support of every market owner for the changes that followed.',
     model: {
       tocLabel: 'Operating model',
       title: 'One shared foundation, so every market can run its own outreach',
