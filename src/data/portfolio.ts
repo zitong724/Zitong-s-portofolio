@@ -275,13 +275,13 @@ const projectEntries: Project[] = [
     context:
       'Launching performance ads in Germany had to clear compliance, secure engineering resources and prepare advertisers before go-live.',
     challenges: [
-      {
+{
         tag: 'Compliance & Resources',
         title: 'A compliance gate and a queue for engineers',
-        desc: 'Local compliance requirements had to be met before the product could be offered to German advertisers, and demand in Germany had to be estimated to argue for a higher launch priority and more development resources.',
+        desc: 'German compliance requirements had to be met before the product could be offered locally, and the size of German demand had to be estimated to argue for launch priority and engineering resources.',
         solution: {
           title: 'Align compliance and win the resources',
-          desc: 'Over six months I worked with EU compliance, Legal and HQ product teams to bring performance ads in line with German requirements. With EU and regional sales teams I collected advertisers’ estimated spend — evidence enough to raise launch priority and secure more engineering resources.',
+          desc: 'Over six months I worked with EU compliance, Legal and HQ product teams to bring performance ads in line with German requirements; advertiser spend estimates collected with sales became the evidence that raised launch priority and secured more engineering capacity.',
         },
       },
       {
@@ -290,16 +290,16 @@ const projectEntries: Project[] = [
         desc: 'Selected advertisers had to be onboarded and ready before the alpha launch, while the product itself was still being built.',
         solution: {
           title: 'Prepare the plan and the alpha advertisers',
-          desc: 'I led the launch plan with the DE sales head and his team, coordinating cross-functional preparations, advertiser onboarding, localized product materials and commercial team training; 56 alpha advertiser accounts were set up in the first week.',
+          desc: 'I led the launch plan with the German sales lead and his team — cross-functional preparations, advertiser onboarding, localised materials and sales training — and 56 alpha accounts were set up in the first week.',
         },
       },
       {
         tag: 'Measurement',
         title: 'Performance questions with no playbook',
-        desc: 'As the alpha launch ran, daily market- and account-level data showed where objectives, bidding, budgets, creative quality and measurement needed clearer guidance.',
+        desc: 'As the alpha ran, daily market- and account-level data showed where objectives, bidding, budgets, creative quality and measurement still lacked clear guidance.',
         solution: {
           title: 'Turn daily data into guidance',
-          desc: 'I ran a one-month launch with daily monitoring and optimization, translated market- and account-level insights into guidance on objectives, bidding, budgets, creative quality and measurement, and worked with Sales, Client Solutions and Product to clear activation blockers and turn feedback into reusable best practices.',
+          desc: 'A one-month launch with daily monitoring turned market- and account-level data into guidance on objectives, bidding, budgets, creative quality and measurement; blockers raised by advertisers were cleared with Sales, Client Solutions and Product and kept as reusable best practice.',
         },
       },
     ],
@@ -369,18 +369,18 @@ const projectEntries: Project[] = [
     context:
       'When TikTok Shop entered nine markets in 2022, merchants had no single place to learn the products.',
     challenges: [
-      {
+{
         tag: 'Scattered Content',
         title: 'No single place, no shared standard',
         desc: 'Training materials were scattered across teams, with no shared editorial standard, and merchants had no one structure to start from.',
         solution: {
           title: 'Launch the sites and set the standards',
-          desc: 'With Product and Engineering I launched nine Seller Academy sites and pulled scattered materials into one structure, then set shared guidelines for writing and publishing so each market could update its own content; quarterly analysis of how sellers navigated the site told Product where to improve and Content what to revise.',
+          desc: 'With Product and Engineering I launched nine Seller Academy sites and pulled scattered materials into one structure, then set shared writing and publishing guidelines so each market could update its own content; quarterly analysis of navigation and content use told Product what to prioritise and Content what to revise.',
         },
       },
       {
         tag: 'Workflow',
-        title: 'Guidance sat outside the seller’s task',
+        title: 'Guidance sat outside the seller task',
         desc: 'Guidance sat apart from the seller workflow, so merchants had to leave the task at hand to find an answer.',
         solution: {
           title: 'Map guidance to the portal steps',
@@ -507,59 +507,59 @@ const projectEntries: Project[] = [
     context:
       'Customer voice existed everywhere — regional interviews, sales calls, support tickets, internal product testing and performance data — but it was owned by no one, and nothing said which problems were worth solving first.',
     challenges: [
-      {
+{
         tag: 'Scattered Inputs',
         title: 'The voice was everywhere, owned by no one',
         desc: 'Findings sat with different teams, regions and product lines, and qualitative feedback rarely met quantitative data. Once submitted, feedback had no clear owner, status or next step, so a customer problem could not reliably reach a product decision.',
         solution: {
           title: 'One entry point, four stages',
-          desc: 'I split VOC into collection, consolidation and validation, review, and delivery tracking, wrote the end-to-end SOP, and agreed the split across regional product marketing, customer service, sales, product business teams and HQ.',
+          desc: 'I split VOC into collection, consolidation and validation, review, and delivery tracking, wrote the end-to-end SOP, and agreed the split across regional product marketing, customer service, sales, product teams and HQ.',
           points: [
-            'One requirement intake with shared statuses: needs more evidence, in review, adopted, in build or testing, live.',
-            'Consolidation ownership split by region and across regions, so the same issue is not filed twice in two teams.',
-            'Biweekly reviews with HQ to keep every open requirement moving, plus a monthly recognition scheme for quality of input rather than volume.',
+            'One intake with shared statuses: needs more evidence, in review, adopted, in build, live.',
+            'Merge ownership split within and across regions, so one issue is not filed twice.',
+            'Biweekly reviews with HQ to keep every open requirement moving, plus monthly recognition for input quality rather than volume.',
           ],
         },
       },
       {
         tag: 'Operating Load',
         title: 'Manual merging did not scale',
-        desc: 'As channels and contributors grew, searching past material, merging similar issues, chasing evidence and writing requirement summaries became the bulk of the work — and a few deep interviews still could not say how common a problem was.',
+        desc: 'As channels and contributors grew, searching past material, merging similar issues, chasing evidence and writing summaries became most of the work — and a few deep interviews still could not say how common a problem was.',
         solution: {
           title: 'Turn the SOP into a platform',
           desc: 'I wrote the product requirements for a VOC platform with two core modules, and pushed an AI parsing pilot alongside it.',
           points: [
-            'AI-assisted analysis: pool interviews, research notes, tickets and daily conversations; search past feedback, pull verbatims, cluster similar pain points and supply evidence for a requirement.',
-            'Visual dashboards: start from usage funnel and performance data, then layer qualitative feedback and customer profiles to see where problems cluster and who to research next.',
-            'Supporting operations: product naming, multilingual aliases, product relationship mapping, knowledge material and source lists — plus quality checks on merging and evidence.',
+            'AI-assisted analysis: pool interviews, research notes, tickets and daily conversations; search past feedback, pull verbatims, cluster similar pain points and attach evidence to a requirement.',
+            'Visual dashboards: start from usage and performance data, then layer qualitative feedback and customer profiles to see where problems cluster and who to research next.',
+            'Supporting operations: product naming, multilingual aliases, product mapping, source lists and quality checks on merging and evidence.',
           ],
         },
       },
       {
         tag: 'Requirement Quality',
         title: 'Customers bring solutions, not problems',
-        desc: 'A single deep interview can explain why something happens, but it cannot show how widespread it is. Without that check, a handful of feature requests turn straight into a product plan.',
+        desc: 'A single deep interview can explain why something happens, but not how widespread it is. Without that check, a handful of feature requests turn straight into a product plan.',
         solution: {
           title: 'Verify both ways before it becomes a requirement',
-          desc: 'Qualitative work explains the scenario and the cause; usage, adoption and performance data show reach and impact — and anomalies in the data send the team back to the customer. Both had to agree before a requirement moved.',
+          desc: 'Qualitative work explains the scenario and cause; usage, adoption and performance data show reach and impact — and anomalies send the team back to the customer. Both had to agree before a requirement moved.',
           points: [
-            'Four questions on every requirement: what is the customer really trying to do, why do current options fail, why has an existing capability not been adopted, and would the proposed fix actually solve it?',
+            'Four questions per requirement: what is the customer really trying to do, why do current options fail, why was an existing capability not adopted, and would the proposed fix actually solve it.',
             'A requirement template that demands the task, the problem, the suggested direction, the importance and verifiable evidence.',
-            'Case escalation template for key accounts: business background, the real problem, the customer’s bar for success, product performance and supporting evidence.',
+            'An escalation template for key accounts: business background, the real problem, the success bar, product performance and evidence.',
           ],
         },
       },
       {
         tag: 'Research Depth',
         title: 'We asked about features, not the business',
-        desc: 'Interviews were framed around a preset product question. But a customer naming a feature is only describing one way to solve their problem — in Indonesia, sellers paused ads after orders arrived simply because the stock sat in the wrong warehouse and cash had to go into the next wholesale order.',
+        desc: 'Interviews were framed around a preset product question. A customer naming a feature is only describing one way to solve their problem — sellers may pause ads not because of the ad product, but because stock sits in the wrong warehouse.',
         solution: {
-          title: 'Study the business first, then the product',
-          desc: 'I extended research from a single ad feature to business model, product and service mix, acquisition path, user journey and success criteria, and separated business-led from product-led studies so not every interview orbited a product question.',
+          title: 'Study the business before the product',
+          desc: 'I extended interviews from a single ad feature to business model, products and services, acquisition path, user journey and success criteria, and separated business-led from product-led research so not every interview circled one product question.',
           points: [
-            'Three steps before every interview: analyse existing usage and performance data, align customer background and known issues with sales, then tailor the questions.',
-            'Facts the data can answer are closed before the interview; the conversation goes after causes, expectations and how the customer decides.',
-            'Product questions get merged into a suitable business interview, so one customer is not interviewed by five teams in a row.',
+            'Before an interview: read existing usage and performance data, align the customer background with Sales, then tailor the question list.',
+            'Facts data can answer are closed before the interview; the room is for causes, expectations and how customers decide.',
+            'Product questions fold into the right business interview, so one customer is not asked by five teams in turn.',
           ],
         },
       },
@@ -651,31 +651,31 @@ const projectEntries: Project[] = [
     context:
       'Review and labelling work kept growing in volume and scenario complexity, while tools were adopted on paper but bypassed in daily work.',
     challenges: [
-      {
+{
         tag: 'Depth of Use',
         title: 'Everyone had the tool, few used it deeply',
-        desc: 'Tool penetration was 100% but depth was shallow: some analysts ran fewer than 100 queries a year, and even with dashboards or SQL available, usage stayed low. Ten-plus routine steps still ran on documents and manual handoffs.',
+        desc: 'Tool penetration was 100%, but depth was shallow: some analysts ran fewer than 100 queries a year, and more than ten routine steps still ran on documents and manual handoffs.',
         solution: {
           title: 'Map the work, not the tool',
-          desc: 'I interviewed ten operators and broke each workflow into action, pain point, frequency and effort, so every scenario carried a number: how often it ran, how many cases, how long it took, how many people it held.',
+          desc: 'I interviewed operators one by one and broke each workflow into action, pain point, frequency, effort and opportunity, so every scenario carried numbers: how often it ran, how many cases, how long it took and how many people it held.',
         },
       },
       {
         tag: 'Process Gaps',
         title: 'The process never lived in the system',
-        desc: 'Review standards lived per site: 13 documents × 6 sites for one domain, refreshed three to four times a month and taking a full-time person, with no way to confirm accuracy or flag edits; recheck labelling added 400–600 cases a week.',
+        desc: 'Review standards were written per site: thirteen documents across six sites for one review domain, refreshed three to four times a month by a full-time person, with no way to confirm they were accurate. Relabelling for rechecks meant pulling data across systems, 400–600 cases a week.',
         solution: {
           title: 'Translate offline SOPs into product capability',
-          desc: 'Entry and exit standards that lived in documents became upload fields, information shown on the review page and platform checks; where productisation was not yet possible, the offline SOP ran first to prove feasibility before it entered the backlog.',
+          desc: 'Entry and exit standards that lived in documents became upload fields, on-page guidance and platform checks; where productisation was not possible yet, the offline process ran first to prove feasibility before it entered the backlog.',
         },
       },
       {
         tag: 'Migration Risk',
         title: 'Switching the workflow is riskier than adding features',
-        desc: 'An earlier analytics tool launched without aligning expectations or explaining its value; operators kept their workarounds, and adoption stayed poor. AI chains add uncertainty, and modules only work if their granularity and handoffs align first.',
+        desc: 'An earlier analytics tool launched without aligning expectations or explaining its value; operators kept their workarounds and adoption stalled. AI chains add model uncertainty, and modules only work if their granularity and handoffs are aligned first.',
         solution: {
           title: 'Manage the handover on both sides of launch',
-          desc: 'Before launch: research the existing workflow and upload templates, align what each module passes on, and settle expectations and timeline (usable MVP versus long-term). After launch: training, usage tracking, feedback and iteration run together.',
+          desc: 'Before launch: study the existing workflow and templates, align what each module passes on, and agree scope, owners and timeline. After launch: training, usage tracking, feedback and iteration run together.',
         },
       },
       {
@@ -684,7 +684,7 @@ const projectEntries: Project[] = [
         desc: 'Most new tools had no tracking and no underlying tables, so usage was invisible: whether a tool worked could only be guessed, and improvement could not be driven by data.',
         solution: {
           title: 'Define the metrics, then ask for the tracking',
-          desc: 'Metrics were set per tool across performance, penetration and satisfaction — volume and accuracy for the sample and case library, turnaround and coverage for evaluation, automatic-decision and human-review rates for agents — plus dashboards by team, user and tool.',
+          desc: 'Metrics were set per tool across performance, penetration and satisfaction — volume and accuracy for the sample library, turnaround and coverage for review, automatic-decision and human-review rates for agents — plus dashboards by team and tool.',
         },
       },
     ],

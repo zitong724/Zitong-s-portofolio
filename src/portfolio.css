@@ -158,6 +158,7 @@ body { background: var(--paper); color: var(--ink); }
 .flip-challenge { color: var(--muted); }
 .flip-solution { color: #f4f7ff; }
 .flip-solution-list { display: grid; gap: 8px; margin: 0; padding-left: 16px; }
+.flip-solution-lead { margin: 0 0 10px; }
 .flip-solution-list li { font-size: 13px; line-height: 1.8; color: #f4f7ff; }
 .flip-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; touch-action: pan-y; padding: 0 6px 4px 0; scroll-padding-block-end: 4px; scrollbar-width: thin; scrollbar-color: transparent transparent; transition: scrollbar-color .2s ease; }
 .flip-scroll:hover, .flip-scroll:focus-within { scrollbar-color: #cfc4ad transparent; }

@@ -114,9 +114,12 @@ export function ChallengeCards({ cards, tall = false }: ChallengeCardsProps) {
                 {card.solution?.title && <h3 className="flip-title">{card.solution.title}</h3>}
                 <ScrollArea>
                   {card.solution?.points ? (
-                    <ul className="flip-solution-list">
-                      {card.solution.points.map(point => <li key={point}>{point}</li>)}
-                    </ul>
+                    <>
+                      {card.solution.desc && <p className="flip-solution flip-solution-lead">{card.solution.desc}</p>}
+                      <ul className="flip-solution-list">
+                        {card.solution.points.map(point => <li key={point}>{point}</li>)}
+                      </ul>
+                    </>
                   ) : (
                     <p className="flip-solution">{card.solution?.desc}</p>
                   )}
