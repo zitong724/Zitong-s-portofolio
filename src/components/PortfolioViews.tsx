@@ -221,7 +221,6 @@ export function ProjectDetail({ project }: { project: Project }) {
           </section>
           {project.model ? (
             <section id="model" className="detail-section-model">
-              <h2>{project.model.tocLabel}</h2>
               <ProjectModel model={project.model} />
             </section>
           ) : null}

@@ -449,6 +449,8 @@ body { background: var(--paper); color: var(--ink); }
 /* Project operating model block (detail page, optional per project) */
 .project-model { margin-top: 18px; }
 .project-model-intro h3 { font-size: 15px; font-weight: 600; letter-spacing: -.01em; }
+.project-model-lead { color: var(--muted); font-size: 14px; line-height: 1.75; letter-spacing: .005em; }
+.project-model-lead strong { color: var(--ink); font-weight: 600; }
 .project-model-intro p { margin-top: 6px; color: var(--muted); font-size: 12.5px; line-height: 1.8; }
 .project-model-pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
 .model-pillar { padding: 16px 18px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }

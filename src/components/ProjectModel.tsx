@@ -5,8 +5,9 @@ export function ProjectModel({ model }: { model: ProjectModelData }) {
   return (
     <div className="project-model">
       <div className="project-model-intro">
-        <h3>{model.title}</h3>
-        <p>{model.subtitle}</p>
+        <p className="project-model-lead">
+          {model.subtitle} <strong>{model.title}</strong>
+        </p>
       </div>
 
       <div className="project-model-pillars">
