@@ -414,7 +414,24 @@ const projectEntries: Project[] = [
     tallCards: true,
     context:
       'The tools were inefficient to use, frequency caps and approvals rested on individual discipline and loose offline processes with nothing enforced in the product, and no team shared the same view of what outreach was for. The result: merchants drowned in messages, the loudest channels became a shortcut, and nobody owned the outcome.',
-    challenges: [{
+    challenges: [
+      {
+        tag: 'Tooling',
+        title: 'The tools sped nothing up and blocked nothing',
+        desc:
+          'One designed email took tens of minutes of manual editing, so output depended on headcount. Caps and approvals ran on habit and offline threads, with nothing enforced in the product — even a complete content and approval process could not be controlled across teams and markets.',
+        solution: {
+          title: 'Build the rules into the tool',
+          points: [
+            'Editing and templates: common layouts become templates and a visual editor, so repetitive manual layout drops out.',
+            'Permissions and approval: the approval chain and four-eye sign-off move into the tool, logged rather than agreed offline.',
+            'Caps and quotas: frequency rules sit inside the send flow — over the cap means blocked, not reminded.',
+            'Audience and channels: one set of audience and channel rules, so every team and market distributes and reports the same way.',
+          ],
+        },
+      },
+
+      {
         tag: 'Message Overload',
         title: 'More messages, fewer readers',
         desc:

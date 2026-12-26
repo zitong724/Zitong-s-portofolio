@@ -81,7 +81,7 @@ export function ChallengeCards({ cards, tall = false }: ChallengeCardsProps) {
           </button>
         </div>
       </div>
-      <div className={`challenge-card-grid${tall ? ' is-tall' : ''}`}>
+      <div className={`challenge-card-grid${tall ? ' is-tall' : ''}${total === 4 ? ' is-quad' : ''}`}>
         {cards.map((card, index) => (
           <button
             type="button"
