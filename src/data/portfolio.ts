@@ -436,13 +436,13 @@ const projectEntries: Project[] = [
         tag: 'Message Overload',
         title: 'More messages, fewer readers',
         desc:
-          'A dozen-plus teams messaged merchants with no shared visibility and no common standards or process. In the worst cases merchants got close to a thousand in-app messages a month, yet more than half opened none, and announcements opened below 1%. On some channels volume grew dozens of times in a year, and open rates fell with it. Outreach ran on “the more reach the better”.',
+          'A dozen-plus teams each sent their own messages, with no shared view and no common standards. In the worst cases merchants got close to a thousand in-app messages a month, yet over half opened none and announcements stayed below 1%. Outreach ran on “the more reach the better”.',
         solution: {
           title: 'Redefine priority and the floor',
           points: [
-            'Rebuilt channel priority: three tiers by interruption strength — the most important notices use the strongest prompts, everyday messages lighter ones, low-interference channels stay open; each tier carries a monthly or weekly quota and a maximum display window, and requests over quota are refused.',
-            'Rebuilt message priority: graded by importance × urgency — transaction and service messages carry no frequency cap but never go to All; marketing and policy messages are capped per user per week; recruitment sits lower and also never goes to All.',
-            'Made ownership and limits explicit: Message-to-All opens only to a few teams, with monthly and daily caps plus a written reason and sign-off; usage and open rates are tracked by market, channel and message type, and a monthly analysis → biweekly sync → quarterly review cadence keeps the rules calibrated.',
+            'Rebuilt channel priority: three tiers by interruption strength — the most important notices use the strongest prompts, everyday messages lighter ones, low-interference channels stay open; each tier has a quota and a maximum display window, and over-quota requests are refused.',
+            'Rebuilt message priority: graded by importance × urgency — transaction and service messages carry no cap but never go to All, marketing and policy are capped per user per week, recruitment sits lower and also never goes to All.',
+            'Made ownership explicit: each market has one owner accountable for what it sends and how it lands, while product and product operations own only the mechanism and the tooling; Message-to-All opens to a few teams only, with a written reason and sign-off.',
           ],
         },
       },
