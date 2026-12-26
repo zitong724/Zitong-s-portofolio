@@ -438,13 +438,11 @@ const projectEntries: Project[] = [
         desc:
           'A dozen-plus teams messaged merchants with no shared visibility and no common standards or process. In the worst cases merchants got close to a thousand in-app messages a month, yet more than half opened none, and announcements opened below 1%. On some channels volume grew dozens of times in a year, and open rates fell with it. Outreach ran on “the more reach the better”.',
         solution: {
-          title: 'Tier the channels, then cap them',
+          title: 'Redefine priority and the floor',
           points: [
-            'Three tiers by interruption strength: the most important notices use the strongest prompts, everyday messages use lighter ones, and low-interference channels stay open.',
-            'Each tier carries a monthly or weekly quota and a maximum display window; requests over quota are refused.',
-            'Priority by importance × urgency: transaction and service messages carry no frequency cap but never go to All; marketing and policy messages are capped per user per week; recruitment is capped lower and never goes to All.',
-            'Message-to-All is limited to a few teams, with monthly and daily caps plus a written reason and sign-off.',
-            'Quota ceilings are written into the standards and running; a dashboard of usage and open rates by market, channel and message type, historical benchmarks and a full monthly analysis of All-audience sends now exist, reviewed monthly → biweekly sync → quarterly review → standards update.',
+            'Rebuilt channel priority: three tiers by interruption strength — the most important notices use the strongest prompts, everyday messages lighter ones, low-interference channels stay open; each tier carries a monthly or weekly quota and a maximum display window, and requests over quota are refused.',
+            'Rebuilt message priority: graded by importance × urgency — transaction and service messages carry no frequency cap but never go to All; marketing and policy messages are capped per user per week; recruitment sits lower and also never goes to All.',
+            'Made ownership and limits explicit: Message-to-All opens only to a few teams, with monthly and daily caps plus a written reason and sign-off; usage and open rates are tracked by market, channel and message type, and a monthly analysis → biweekly sync → quarterly review cadence keeps the rules calibrated.',
           ],
         },
       },
@@ -460,7 +458,7 @@ const projectEntries: Project[] = [
             'Publishing, approval, ownership and execution split into four roles: publishing centralised at first, opened up later under productised permissions.',
             'A clear approval chain — business submission, communications review, legal when needed — followed by online four-eye sign-off with a checklist.',
             'Permissions capped by team, with a handover every time the people change.',
-            'Six core governance documents finalised (roles one-pager, market owner manual, content guidelines, message approval guidelines, incident case library, process optimisation project); owners in place across six markets plus cross-border, two through a completed handover; a second All-audience approval and online four-eye sign-off written in and running.',
+            'Governance sits in six documents: a roles one-pager, a market-owner manual, content guidelines, message approval guidelines, an incident case library and a process-optimisation project; six markets plus cross-border each have an owner, with a handover routine when people change; a second All-audience approval and online four-eye sign-off are required steps to send.',
           ],
         },
       },
@@ -476,7 +474,7 @@ const projectEntries: Project[] = [
             'Content guidelines: four questions before sending, a subject within 10 words, and a body covering time, impact, next action and reason, with no watermarks.',
             'A bad-case library built from the real incidents; high-interference channels reserved for the most important notices, and All-sends requiring a written reason and approval.',
             'Redundant system messages merged or retired and templates unified, so one policy stops arriving three times.',
-            'The incident case library is built from the three real incidents — they are what pushed the quotas, the second All-audience approval and four-eye sign-off through.',
+            'Content guidelines, approval guidelines and the incident case library lock together: the library comes from three real incidents, and it is why quotas, second All-audience approval and four-eye sign-off became hard rules.',
           ],
         },
       },
@@ -598,7 +596,7 @@ const projectEntries: Project[] = [
       { label: 'Shipped requirement areas', value: '4' },
     ],
     outcome:
-      'The loop runs end to end: one intake, regional and cross-region merging rules, shared statuses and biweekly reviews; regional teams used it to push a number of requirements through, some now live across payment experience, campaign setup and management, creative performance reporting and lead signal passback. Live features keep going through testing, sales and customer communication and adoption tracking, and problems that cannot be solved by product move into education, guidance or operational support. Research left behind interview preparation templates, an interview standard and a requirement quality framework that separate the solution a customer proposes from the problem to solve. On the platform side, requirements and an AI parsing pilot are done — structured pain-point categories, causes and verbatims with defined quality checks — while the full platform and wider channel integration are still being built in stages.',
+      'The loop became a standing routine for regional teams: one intake, regional and cross-region merging rules, shared statuses and biweekly reviews; a number of requirements went through it, some now live across payment experience, campaign setup and management, creative performance reporting and lead signal passback. Live features keep going through testing, sales and customer communication and adoption tracking, and problems that cannot be solved by product move into education, guidance or operational support. Research left behind interview preparation templates, an interview standard and a requirement quality framework that separate the solution a customer proposes from the problem to solve. On the platform side, requirements and an AI parsing pilot are done — structured pain-point categories, causes and verbatims with defined quality checks — while the full platform and wider channel integration are still being built in stages.',
     takeaway:
       'Customer voice is worth little as a pile of feedback; it matters once it can be verified into a pattern, argued into a priority, and checked again after launch. Build the loop first — then there is something worth productising.',
   },
