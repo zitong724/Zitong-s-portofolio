@@ -2,7 +2,7 @@ export const euOverview = {
   challenge:
     'The European ads business was being built from nothing in 2018, with no settled team, working process or product portfolio.',
   role:
-    'I started as Europe’s only Client Solutions Manager. I helped set up the team and how people worked with sales leadership, and in June 2019 I moved into regional Product Marketing, still working directly with advertisers.',
+    'My role was to start as Europe’s only Client Solutions Manager, setting up the team and ways of working with sales leadership, then move into regional Product Marketing from June 2019 — still working directly with advertisers and shaping business impact from the product side.',
   findings: [
     {
       category: 'Ways of Working',

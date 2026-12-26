@@ -208,7 +208,7 @@ const projectEntries: Project[] = [
     category: 'Business Building · Product Marketing · Key Accounts',
     period: '2018.06 — 2022.03',
     summary:
-      'Helped build TikTok’s European ads business from the ground up — sales training, product localization and key accounts — then moved into regional product marketing.',
+      'When TikTok’s European ads business started, the team, product localisation and key accounts all had to be built from zero: there was no local playbook to follow, the product was not yet adapted to Europe, and the business needed to move fast.',
     tags: [
       'Business Operations',
       'Business Analysis',
@@ -247,7 +247,7 @@ const projectEntries: Project[] = [
       },
     ],
     responsibility:
-      'I started as Europe’s only Client Solutions Manager, helping set up the team and working ways with sales leadership; from June 2019 I moved into regional Product Marketing, kept working directly with advertisers, and shaped business impact from the product side.',
+      'My role was to start as Europe’s only Client Solutions Manager, setting up the team and ways of working with sales leadership, then move into regional Product Marketing from June 2019 — still working directly with advertisers and shaping business impact from the product side.',
     metrics: [
       { label: 'Enablement readers', value: '1,000+' },
       { label: 'Document visits', value: '7,000+' },
@@ -264,7 +264,7 @@ const projectEntries: Project[] = [
     category: 'Product Marketing · Germany Launch',
     period: '2020.01 — 2020.08',
     summary:
-      'I worked with Sales to estimate advertiser demand in Germany and used those estimates to make the case for engineering resources. While Product and Legal worked through local requirements, I partnered with the German sales lead to prepare the first group of advertisers for launch.',
+      'Germany was the priority market in Europe, but performance ads had not launched and nobody had sized advertiser demand: winning engineering resources meant quantifying that demand first, while Product and Legal were still working through local requirements.',
     tags: [
       'Go-to-Market',
       'Compliance',
@@ -304,7 +304,7 @@ const projectEntries: Project[] = [
       },
     ],
     responsibility:
-      'I led the Germany launch end to end: aligning compliance and resources, building the launch plan with the DE sales head, and running the alpha with daily monitoring and optimization.',
+      'My role was to lead the Germany launch end to end — estimating advertiser demand with Sales and using those estimates to make the case for engineering resources, building the launch plan with the DE sales head, and running the alpha with the first group of advertisers through daily monitoring and optimisation.',
     metrics: [
       { label: 'Alpha accounts onboarded (week 1)', value: '56' },
       { label: 'Market CPM increase', value: '≈30%' },
@@ -322,7 +322,7 @@ const projectEntries: Project[] = [
     category: 'Business Tools · Productization',
     period: '2018.06 — 2022.03',
     summary:
-      'Built a budget planning and performance forecasting calculator in Excel, then worked with Engineering to productize it so sellers could answer one question themselves: what will this budget deliver?',
+      'Budget planning and performance forecasting were manual Excel work, and sellers kept asking the same question — what will this budget deliver? — with nobody able to answer it quickly.',
     tags: ['Budget Planning', 'Forecasting', 'Productization'],
     context:
       'As the European sales team grew in 2019, the same planning questions came up every day.',
@@ -347,7 +347,7 @@ const projectEntries: Project[] = [
       },
     ],
     responsibility:
-      'I built the calculator prototype and defined its logic, inputs and outputs, then partnered with Engineering to productize it for broader use.',
+      'My role was to build the calculator prototype and define its logic, inputs and outputs, then partner with Engineering to productise it so sellers could answer that question themselves.',
     metrics: [
       { label: 'Regions using the tool', value: 'X' },
       { label: 'Plans built without manual recalculation', value: 'X' },
@@ -364,7 +364,7 @@ const projectEntries: Project[] = [
     category: 'Seller Education · Platform Operations',
     period: '2022.04 — 2023.10',
     summary:
-      'Launched Seller Academy sites in nine markets, helped local teams publish independently under shared standards, and moved guidance into the steps where sellers actually work.',
+      'Seller education depended on a central team to produce and publish content: local teams had to queue for resources to update a course, and guidance sat apart from the steps where sellers actually work. Nine markets needed Academy sites at once, with no content model that balanced shared standards and local ownership.',
     tags: ['Seller Education', 'Merchant Enablement', 'Platform Operations'],
     context:
       'When TikTok Shop entered nine markets in 2022, merchants had no single place to learn the products.',
@@ -389,7 +389,7 @@ const projectEntries: Project[] = [
       },
     ],
     responsibility:
-      'I worked with Product and Engineering to launch nine Academy sites, with local teams producing content under shared standards I helped set.',
+      'My role was to launch the nine Academy sites with Product and Engineering, help set the shared content standards that local teams then produced and updated against independently, and move guidance into the steps where sellers work.',
     outcome:
       'Nine sites launched, with CSAT up 60% and content penetration up 12%. Shared standards and quarterly reports gave Product and Content teams a common basis for deciding what to fix next.',
     takeaway:
@@ -406,7 +406,7 @@ const projectEntries: Project[] = [
     category: 'Outreach Governance · Global Operations',
     period: '2022.04 — 2023.10',
     summary:
-      'Outreach used to be every team for itself: each team pushed policy, product, campaign and education messages through its own tools and channels, and nobody owned what a single seller actually received. I rebuilt the product and the way it was run together — one standard for content and distribution, with each market free to execute.',
+      'Outreach used to be every team for itself: each team pushed policy, product, campaign and education messages through its own tools and channels, and nobody owned what a single seller actually received or whether it worked.',
     tags: ['Outreach Governance', 'Process Design', 'Global Operations'],
     tallCards: true,
     context:
@@ -458,7 +458,7 @@ const projectEntries: Project[] = [
       },
     ],
     responsibility:
-      'I owned problem diagnosis, requirement consolidation and prioritisation, cross-team delivery, the design of the market owner model and the content and approval standards, plus outreach performance analysis and day-to-day tool support. Scope covered in-app messages, announcements, email, home page placements and app push, and the same standards were written to cover creator and partner communications too. Shared product capability and operating rules gave every market a baseline, while localisation, coordination and execution sat with local teams and were adjusted through ongoing performance reviews.',
+      'My role was to rebuild the product and the way it was run together: diagnosing the business problem, consolidating requirements and setting priorities, driving cross-team delivery, designing the market owner model and the content and approval standards, and owning outreach performance analysis and day-to-day tool support. Scope covered in-app messages, announcements, email, home page placements and app push, plus creator and partner communications; shared product capability and operating rules gave every market a baseline, while localisation, coordination and execution sat with local teams and were adjusted through ongoing performance reviews.',
     model: {
       tocLabel: 'Operating model',
       title: 'One shared foundation, so every market can run its own outreach',
@@ -502,7 +502,7 @@ const projectEntries: Project[] = [
     category: 'Customer Research · VOC Loop · Platform Design',
     period: '2023.10 — 2025.06',
     summary:
-      'Across APAC, customer problems and verbatims sat in different teams, regions and product lines: qualitative feedback and quantitative data did not check each other, and nobody could tell a one-off request from a problem worth prioritising. I ran 100+ advertiser interviews to understand how they actually run their business, then built the loop that turns that voice into product decisions — and moved the loop onto a platform.',
+      'Across APAC, customer problems and verbatims sat in different teams, regions and product lines: qualitative feedback and quantitative data did not check each other, and nobody could tell a one-off request from a problem worth prioritising.',
     tags: ['Customer Research', 'VOC Operations', 'Platform Design'],
     context:
       'Customer voice existed everywhere — regional interviews, sales calls, support tickets, internal product testing and performance data — but it was owned by no one, and nothing said which problems were worth solving first.',
@@ -567,7 +567,7 @@ const projectEntries: Project[] = [
     loopSummary:
       'The loop is four stages: collect (regional interviews and market visits, recurring issues from support tickets, customer context and scenarios from sales), consolidate and verify (one description and product classification, merging similar feedback within and across regions, filling evidence gaps), review (product teams calibrate the need, set priority and name an owner), and track delivery (needs more evidence, in review, adopted, in build or testing, live — plus validation and rollout after launch). What product cannot solve moves to education, guidance or operational support, and the manual work that remains becomes the next round of platform requirements.',
     responsibility:
-      'I led VOC as the project owner: defining the goal and first-phase scope, splitting the four-stage SOP across teams, setting research and requirement standards, running reviews and biweekly follow-ups, and specifying the platform — AI-assisted analysis and dashboards. On the research side I built the three-step interview preparation and separated business-led from product-led studies; on the delivery side I pushed requirements into product iteration and tracked validation and adoption after launch.',
+      'My role was to own VOC as the project owner and turn customer voice into product decisions: I ran 100+ advertiser interviews to understand how they actually run their business, then defined the goal and first-phase scope, split the four-stage SOP across teams, set research and requirement standards, ran reviews and biweekly follow-ups, and specified the platform (AI-assisted analysis and dashboards) that the loop now runs on. On the research side I built the three-step interview preparation and separated business-led from product-led studies; on the delivery side I pushed requirements into product iteration and tracked validation and adoption after launch.',
     metrics: [
       { label: 'In-depth advertiser interviews', value: '100+' },
       { label: 'Stages in the VOC loop', value: '4' },
@@ -599,7 +599,7 @@ const projectEntries: Project[] = [
     category: 'Local Services · Customer Service',
     period: '2025.06 — Present',
     summary:
-      'Built live chat and a chatbot from scratch to handle more feedback with less manual work: handling time down 50%, CSAT up 20 percentage points.',
+      'Customer service relied on manual handling alone: volumes and complexity kept rising, handling time and satisfaction were under pressure, and there was no live chat or chatbot capability in place.',
     tags: ['Customer Service IM', 'Chatbot', 'Service Operations'],
     context:
       'Opening a direct support line would bring more feedback, but it also raised a staffing question.',
@@ -624,7 +624,7 @@ const projectEntries: Project[] = [
       },
     ],
     responsibility:
-      'I led the rollout plan, aligned product readiness with the outsourced support team, and contributed to building the live chat and chatbot capabilities.',
+      'My role was to lead the rollout plan, align product readiness with the outsourced support team, and contribute to building the live chat and chatbot capabilities.',
     metrics: [
       { label: 'CSAT', value: '+20 ppt' },
       { label: 'Handling time', value: '−50%' },
@@ -641,7 +641,7 @@ const projectEntries: Project[] = [
     category: 'AI Product Operations · Workflow Migration',
     period: '2026.01 — 2026.06',
     summary:
-      'Adoption of the review and labelling team’s operations tools sat at 100%, while depth stayed shallow: review standards were maintained by hand in documents, recheck labelling meant stitching information across several systems, and once a new tool went live nobody could see how it was actually used. I mapped ten high-frequency workflows, then defined a product operations standard for moving from an old workflow to an AI one — align before launch, then train, track, collect feedback and iterate — with a metric set for each tool.',
+      'Adoption of the review and labelling team’s operations tools sat at 100%, while depth stayed shallow: review standards were maintained by hand in documents, recheck labelling meant stitching information across several systems, and once a new tool went live nobody could see how it was actually used.',
     tags: [
       'AI Product Operations',
       'Workflow Migration',
@@ -689,7 +689,7 @@ const projectEntries: Project[] = [
       },
     ],
     responsibility:
-      'I owned the full path from discovery to rollout for the model platform: leading workflow research, defining what a platform product operations owner is accountable for and the metric set, translating operations needs into product and algorithm requirements, pushing for tracking and dashboards, running training and SOP communication, and sampling cases to set iteration priorities. Scope covered the sample and case library, the knowledge base, model evaluation and agent management.',
+      'My role was to own the full path from discovery to rollout as the model platform’s product operations owner: mapping the ten high-frequency workflows, defining the standard for moving from an old workflow to an AI one — align before launch, then train, track, collect feedback and iterate — with a metric set for each tool. In practice that meant leading workflow research, translating operations needs into product and algorithm requirements, pushing for tracking and dashboards, running training and SOP communication, and sampling cases to set iteration priorities, across the sample and case library, the knowledge base, model evaluation and agent management.',
     metrics: [
       { label: 'High-frequency workflows mapped', value: '10' },
       { label: 'Requirements with a named owner', value: '10' },
