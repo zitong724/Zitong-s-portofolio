@@ -436,7 +436,7 @@ const projectEntries: Project[] = [
         tag: 'Message Overload',
         title: 'More messages, fewer readers',
         desc:
-          'In the worst cases merchants got close to a thousand in-app messages a month, yet more than half opened none, and announcements opened below 1%. On some channels volume grew dozens of times in a year, and open rates fell with it. Outreach ran on “the more reach the better”.',
+          'A dozen-plus teams messaged merchants with no shared visibility and no common standards or process. In the worst cases merchants got close to a thousand in-app messages a month, yet more than half opened none, and announcements opened below 1%. On some channels volume grew dozens of times in a year, and open rates fell with it. Outreach ran on “the more reach the better”.',
         solution: {
           title: 'Tier the channels, then cap them',
           points: [
