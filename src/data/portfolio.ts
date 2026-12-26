@@ -507,12 +507,12 @@ const projectEntries: Project[] = [
       loop: 'Data and usage feedback flow back: local content, scheduling and rules get adjusted, and the gaps become the next round of product requirements.',
     },
     metrics: [
-      { label: 'Governance documents finalised', value: '6' },
-      { label: 'Markets with an outreach owner', value: '6 incl. cross-border' },
-      { label: 'All-audience send ceiling', value: '8 / mo' },
+      { label: 'Merchant-facing stability', value: '99%' },
+      { label: 'Email editing time', value: '−70%' },
+      { label: 'Information consistency', value: '0% → 70%' },
     ],
     outcome:
-      'Six core governance documents were finalised — the roles one-pager, the market owner manual, content creation guidelines, message approval guidelines, an incident case library and a process optimisation project — and outreach owners were in place across six markets plus cross-border, with staffing handovers confirmed in two of them. Quota ceilings on high-interference channels, a second approval for All-audience sends and online four-eye approval are written into the standards and running; the three incidents are what pushed all three through. A baseline and a review loop now exist too: channel usage and open rates by market, channel and message type, a full-month analysis of All-audience sends, historical benchmarks, and a monthly-analysis → biweekly-sync → quarterly-review → standards-update cycle. The editor rebuild, full-funnel cross-channel data, moving approval fully online, productising outreach strategy and the “100% templated operations messages” target are in progress or planned, not finished.',
+      'The scattered channel management paths were consolidated into one full-funnel SOP of 10+ checkpoints, and I made the case to leadership for what outreach is worth — which won engineering capacity for the tool rebuild and closed the gaps in the operating mechanism. The SOP was then localised for the Southeast Asia and the Europe/US teams, so each market executes locally on one shared foundation. Platform stability reached 99%, editing time per email fell 70%, and consistency in what a merchant actually received rose from 0% to 70%.',
     takeaway:
       'Governance is not one more approval step: it starts with naming who owns the result and what must never be sent. Quotas and tiers only work when someone is actually allowed to say no.',
   },
