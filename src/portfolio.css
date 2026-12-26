@@ -135,11 +135,13 @@ body { background: var(--paper); color: var(--ink); }
 .challenge-tool-button { display: inline-flex; align-items: center; justify-content: flex-start; gap: 6px; min-width: 104px; border: 0; background: transparent; color: var(--muted); font-size: 12px; white-space: nowrap; cursor: pointer; }
 .challenge-tool-button > span { display: inline-block; }
 .challenge-tool-button:hover { color: var(--accent); }
-.challenge-card-grid { --flip-card-h: 388px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.challenge-card-grid.is-tall { --flip-card-h: 660px; }
+.challenge-card-grid { --flip-card-h: 330px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.challenge-card-grid.is-tall { --flip-card-h: 330px; }
 .flip-card { position: relative; height: var(--flip-card-h); perspective: 1200px; background: none; border: 0; padding: 0; text-align: left; cursor: pointer; }
 .flip-inner { position: relative; width: 100%; height: 100%; display: grid; transition: transform .55s cubic-bezier(.2,.7,.3,1); transform-style: preserve-3d; }
 .flip-card.is-flipped .flip-inner { transform: rotateY(180deg); }
+.flip-card.is-flipped { height: auto; min-height: var(--flip-card-h); }
+.flip-card.is-flipped .flip-inner { height: auto; }
 .flip-face { position: relative; grid-area: 1/1; display: flex; flex-direction: column; gap: 12px; padding: 22px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 .flip-front { background: var(--surface); box-shadow: 0 2px 12px #29241a0a; z-index: 2; }
 .flip-back { background: var(--hero-blue); border-color: var(--hero-blue); color: #fdfcfa; transform: rotateY(180deg); z-index: 1; opacity: 0; visibility: hidden; transition: opacity .25s ease; }
@@ -320,8 +322,8 @@ body { background: var(--paper); color: var(--ink); }
   .detail-content > section { margin-top: 40px; padding-top: 22px; scroll-margin-top: 28px; }
   .detail-content > section:first-child { margin-top: 24px; }
   .detail-overview-copy, .detail-overview-role { font-size: 14px; }
-  .challenge-card-grid { --flip-card-h: 340px; grid-template-columns: 1fr; }
-  .challenge-card-grid.is-tall { --flip-card-h: 560px; }
+  .challenge-card-grid { --flip-card-h: 300px; grid-template-columns: 1fr; }
+  .challenge-card-grid.is-tall { --flip-card-h: 300px; }
   .challenge-cards-toolbar { flex-direction: column; align-items: flex-start; gap: 12px; }
   .challenge-cards-meta { flex-wrap: wrap; gap: 12px; }
   .flip-face { padding: 18px; gap: 10px; }
