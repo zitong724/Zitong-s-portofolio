@@ -411,48 +411,48 @@ const projectEntries: Project[] = [
     tallCards: true,
     context:
       'Three things were true at once: sellers were drowning in messages, nobody owned the outcome, and the loudest channels were being used as a shortcut.',
-    challenges: [
-      {
+    challenges: [{
         tag: 'Message Overload',
         title: 'More messages, fewer readers',
         desc:
-          'Tier-4+ sellers got roughly 5k in-app messages a month, yet 65% of sellers and 10% of Tier-4+ partners opened none of them, and announcements often sat below a 1% open rate. Email volume grew 70× in a year — 171k in March 2022 to 12.2M in March 2023 — while its open rate fell from 38.54% to 8.45% (−30.1pp). Inbox was the most used channel and the least opened, worst in ID, MY, PH and TH, and marketing did worse than store operations. The habit behind it was “the more reach the better”, against an audience already split into not aware, not clear and not interested.',
+          'In the worst cases sellers got close to a thousand in-app messages a month, yet more than half opened none, and announcements opened below 1%. On some channels volume grew dozens of times in a year, and open rates fell with it. Outreach ran on “the more reach the better”.',
         solution: {
           title: 'Tier the channels, then cap them',
           points: [
-            'Three interruption tiers: Tier 1 only GEC’s most important notices — SC toast 2/mo, SC popup 3/mo (1 per team), App Push 12/mo (4 per team), email 3/wk.',
-            'Tier 2: SC banner 8/mo, live 7 days each. Tier 3 stays open: 6 announcements a week.',
-            'Priority by importance × urgency: order, appeal, IM and service uncapped but never to All; marketing 2 per user a week; recruitment 1, never to All.',
-            'Message-to-All SOP: PSO, GNE and Ops only — 8 a month, 2 a day max, a written reason and POC sign-off.',
+            'Three tiers by interruption strength: the most important notices use the strongest prompts, everyday messages use lighter ones, and low-interference channels stay open.',
+            'Each tier carries a monthly or weekly quota and a maximum display window; requests over quota are refused.',
+            'Priority by importance × urgency: transaction and service messages carry no frequency cap but never go to All; marketing and policy messages are capped per user per week; recruitment is capped lower and never goes to All.',
+            'Message-to-All is limited to a few teams, with monthly and daily caps plus a written reason and sign-off.',
           ],
         },
       },
       {
         tag: 'Governance',
-        title: '70+ people could publish, nobody owned the result',
+        title: 'Many could publish, nobody owned the result',
         desc:
-          '70+ POCs held publish or approval rights — including new hires and interns — across 10+ teams, 9 markets and 8 channels, and no local owner was accountable for the seller experience or the result. Requests collided: four teams sent recall emails, Ops and GNE repeated one policy, three AM POCs each sent up to seven messages a week. Content failed on its own — wrong feature names, machine translation, English copy with Bahasa images, broken links — while the editor did not always save, data was hard to query and POCs kept changing.',
+          'Publish and approval rights sat with dozens of roles, new hires included, across ten-plus teams, nine markets and eight channels, with no local owner accountable for the seller experience. Requests collided and content errors went out unchecked.',
         solution: {
           title: 'Give each market an owner, and make approval real',
           points: [
-            'OMO: a named owner per market with the power to say no, measured on campaign open rate and CSAT — live in six SEA markets (ID, TH, VN, MY, PH, SG) plus CB, SG and TH confirmed.',
-            'Four roles — Publisher, Approver, Owner, Market PSO: publishing centralised now, everyone later within productised permissions; eight recurring owner jobs, from quota gatekeeping to the biweekly sync.',
-            'Approval: Business POC → PR → optional Legal (1–3 days each), then online four-eye sign-off with a checklist; long term, permissions capped by team.',
+            'One named owner per market with the power to say no, measured on campaign open rate and satisfaction.',
+            'Publishing, approval, ownership and execution split into four roles: publishing centralised at first, opened up later under productised permissions.',
+            'A clear approval chain — business submission, communications review, legal when needed — followed by online four-eye sign-off with a checklist.',
+            'Permissions capped by team, with a handover every time the people change.',
           ],
         },
       },
       {
         tag: 'Channel Abuse',
-        title: 'Popups and push were doing GTM’s job',
+        title: 'High-interference channels became a shortcut',
         desc:
-          'High-interference channels became a shortcut for going to market: GNE used popups to close a policy-education OKR, CB Ops used popups to pull sellers into groups, SG PSO pushed an old tool through App Push, and one team asked for a popup every day for a week. Then came the incidents — 90 people mis-sent a UPS deactivation notice to 90k UK sellers, unrecallable, which turned into spam complaints and a PR issue that needed an apology letter; a test email reached 282,481 people (77,028 clicks, 27.27%); a recall email with the wrong subject went to about 110k warm leads.',
+          'High-interference channels became a shortcut: popups to close an education target, push to promote an old tool, a popup every day for a week. Then incidents — notices and test emails sent to tens of thousands, unrecallable, ending in complaints and a public apology.',
         solution: {
           title: 'Say what outreach is not for, then tighten the gate',
           points: [
-            'Principles: outreach is not a universal answer — fix the car before asking people to drive it; let the feature explain itself; less is more; refine the audience; content drives an action.',
-            'Content guidelines: four questions before sending, subject within 10 words, body with time, impact, CTA and reasons, no watermarks, Academy links.',
-            'Bad-case library built from the real incidents; high-interference channels closed to all but GEC’s most important notices; All needs a reason plus POC approval.',
-            'System messages merged and retired so one policy stops arriving three times.',
+            'Principles: outreach is not a universal answer — fix the product before asking people to use it; let the feature explain itself; less is more; refine the audience; content should drive an action.',
+            'Content guidelines: four questions before sending, a subject within 10 words, and a body covering time, impact, next action and reason, with no watermarks.',
+            'A bad-case library built from the real incidents; high-interference channels reserved for the most important notices, and All-sends requiring a written reason and approval.',
+            'Redundant system messages merged or retired and templates unified, so one policy stops arriving three times.',
           ],
         },
       },
@@ -488,11 +488,11 @@ const projectEntries: Project[] = [
     },
     metrics: [
       { label: 'Governance documents finalised', value: '6' },
-      { label: 'Markets with an outreach owner', value: '6 SEA + CB' },
+      { label: 'Markets with an outreach owner', value: '6 incl. cross-border' },
       { label: 'All-audience send ceiling', value: '8 / mo' },
     ],
     outcome:
-      'Six core governance documents were finalised — the One-Pager, Market Owner Manual, Content Creation Guidelines, Message Approval Guidelines, the bad-case collection and the SOP Optimisation Project — and outreach owners were in place across six SEA markets plus CB, with the SG and TH staffing changes confirmed. Quota ceilings on high-interference channels, a second approval for All-audience sends and online four-eye approval are written into the SOP and running; the three incidents are what pushed all three through. A baseline and a review loop now exist too: channel usage and open rates by market, channel and message type, a full-message analysis across 9.2–9.30, historical benchmarks, and a monthly analysis → biweekly sync → quarterly review → SOP update cycle. The editor rebuild, full-funnel cross-channel data, moving approval fully online, strategy productisation and the Q3 “100% adoption of operational message templates” target are in progress or planned, not finished.',
+      'Six core governance documents were finalised — the roles one-pager, the market owner manual, content creation guidelines, message approval guidelines, an incident case library and a process optimisation project — and outreach owners were in place across six markets plus cross-border, with staffing handovers confirmed in two of them. Quota ceilings on high-interference channels, a second approval for All-audience sends and online four-eye approval are written into the standards and running; the three incidents are what pushed all three through. A baseline and a review loop now exist too: channel usage and open rates by market, channel and message type, a full-month analysis of All-audience sends, historical benchmarks, and a monthly-analysis → biweekly-sync → quarterly-review → standards-update cycle. The editor rebuild, full-funnel cross-channel data, moving approval fully online, productising outreach strategy and the “100% templated operations messages” target are in progress or planned, not finished.',
     takeaway:
       'Governance is not one more approval step: it starts with naming who owns the result and what must never be sent. Quotas and tiers only work when someone is actually allowed to say no.',
   },
