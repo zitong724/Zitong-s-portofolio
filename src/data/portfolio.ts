@@ -479,6 +479,33 @@ const projectEntries: Project[] = [
     ],
     responsibility:
       'My role was to rebuild the product and its operating model together: mapping what was broken in the existing product and processes, shaping the optimisation plan with the product team, and making the case to leadership for why outreach mattered — which won more engineering capacity and the support of every market owner for the changes that followed.',
+    model: {
+      tocLabel: 'Operating model',
+      title: 'One shared foundation, so every market can run its own outreach',
+      subtitle: 'Product capability and operating rules built together; each market owns local execution and the merchant experience.',
+      pillars: [
+        {
+          label: 'Product capability',
+          role: 'Define and drive the build',
+          items: ['Editing and templates', 'Audience and channels', 'Permissions and approval', 'Distribution strategy', 'Data, preview and testing'],
+        },
+        {
+          label: 'Operating model',
+          role: 'One standard, stated clearly',
+          items: ['Content standards', 'Review ownership', 'Channel and audience rules', 'Market owners', 'Collaboration and review cadence'],
+        },
+      ],
+      flowTitle: 'Each market executes',
+      flowNote: 'Localisation, cross-team coordination and accountability for the result',
+      steps: [
+        { title: 'Set the objective', desc: 'Audience · necessity · action' },
+        { title: 'Localise the content', desc: 'Language · presentation · landing page' },
+        { title: 'Review content and setup', desc: 'Business sign-off · local gatekeeping' },
+        { title: 'Coordinate and publish', desc: 'Channel · audience · priority' },
+        { title: 'Review performance', desc: 'Volume · quality · business action' },
+      ],
+      loop: 'Data and usage feedback flow back: local content, scheduling and rules get adjusted, and the gaps become the next round of product requirements.',
+    },
     metrics: [
       { label: 'Governance documents finalised', value: '6' },
       { label: 'Markets with an outreach owner', value: '6 incl. cross-border' },
