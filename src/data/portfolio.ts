@@ -516,7 +516,7 @@ const projectEntries: Project[] = [
     outcome:
       'Scattered channel management paths became one full-funnel SOP of 10+ checkpoints, and the case I made to leadership won engineering capacity for the rebuild and closed the gaps in the operating mechanism; the SOP was then localised for Southeast Asia and Europe/US. Result: platform stability 99%, editing time per email −70%, consistency in what a merchant receives 0% → 70%.',
     takeaway:
-      'Governance is not one more approval step: it starts with naming who owns the result and what must never be sent. Quotas and tiers only work when someone is actually allowed to say no.',
+      'Outreach governance starts from the merchant experience, not from another approval step: define what the business wants to achieve overall, then productise the rules and the capability to get the most out of limited attention.',
   },
   {
     slug: 'apac-inbound-voc',
