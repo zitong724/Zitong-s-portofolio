@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { appendHashQuery } from '@/data/navigation';
 import { useLanguage } from '@/i18n/LanguageContext';
 
 export type TocItem = {
@@ -83,7 +84,7 @@ export function DetailToc({ items, hashPrefix, onNavigate }: { items: TocItem[];
     setActive(id);
     element.scrollIntoView({ behavior: 'smooth', block: 'start' });
     // Mirror the prototype's section state in the URL without triggering a route change.
-    const nextHash = `${hashPrefix}/${id}`;
+    const nextHash = appendHashQuery(`${hashPrefix}/${id}`);
     if (window.location.hash !== nextHash) {
       window.history.pushState(window.history.state, '', nextHash);
     }

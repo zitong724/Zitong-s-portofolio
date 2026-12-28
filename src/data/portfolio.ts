@@ -1,15 +1,15 @@
-const roleLines = ['Product Marketing & Strategy', 'Client Solutions & Operations'];
+const roleLines = ['Product Marketing', 'Go-to-Market Strategy', 'Product Operations'];
 
 export const profile = {
   name: 'Zitong Wang',
   role: roleLines.join(' · '),
   roleLines,
   intro:
-    'I’ve spent more than a decade working in advertising, e-commerce and local services at Mindshare, Starcom and ByteDance. At TikTok, I worked with advertisers across Europe and Asia Pacific.',
+    'I bring 10+ years of experience across advertising, e-commerce, and local services, including product marketing, client solutions, and operations roles at ByteDance, Starcom, and Mindshare. At TikTok, I partnered with advertisers across Europe and APAC.',
   about: [
-    'I’ve spent more than a decade working in advertising, e-commerce and local services at Mindshare, Starcom and ByteDance. At TikTok, I worked with advertisers across Europe and Asia Pacific.',
-    'I like to understand how a business runs before recommending a campaign or a product. In Indonesia, for example, where a seller held stock could change where it made sense to advertise.',
-    'My work has ranged from launching performance ads in Germany to developing go-to-market plans across Asia Pacific and building tools and training for merchants.',
+    'I bring 10+ years of experience across advertising, e-commerce, and local services, including product marketing, client solutions, and operations roles at ByteDance, Starcom, and Mindshare. At TikTok, I partnered with advertisers across Europe and APAC.',
+    'I start by understanding a customer’s business model, growth goals, and operational constraints before recommending an advertising or product solution. For example, in Indonesia, I found that sellers’ inventory locations and fulfillment capacity could influence which markets and campaigns were viable.',
+    'My experience spans launching performance advertising solutions in Germany, developing go-to-market (GTM) strategies across APAC, and scaling merchant tools and enablement programs.',
   ],
 };
 
@@ -35,17 +35,19 @@ export const experiences: Experience[] = [
     role: 'Product Operations',
     location: 'Beijing',
     description:
-      'Ran product operations for internal operations tools, merchant service tools and fulfillment tooling, and built the process and tooling that manage the product requirement lifecycle.',
+      'Led product operations for internal workflows, merchant-facing tools, and fulfillment systems. Established standardized processes and tooling to manage the product requirements lifecycle from intake through prioritization and delivery.',
     achievement:
-      'Key account guidance and scalable education lifted tool adoption by 40% and cut the merchant-fault refund rate by 20%; service instant messaging and a chatbot cut the complaint rate by 60% and handling time by 50%.',
+      'Targeted key-account enablement and scalable merchant training increased tool adoption by 40% and reduced merchant-caused refunds by 20%. The rollout of live support chat and a chatbot was associated with a 60% drop in complaint rate and a 50% reduction in average handling time.',
     highlights: [
-      'Merchant education & enablement: improved overall fulfillment performance. Contributed to a 40% increase in tool adoption and a 20% reduction in the merchant-fault refund rate through key account guidance and scalable education delivery to more merchants, such as using AI to significantly improve content quality and delivering webinars.',
-      'Customer service tool operations: led the rollout of customer service instant messaging and a chatbot, contributing to a 60% reduction in complaint rate and a 50% reduction in handling time.',
-      'Model platform operations: led AI workflow research and migration for the review and labelling team, defining the product operations standard and metric set before and after launch, and supporting four AI product lines at rollout.',
+      'Merchant enablement: improved fulfillment outcomes through targeted support for key accounts and scalable training programs, including AI-assisted learning content and webinars. Contributed to a 40% increase in tool adoption and a 20% reduction in merchant-caused refund rate.',
+      'Customer support operations: led the rollout of merchant live chat and chatbot-assisted support, contributing to a 60% reduction in complaint rate and a 50% reduction in average handling time (AHT).',
+      'AI workflow operations: assessed existing quality-review and labeling workflows, defined migration requirements and pre-/post-launch success metrics, and coordinated the rollout of four AI-powered workflows or tools.',
+      'Defining the product operations R&R: hired and built the product operations team, aligned with leadership on its mandate and responsibilities, established product and user research routines, and built the product request and launch workflow and tooling — consolidating scattered offline processes into an online system so information stays transparent, centralized and traceable between product and business teams.',
     ],
     clients: [] as string[],
-    projectSlugs: ['customer-service-im-chatbot', 'ai-ops-workflow-migration'],
+    projectSlugs: ['customer-service-im-chatbot', 'product-delist-gtm', 'ai-ops-workflow-migration'],
     projectLinks: [
+      { highlight: 0, slug: 'product-delist-gtm' },
       { highlight: 1, slug: 'customer-service-im-chatbot' },
       { highlight: 2, slug: 'ai-ops-workflow-migration' },
     ],
@@ -57,36 +59,37 @@ export const experiences: Experience[] = [
     role: 'APAC Product Marketing Lead',
     location: 'Beijing',
     description:
-      'Led product marketing for TikTok Ads’ small and medium-sized advertisers in Asia Pacific.',
+      'Crafted ad product solution messages grounded in advertisers’ business operations, and built internal Voice of Customer (VoC) processes and tools to turn advertiser feedback into product decisions more effectively.',
     achievement:
-      'Advertiser research with Sales shaped product and go-to-market decisions: customer feedback became 12 major product improvements, and regional ad revenue grew 50% year on year.',
+      'Partnered with Sales to translate advertiser research into GTM priorities and product roadmap inputs, contributing to 12+ product iterations. Regional advertising revenue grew 50% year over year during this period.',
     highlights: [
-      'Advertiser research: led the team, in partnership with Sales, to conduct 100+ advertiser interviews across beauty, education, fashion and travel, understand how their businesses operate, and identify advertising solutions suited to their needs.',
-      'Revenue growth: grew regional ad revenue 50% YoY by tailoring e-commerce advertisers’ campaigns and creative strategies to their product mix, promotional calendars and fulfillment capacity.',
-      'GTM & product adoption: established product launch criteria, an adoption target breakdown framework, GTM standards and a voice-of-customer process in APAC, later adopted by global teams; worked with cross-functional teams to turn customer feedback into 12 major product improvements.',
+      'Industry message crafting: partnered with Sales on 100+ advertiser interviews across beauty, education, fashion, and travel to deeply understand how each industry operates; reframed ad product capabilities as business solutions by tying adoption to real operating models and growth priorities, so the message spoke to how advertisers run their business rather than to a feature list.',
+      'Product revenue growth: contributed to 50% YoY growth in regional advertising revenue by aligning campaign and creative strategies with e-commerce advertisers’ product portfolios, promotion calendars, and fulfillment constraints.',
+      'Product GTM & adoption: established launch readiness criteria, market-level adoption targets, and standardized GTM playbooks across APAC. Built a Voice of Customer (VoC) process later adopted by global teams and partnered cross-functionally to inform 12+ product iterations.',
     ],
     clients: [] as string[],
-    projectSlugs: ['apac-inbound-voc', 'voc-system'],
-    projectLinks: [{ highlight: 0, slug: 'apac-inbound-voc' }],
+    projectSlugs: ['apac-inbound-voc'],
+    projectLinks: [{ highlight: 2, slug: 'apac-inbound-voc' }],
   },
   {
     period: '2022.04 — 2023.10',
     group: 'bytedance',
     company: 'TikTok Global E-commerce',
-    role: 'Merchant Tool Product Operations Lead',
+    role: 'Product Operations Lead, Merchant Tools',
     location: 'Shanghai',
     description:
-      'Improved the tools regional teams used to create and distribute merchant communications.',
-    achievement: 'Launched Seller Academy platforms across 9 markets, lifting merchant satisfaction by 60% and content penetration by 12%.',
+      'Built the PSO team’s go-to-market SOP and product request management process, launched merchant education platforms across 9 markets, and improved the efficiency and effectiveness of internal outreach tools.',
+    achievement: 'Launched Seller Academy websites across nine markets, increasing merchant CSAT by 60% and Academy content engagement by 12%.',
     highlights: [
-      'Outreach tools optimization: led improvements to merchant outreach tools, cutting email editing time by 70%; standardized task creation, approval workflows and contingency procedures across global teams.',
-      'Merchant academy platforms: launched and optimized 9 Seller Academy websites, increasing CSAT by 60% and content penetration by 12%.',
+      'GTM and request management: built the PSO team’s go-to-market SOP and product request management process, standardizing how requests are captured, prioritized and tracked.',
+      'Merchant communications: redesigned outreach tooling and workflows, reducing email editing time by 70% while standardizing request intake, approvals, and incident handling across regional teams.',
+      'Seller education platforms: launched and optimized nine Seller Academy sites, improving CSAT by 60% and increasing Academy content engagement by 12%.',
     ],
     clients: [] as string[],
     projectSlugs: ['seller-academy-platforms', 'seller-outreach-system'],
     projectLinks: [
-      { highlight: 0, slug: 'seller-outreach-system' },
-      { highlight: 1, slug: 'seller-academy-platforms' },
+      { highlight: 1, slug: 'seller-outreach-system' },
+      { highlight: 2, slug: 'seller-academy-platforms' },
     ],
   },
   {
@@ -96,15 +99,15 @@ export const experiences: Experience[] = [
     role: 'Client Solutions Manager → Product Marketing Manager',
     location: 'London',
     description:
-      'Selected from headquarters for an expatriate assignment in London to help build TikTok’s European advertising business from the ground up, moving from client solutions into product marketing.',
+      'Relocated from headquarters to London as an early member of TikTok’s European advertising business, initially in Client Solutions and later in Product Marketing.',
     achievement:
-      'Launched performance ads in Germany, contributing to $90M in advertising revenue over 8 months, and turned planning tools and training into assets global teams could reuse.',
+      'Led the Germany launch of performance advertising solutions, helping generate tens of millions of dollars in advertising revenue over eight months, and developed planning tools and enablement resources later scaled globally.',
     highlights: [
-      'Europe market zero to one: defined key business metrics, set up cross-functional collaboration models and SOPs, and established data-driven performance tracking and operations.',
-      'Germany market launch: partnered with Sales to launch performance ads, contributing to $90M in advertising revenue over 8 months through key-account pitches, campaign optimization, and advertiser education at scale.',
-      'Product adoption: built “Optimization School,” a performance advertising knowledge hub used by global teams, reaching an internal audience of 1,000 and generating 8,000 views; developed and delivered advertiser training on ad products and campaign fundamentals, increasing performance ads adoption to 90%.',
-      'Account management: partnered with Sales and advertisers from multiple industries across the UK, DACH and FR — including Apple, Sony Pictures, Gismart, SayGames and Huawei — on performance analysis and optimization, budget planning, QBRs, compliance and product solutions, creator partnerships, and event execution.',
-      'Built tools: independently built Excel-based budget planning, forecasting, and reporting tools as MVPs; after adoption by hundreds of users globally, partnered with engineers to productize them into scalable internal tools.',
+      'European market buildout: established core business KPIs, cross-functional operating processes and SOPs, and a recurring performance review cadence.',
+      'Germany launch: partnered with Sales to launch performance advertising solutions, contributing to tens of millions of dollars in advertising revenue over eight months through key-account pitches, campaign optimization, and advertiser education at scale.',
+      'Product adoption: systematically built a performance advertising knowledge base covering the full spectrum of performance ad fundamentals, plus growth playbooks for key scenarios and industries; adopted by global teams and reaching 1,000+ internal readers. Partnered with HR to systematize onboarding and training, lifting performance ads adoption to 90%.',
+      'Strategic account management: partnered with Sales to advise enterprise advertisers across the UK, DACH, and France — including Apple, Sony Pictures, Gismart, SayGames, and Huawei — on campaign performance, budget planning, quarterly business reviews (QBRs), compliance and product solutions, creator partnerships, and event execution.',
+      'Internal tooling: developed an Excel-based budget planning and performance forecasting calculator as a spreadsheet MVP; after adoption by hundreds of colleagues globally, partnered with Engineering to productize it into a scalable internal product.',
     ],
     clients: [] as string[],
     projectSlugs: ['eu-business-zero-to-one', 'product-marketing-eu', 'budget-planning-tools'],
@@ -188,7 +191,7 @@ export interface Project {
   summary: string;
   overviewLead?: string;
   tags: string[];
-  context: string;
+  context?: string;
   challenges: ProjectChallenge[];
   responsibility: string;
   metrics?: { label: string; value: string }[];
@@ -205,11 +208,11 @@ export interface Project {
 const projectEntries: Project[] = [
   {
     slug: 'eu-business-zero-to-one',
-    title: 'Building the EU Ads Business from 0 to 1',
+    title: 'Building TikTok’s European Ads Business from the Ground Up',
     category: 'Business Building · Product Marketing · Key Accounts',
     period: '2018.06 — 2022.03',
     summary:
-      'When TikTok’s European ads business started, the team, product localisation and key accounts all had to be built from zero: there was no local playbook to follow, the product was not yet adapted to Europe, and the business needed to move fast.',
+      'As TikTok entered the European advertising market, we needed to build local operating processes, adapt the product to regional requirements, and establish strategic advertiser relationships without an existing playbook.',
     tags: [
       'Business Operations',
       'Business Analysis',
@@ -217,20 +220,20 @@ const projectEntries: Project[] = [
       'Key Account Management',
     ],
     context:
-      'The European ads business was being built from nothing in 2018, with no settled team, working process or product portfolio.',
+      'In 2018, TikTok’s European advertising business was in its early stages, without established teams, operating processes, or a localized product portfolio.',
     challenges: [
       {
         tag: 'Ways of Working',
-        title: 'No shared collaboration structure',
-        desc: 'Roles across Sales, Client Solutions, Legal, Finance and Sales Operations were muddled, and there was no stable channel between the European team and product teams at HQ.',
+        title: 'Unclear cross-functional ownership and workflows',
+        desc: 'Ownership and escalation paths across Sales, Client Solutions, Legal, Finance, and Sales Operations were poorly defined, with no consistent coordination process between the European and HQ product teams.',
         solution: {
-          title: 'Set up ownership and shared SOPs',
-          desc: 'With sales leadership I clarified ownership and named contacts for each role, defined turnaround times, documented shared SOPs, and set a weekly meeting plus a Europe–HQ review cadence.',
+          title: 'Clarify decision rights and establish shared SOPs',
+          desc: 'With sales leadership I clarified decision rights and ownership, named contacts for each role, defined turnaround times, documented shared SOPs, and set a weekly meeting plus a Europe–HQ review cadence.',
         },
       },
       {
         tag: 'Team Scaling',
-        title: 'Fast hiring, no training system',
+        title: 'Rapid hiring without standardized onboarding',
         desc: 'The team hired quickly without onboarding or training content, so a few people repeated the same explanations and new hires learned unevenly.',
         solution: {
           title: 'Build a training path that scales',
@@ -239,7 +242,7 @@ const projectEntries: Project[] = [
       },
       {
         tag: 'Delivery Performance',
-        title: 'Delivery stalled before the audience',
+        title: 'Ads weren’t reaching the intended audience',
         desc: 'Gaming impressions dropped sharply; comparing delivery trends, player profiles and reachable audiences showed many players never saw the ads.',
         solution: {
           title: 'Diagnose gaming delivery with Engineering',
@@ -248,16 +251,16 @@ const projectEntries: Project[] = [
       },
     ],
     responsibility:
-      'My role was to start as Europe’s only Client Solutions Manager, setting up the team and ways of working with sales leadership, then move into regional Product Marketing from June 2019 — still working directly with advertisers and shaping business impact from the product side.',
+      'I joined as the first Client Solutions Manager in Europe, helping establish cross-functional workflows with Sales leadership. In June 2019, I moved into regional Product Marketing while continuing to work directly with advertisers on launch readiness, adoption, and product strategy.',
     metrics: [
       { label: 'Enablement readers', value: '1,000+' },
       { label: 'Document visits', value: '7,000+' },
-      { label: 'Launch markets', value: '5' },
+      { label: 'Markets supported', value: '5' },
     ],
     outcome:
       'Supported launches across Germany, France, Spain, Italy and the Nordics; training and enablement materials reached 1,000+ unique readers and 7,000+ document visits and were later used by teams globally; helped Engineering improve delivery for gaming advertisers.',
     takeaway:
-      'Building from zero starts with who owns what and how people work together. Analysis sets direction, product work supports adoption, and client delivery shows whether both hold up.',
+      'Building a new market starts with clear ownership, operating rhythms, and alignment across teams. Analysis sets direction, product work supports adoption, and client delivery shows whether both hold up.',
   },
   {
     slug: 'product-marketing-eu',
@@ -265,7 +268,7 @@ const projectEntries: Project[] = [
     category: 'Product Marketing · Germany Launch',
     period: '2020.01 — 2020.08',
     summary:
-      'Germany was the priority market in Europe, but performance ads had not launched and nobody had sized advertiser demand: winning engineering resources meant quantifying that demand first, while Product and Legal were still working through local requirements.',
+      'Germany was a priority European market, but our performance advertising solution had not yet launched. To secure engineering capacity, I first quantified advertiser demand while coordinating with Product and Legal on local compliance requirements.',
     tags: [
       'Go-to-Market',
       'Compliance',
@@ -278,11 +281,11 @@ const projectEntries: Project[] = [
     challenges: [
 {
         tag: 'Compliance & Resources',
-        title: 'A compliance gate and a queue for engineers',
+        title: 'Compliance requirements and limited engineering capacity',
         desc: 'German compliance requirements had to be met before the product could be offered locally, and the size of German demand had to be estimated to argue for launch priority and engineering resources.',
         solution: {
-          title: 'Align compliance and win the resources',
-          desc: 'Over six months I worked with EU compliance, Legal and HQ product teams to bring performance ads in line with German requirements; advertiser spend estimates collected with sales became the evidence that raised launch priority and secured more engineering capacity.',
+          title: 'Resolve compliance blockers and secure engineering capacity',
+          desc: 'Over six months, I partnered with Compliance, Legal, and HQ Product teams to address Germany-specific requirements. I worked with Sales to estimate advertiser spend potential, building the business case for prioritizing the launch and allocating additional engineering resources.',
         },
       },
       {
@@ -290,74 +293,69 @@ const projectEntries: Project[] = [
         title: 'Advertisers had to be ready before go-live',
         desc: 'Selected advertisers had to be onboarded and ready before the alpha launch, while the product itself was still being built.',
         solution: {
-          title: 'Prepare the plan and the alpha advertisers',
-          desc: 'I led the launch plan with the German sales lead and his team — cross-functional preparations, advertiser onboarding, localised materials and sales training — and 56 alpha accounts were set up in the first week.',
+          title: 'Establish launch readiness and onboard alpha advertisers',
+          desc: 'I led the launch plan with the German sales lead and his team — cross-functional preparations, advertiser onboarding, localized materials and sales training — and 56 advertiser accounts were configured for the alpha launch in the first week.',
         },
       },
       {
         tag: 'Measurement',
-        title: 'Performance questions with no playbook',
+        title: 'No established performance optimization playbook',
         desc: 'As the alpha ran, daily market- and account-level data showed where objectives, bidding, budgets, creative quality and measurement still lacked clear guidance.',
         solution: {
-          title: 'Turn daily data into guidance',
-          desc: 'A one-month launch with daily monitoring turned market- and account-level data into guidance on objectives, bidding, budgets, creative quality and measurement; blockers raised by advertisers were cleared with Sales, Client Solutions and Product and kept as reusable best practice.',
+          title: 'Translate daily performance data into optimization guidance',
+          desc: 'A one-month launch with daily monitoring turned market- and account-level data into guidance on objectives, bidding, budgets, creative quality and measurement; worked with Sales, Client Solutions, and Product to resolve advertiser-reported blockers and document repeatable optimization practices.',
         },
       },
     ],
     responsibility:
-      'My role was to lead the Germany launch end to end — estimating advertiser demand with Sales and using those estimates to make the case for engineering resources, building the launch plan with the DE sales head, and running the alpha with the first group of advertisers through daily monitoring and optimisation.',
+      'My role was to lead the Germany launch end to end — estimating advertiser demand with Sales and using those estimates to make the case for engineering resources, building the launch plan with the DE sales head, and running the alpha with the first group of advertisers through daily monitoring and optimization.',
     metrics: [
       { label: 'Alpha accounts onboarded (week 1)', value: '56' },
-      { label: 'Market CPM increase', value: '≈30%' },
+      { label: 'Market-wide CPM increase', value: '≈30%' },
       { label: 'Daily auction revenue (mid-Aug)', value: '≈$45K' },
-      { label: 'Rank among 5 major EU markets', value: '#2' },
+      { label: 'Rank by auction ad revenue (5 European markets)', value: '#2' },
     ],
     outcome:
-      'Market CPM increased by about 30%, and daily auction revenue reached approximately $45,000 by mid-August — making Germany the second-largest auction advertising market among the five major European markets within a month.',
+      'Market-wide CPM increased by about 30%, and daily auction revenue reached approximately $45,000 by mid-August — ranking Germany second by auction advertising revenue among the five markets tracked, one month after launch.',
     takeaway:
       'A successful launch depends on aligning compliance, commercial priorities, and cross-functional execution, then turning daily performance insights into practical guidance that helps advertisers and teams improve.',
   },
   {
     slug: 'budget-planning-tools',
-    title: 'Turning Excel MVPs into Scalable Planning Tools',
+    title: 'Scaling Budget Planning from Spreadsheet Prototypes to Internal Products',
     category: 'Business Tools · Productization',
     period: '2018.06 — 2022.03',
     summary:
-      'Budget planning and performance forecasting were manual Excel work, and sellers kept asking the same question — what will this budget deliver? — with nobody able to answer it quickly.',
+      'Budget planning and performance forecasts relied on manual spreadsheets. Sales teams lacked a scalable way to estimate expected campaign outcomes and compare budget allocation scenarios.',
     tags: ['Budget Planning', 'Forecasting', 'Productization'],
     context:
       'As the European sales team grew in 2019, the same planning questions came up every day.',
     challenges: [
       {
         tag: 'Repeated Questions',
-        title: 'The same questions, answered by hand',
+        title: 'Repetitive manual forecasting and planning',
         desc: 'Sales repeatedly asked what a given budget would deliver, and where to look first when a campaign underperformed.',
         solution: {
-          title: 'Turn the judgement into a model',
-          desc: 'Using budget, market, channel mix and industry as inputs, I built a model that generated several allocation options and projected how each would perform, so teams could compare options instead of guessing.',
+          title: 'Convert expert judgment into a repeatable forecasting model',
+          desc: 'I developed a spreadsheet model using budget, market, channel mix, and industry inputs to estimate outcomes under different allocation scenarios, allowing Sales to compare options consistently.',
         },
       },
       {
         tag: 'Scaling',
         title: 'Answers that could not scale',
-        desc: 'Answers relied on individual judgement and repeated manual recalculation, so they could not scale as the team grew.',
+        desc: 'Answers relied on individual judgment and repeated manual recalculation, so they could not scale as the team grew.',
         solution: {
-          title: 'Let it spread, then productize it',
+          title: 'Validate adoption, then scale into a product',
           desc: 'The spreadsheet prototype spread across European teams and then into other regions, which made the case for product investment; I turned its logic into product requirements and worked with Engineering to productize it for more teams.',
         },
       },
     ],
     responsibility:
-      'My role was to build the calculator prototype and define its logic, inputs and outputs, then partner with Engineering to productise it so sellers could answer that question themselves.',
-    metrics: [
-      { label: 'Regions using the tool', value: 'X' },
-      { label: 'Plans built without manual recalculation', value: 'X' },
-      { label: 'Time saved per plan', value: 'X' },
-    ],
+      'I designed the calculator MVP and defined its underlying logic, inputs, and outputs, then partnered with Engineering to productize it as a self-service planning tool for Sales.',
     outcome:
       'The calculator went from a personal spreadsheet to a planning tool used across Europe and adopted by other regions; the productized version later reached more teams.',
     takeaway:
-      'When one person is drowning in repeated questions, turning judgement into a tool beats answering a hundred times. Whether it spreads depends on solving a problem people will still have tomorrow.',
+      'When the same analytical question recurs, a repeatable self-service tool creates more leverage than one-off answers. Whether it spreads depends on solving a problem people will still have tomorrow.',
   },
   {
     slug: 'seller-academy-platforms',
@@ -365,368 +363,425 @@ const projectEntries: Project[] = [
     category: 'Seller Education · Platform Operations',
     period: '2022.04 — 2023.10',
     summary:
-      'Seller education depended on a central team to produce and publish, so local teams queued to update a course. Nine markets needed Academy sites at once, with no model that balanced shared standards and local ownership.',
+      'Seller education relied on a centralized publishing process, creating bottlenecks whenever local teams needed to update training content. Nine markets needed local Seller Academy sites, but there was no scalable operating model balancing centralized standards with local autonomy.',
     tags: ['Seller Education', 'Merchant Enablement', 'Platform Operations'],
     context:
-      'When TikTok Shop entered nine markets in 2022, merchants had no single place to learn the products.',
+      'As TikTok Shop expanded into nine markets, sellers lacked a centralized source for product education, operating guidance, and platform policies.',
     challenges: [
 {
         tag: 'Scattered Content',
         title: 'No single place, no shared standard',
-        desc: 'Training materials were scattered across teams, with no shared editorial standard, and merchants had no one structure to start from.',
+        desc: 'Training materials were scattered across teams, with no shared editorial standard, and merchants lacked a consistent, easy-to-navigate learning experience.',
         solution: {
           title: 'Launch the sites and set the standards',
-          desc: 'With Product and Engineering I launched nine Seller Academy sites and pulled scattered materials into one structure, then set shared writing and publishing guidelines so each market could update its own content; quarterly analysis of navigation and content use told Product what to prioritise and Content what to revise.',
+          desc: 'Partnered with Product and Engineering to launch nine localized Seller Academy sites, consolidate fragmented learning materials, and introduce common editorial and publishing standards. Used quarterly content and navigation analysis to inform product improvements and content updates.',
         },
       },
       {
         tag: 'Workflow',
-        title: 'Guidance sat outside the seller task',
+        title: 'Help content was disconnected from seller workflows',
         desc: 'Guidance sat apart from the seller workflow, so merchants had to leave the task at hand to find an answer.',
         solution: {
-          title: 'Map guidance to the portal steps',
-          desc: 'We mapped tool tutorials, shop management tips, growth plans and policy guidance to the specific steps in the seller portal where merchants needed them.',
+          title: 'Embed contextual guidance into the seller workflow',
+          desc: 'We surfaced relevant tutorials, store management guidance, growth tips, and policy information at the points where sellers needed support within their workflow.',
         },
       },
     ],
     responsibility:
-      'My role was to launch the nine Academy sites with Product and Engineering, help set the shared content standards that local teams then produced and updated against independently, and move guidance into the steps where sellers work.',
+      'My role was to launch the nine Academy sites with Product and Engineering, establish editorial standards that enabled local teams to create, publish, and maintain content independently, and move guidance into the steps where sellers work.',
     outcome:
-      'Nine sites launched, with CSAT up 60% and content penetration up 12%. Shared standards and quarterly reports gave Product and Content teams a common basis for deciding what to fix next.',
+      'Nine sites launched, with CSAT up 60% and Academy content engagement up 12%. Shared standards and quarterly reports gave Product and Content teams a common basis for deciding what to fix next.',
     takeaway:
-      'Training usually stalls not from a lack of content but from scattered materials, missing standards, and asking sellers to leave the task at hand to go find an answer.',
+      'Effective seller education depends on discoverable content, consistent standards, and support embedded in the seller workflow — not simply producing more materials.',
     metrics: [
       { label: 'Seller Academy sites launched', value: '9' },
       { label: 'CSAT', value: '+60%' },
-      { label: 'Content penetration', value: '+12%' },
+      { label: 'Seller content engagement', value: '+12%' },
     ],
   },
   {
     slug: 'seller-outreach-system',
-    title: 'Rebuilding Merchant Outreach Tools and Workflows',
-    category: 'Outreach Governance · Global Operations',
+    title: 'Redesigning Merchant Communications and Governance',
+    category: 'Merchant Communications · Channel Governance · Global Operations',
     period: '2022.08 — 2023.10',
     overviewLead:
-      'Frequent turnover left outreach a no-man’s land: tools went unused, channels had no effective gate, processes never settled. Nobody owned what a single merchant actually received, and no local owner was accountable for the result.',
+      'Frequent ownership changes left merchant communications fragmented: tools were underused, channel access lacked controls, and workflows were inconsistent. No team had end-to-end visibility into merchant messaging frequency, and local accountability for communication quality was unclear.',
     summary:
-      'Outreach used to be every team for itself: each team pushed policy, product, campaign and education messages through its own tools and channels, and nobody owned what a single merchant actually received or whether it worked.',
+      'Merchant communications were fragmented across policy, product, marketing, and education teams, resulting in duplicated messages, inconsistent channel usage, and limited visibility into merchant engagement.',
     tags: ['Outreach Governance', 'Process Design', 'Global Operations'],
     tallCards: true,
-    context:
-      'Tools were slow to use, caps and approvals rested on individual discipline with nothing enforced in the product, and no team agreed on what outreach was for. Merchants drowned in messages, the loudest channels became a shortcut, and nobody owned the outcome.',
     challenges: [
       {
-        tag: 'Tooling',
-        title: 'The tools sped nothing up and blocked nothing',
+        tag: 'Shared Perspective',
+        title: 'Senders saw channels, not the merchant experience',
         desc:
-          'One designed email took tens of minutes of manual editing, so output depended on headcount. Caps and approvals ran on habit and offline threads, with no effective safeguards in the product — unmanageable across teams and markets.',
+          'The people sending outreach had little visibility into how channels performed or what the overall picture looked like, so it was hard for them to empathize with what merchants actually went through.',
+        solution: {
+          title: 'Start from the merchant, then agree on shared ground rules',
+          points: [
+            'Make the reality visible: shared the current state across all teams — real bad cases, performance data and merchant feedback.',
+            'Set the bottom line: once merchant experience is damaged, the credibility of the platform and every channel suffers with it, weakening the impact of all messages. Less is more.',
+            'Build consensus on alternatives: outreach is not the only answer. Deliver important information inside merchants’ core operating journeys — for example, surfacing policy changes in the payout flow — instead of relying heavily on outreach channels.',
+            'Bring leadership in: secured leadership attention, named a POC in each market, and had them co-author the outreach rules and share governance.',
+          ],
+        },
+      },
+      {
+        tag: 'Priority & Ownership',
+        title: 'Too many messages, and nobody owned what merchants received',
+        desc:
+          'A dozen-plus teams sent through their own channels with no shared view or common standards: merchants were flooded, and high-interference channels became a shortcut to hit team metrics. Publishing rights sat with dozens of roles while no local owner was accountable for the outcome, so duplicate messages, repeated policies and unchecked product names, translations and links went straight to merchants.',
+        solution: {
+          title: 'Prioritize channels and messages, then put an owner behind every send',
+          points: [
+            'Channel priority: redefined the tiering by channel attributes, level of interruption and existing performance data.',
+            'Message priority: graded by importance × urgency — for example, transaction-blocking tasks that need action within 24 hours are exempt from frequency caps but never sent to all merchants.',
+            'Content standards: established content guidelines and co-built approval standards with Marketing, with scenario-specific templates embedded in the tool.',
+            'Ownership and safeguards: created a market-owner mechanism where each owner is accountable for local content and regularly reviews send volume and performance.',
+          ],
+        },
+      },
+      {
+        tag: 'Tooling',
+        title: 'Inefficient tools and insufficient built-in controls',
+        desc:
+          'Creating and sending outreach was inefficient and delivery was unreliable. Sending limits and approvals depended on manual checks and offline conversations, with no system-enforced safeguards to support consistent governance across markets.',
         solution: {
           title: 'Build the rules into the tool',
           points: [
-            'Editing and templates: rebuilt the editor on proven industry patterns; layouts become templates in a visual editor.',
-            'Permissions and approval: approval chain and four-eye sign-off run in-tool and are logged, not agreed offline.',
-            'Caps and quotas: frequency rules sit in the send flow — over the cap is blocked, not reminded.',
-            'Audience and channels: one rule set for audience and channels, so every team distributes and reports alike.',
-            'Data and performance: instrumented the data points, completed the dashboards, built full-funnel channel data.',
-          ],
-        },
-      },
-
-      {
-        tag: 'Message Overload',
-        title: 'More messages, fewer readers',
-        desc:
-          'A dozen-plus teams each sent their own messages, with no shared view and no common standards. In the worst cases merchants got close to a thousand in-app messages a month, yet over half opened none and announcements stayed below 1%. Outreach ran on “the more reach the better”.',
-        solution: {
-          title: 'Redefine priority and the floor',
-          points: [
-            'Rebuilt channel priority: three tiers by interruption strength — the most important notices use the strongest prompts, everyday messages lighter ones, low-interference channels stay open; each tier has a quota and a maximum display window, and over-quota requests are refused.',
-            'Rebuilt message priority: graded by importance × urgency — transaction and service messages carry no cap but never go to All, marketing and policy are capped per user per week, recruitment sits lower and also never goes to All.',
-            'Made ownership explicit: each market has one owner accountable for what it sends and how it lands, while product and product operations own only the mechanism and the tooling; Message-to-All opens to a few teams only, with a written reason and sign-off.',
-          ],
-        },
-      },
-      {
-        tag: 'Governance',
-        title: 'Many could publish, nobody owned the result',
-        desc:
-          'Publish and approval rights sat with dozens of roles across ten-plus teams, nine markets and eight channels, with no local owner accountable for the result: teams sent the same message twice, policies hit merchants again and again, and product names, translations and links went out unchecked.',
-        solution: {
-          title: 'Give each market an owner, and make approval real',
-          points: [
-            'One named owner per market with the power to say no, measured on campaign open rate and satisfaction.',
-            'Publishing, approval, ownership and execution split into four roles: publishing centralised at first, opened up later under productised permissions.',
-            'A clear approval chain — business submission, communications review, legal when needed — followed by online four-eye sign-off with a checklist.',
-            'Permissions capped by team, with a handover routine whenever the people change, and a named owner in each of the six markets plus cross-border.',
-            'Governance sits in six documents: a roles one-pager, a market-owner manual, content guidelines, message approval guidelines, an incident case library and a process-optimisation project; a second All-audience approval and online four-eye sign-off are required steps to send.',
-          ],
-        },
-      },
-      {
-        tag: 'Channel Abuse',
-        title: 'High-interference channels were used to game a metric',
-        desc:
-          'Forced popups pushed merchants to pages irrelevant to running their business, just to hit a team’s own page-visit number. Every team thought its message mattered most, so the channel was overused, drew complaints and lost its effect.',
-        solution: {
-          title: 'Say what outreach is not for, then tighten the gate',
-          points: [
-            'Principles: outreach is not a universal answer — fix the product before asking people to use it; let the feature explain itself; less is more; refine the audience; content should drive an action.',
-            'Content guidelines: four questions before sending, a subject within 10 words, and a body covering time, impact, next action and reason, with no watermarks.',
-            'A case library built from the real incidents; high-interference channels kept for the most important notices, and All-sends needing a written reason plus approval.',
-            'Redundant system messages merged or retired and templates unified, so one policy stops arriving three times.',
-            'Content guidelines, approval guidelines and the case library lock together: the library comes from three real incidents, which is why quotas, second All-audience approval and four-eye sign-off became hard rules.',
+            'Email editor and templates: redesigned the editing experience using established UX patterns and reusable templates.',
+            'Access controls and approvals: embedded role-based permissions and a documented dual-approval workflow directly into the platform.',
+            'Frequency capping: enforced message limits at the point of sending, automatically blocking requests that exceeded the cap.',
+            'Audience and channel governance: introduced standardized targeting, channel-selection, and reporting rules across teams.',
+            'Measurement and analytics: instrumented key events, built performance dashboards, and enabled end-to-end messaging funnel analysis.',
           ],
         },
       },
     ],
     responsibility:
-      'My role was to rebuild the product and its operating model together: mapping what was broken, shaping the plan with the product team, making the case to leadership for engineering capacity, and getting every market owner to land it.',
-    model: {
-      tocLabel: 'Shared foundation',
-      title: 'One shared foundation, so every market can run its own outreach',
-      subtitle: 'Product capability and operating rules built together; each market owns local execution and the merchant experience.',
-      pillars: [
-        {
-          label: 'Product capability',
-          role: 'Define and drive the build',
-          items: ['Editing and templates', 'Audience and channels', 'Permissions and approval', 'Distribution strategy', 'Data, preview and testing'],
-        },
-        {
-          label: 'Operating model',
-          role: 'One standard, stated clearly',
-          items: ['Content standards', 'Review ownership', 'Channel and audience rules', 'Market owners', 'Collaboration and review cadence'],
-        },
-      ],
-      flowTitle: 'Each market executes',
-      flowNote: 'Localisation, cross-team coordination and accountability for the result',
-      steps: [
-        { title: 'Set the objective', desc: 'Audience · necessity · action' },
-        { title: 'Localise the content', desc: 'Language · presentation · landing page' },
-        { title: 'Review content and setup', desc: 'Business sign-off · local gatekeeping' },
-        { title: 'Coordinate and publish', desc: 'Channel · audience · priority' },
-        { title: 'Review performance', desc: 'Volume · quality · business action' },
-      ],
-      loop: 'Data and usage feedback flow back: local content, scheduling and rules get adjusted, and the gaps become the next round of product requirements.',
-    },
+      'I led the end-to-end redesign of merchant communications governance: diagnosed workflow and tooling gaps, aligned priorities with Product, built the required SOPs, secured engineering support, and drove adoption across market owners.',
     metrics: [
       { label: 'Merchant-facing stability', value: '99%' },
       { label: 'Email editing time', value: '−70%' },
       { label: 'Information consistency', value: '0% → 70%' },
     ],
     outcome:
-      'Scattered channel management paths became one full-funnel SOP of 10+ checkpoints, and the case I made to leadership won engineering capacity for the rebuild and closed the gaps in the operating mechanism; the SOP was then localised for Southeast Asia and Europe/US. Result: platform stability 99%, editing time per email −70%, consistency in what a merchant receives 0% → 70%.',
+      'Consolidated fragmented channel workflows into an end-to-end SOP with 10+ checkpoints. Built the business case for engineering investment and rolled out a standardized governance framework, later adapted for Southeast Asia, Europe, and the U.S. Results: platform stability reached 99%, email editing time fell 70%, and communication consistency improved from 0% to 70%.',
     takeaway:
-      'Outreach governance starts from the merchant experience, not from another approval step: define what the business wants to achieve overall, then productise the rules and the capability to get the most out of limited attention.',
+      'Outreach governance starts from the merchant experience, not from another approval step: define what the business wants to achieve overall, then embed governance rules into product workflows to use merchants’ limited attention more effectively.',
   },
   {
     slug: 'apac-inbound-voc',
-    title: 'From Customer Voice to Product Decisions',
-    category: 'Customer Research · VOC Loop · Platform Design',
+    title: 'Turning Customer Feedback into Product Decisions',
+    category: 'Customer Research · Voice of Customer (VoC) · Workflow Design',
     period: '2023.10 — 2025.06',
     summary:
-      'Across APAC, customer problems and verbatims sat in different teams, regions and product lines: qualitative feedback and quantitative data did not check each other, and nobody could tell a one-off request from a problem worth prioritising.',
-    tags: ['Customer Research', 'VOC Operations', 'Platform Design'],
+      'Across APAC, advertiser feedback was fragmented across teams, markets, and product lines. Without combining qualitative insights with usage and performance data, it was difficult to distinguish isolated requests from systemic customer problems.',
+    tags: ['Customer Research', 'VoC Operations', 'Workflow Design'],
     context:
-      'Customer voice existed everywhere — regional interviews, sales calls, support tickets, internal product testing and performance data — but it was owned by no one, and nothing said which problems were worth solving first.',
+      'Customer feedback came from interviews, sales conversations, support tickets, product testing, and performance data, but there was no centralized intake, clear ownership, or consistent prioritization framework.',
     challenges: [
 {
         tag: 'Scattered Inputs',
-        title: 'The voice was everywhere, owned by no one',
-        desc: 'Findings sat with different teams, regions and product lines, and qualitative feedback rarely met quantitative data. Once submitted, feedback had no clear owner, status or next step, so a customer problem could not reliably reach a product decision.',
+        title: 'Fragmented feedback sources and unclear ownership',
+        desc: 'Findings sat with different teams, regions and product lines, and qualitative feedback was rarely validated against quantitative usage and performance data. Once submitted, feedback had no clear owner, status or next step, so a customer problem could not reliably reach a product decision.',
         solution: {
-          title: 'One entry point, four stages',
-          desc: 'I split VOC into collection, consolidation and validation, review, and delivery tracking, wrote the end-to-end SOP, and agreed the split across regional product marketing, customer service, sales, product teams and HQ.',
+          title: 'A centralized VoC intake and four-stage workflow',
+          desc: 'I split VoC into feedback intake; synthesis and validation; prioritization; and implementation tracking, wrote the end-to-end SOP, and agreed the split across regional product marketing, customer service, sales, product teams and HQ.',
           points: [
-            'One intake with shared statuses: needs more evidence, in review, adopted, in build, live.',
-            'Merge ownership split within and across regions, so one issue is not filed twice.',
-            'Biweekly reviews with HQ to keep every open requirement moving, plus monthly recognition for input quality rather than volume.',
+            'Centralized feedback intake with standardized statuses: evidence needed, under review, accepted, in development, and released.',
+            'Assigned clear ownership for deduplicating feedback within and across regions to prevent duplicate feature requests.',
+            'Held biweekly prioritization reviews with HQ Product and recognized high-quality, evidence-backed contributions rather than rewarding submission volume.',
           ],
         },
       },
       {
         tag: 'Operating Load',
-        title: 'Manual merging did not scale',
+        title: 'Manual feedback consolidation became a bottleneck',
         desc: 'As channels and contributors grew, searching past material, merging similar issues, chasing evidence and writing summaries became most of the work — and a few deep interviews still could not say how common a problem was.',
         solution: {
           title: 'Turn the SOP into a platform',
-          desc: 'I wrote the product requirements for a VOC platform with two core modules, and pushed an AI parsing pilot alongside it.',
+          desc: 'Defined requirements for a VoC platform with two core modules and initiated a pilot for AI-assisted feedback analysis.',
           points: [
-            'AI-assisted analysis: pool interviews, research notes, tickets and daily conversations; search past feedback, pull verbatims, cluster similar pain points and attach evidence to a requirement.',
-            'Visual dashboards: start from usage and performance data, then layer qualitative feedback and customer profiles to see where problems cluster and who to research next.',
+            'AI-assisted analysis: consolidate interview notes, research findings, support tickets, and day-to-day customer interactions; search historical feedback, extract customer quotes, cluster recurring themes, and link supporting evidence to product requirements.',
+            'Visual dashboards: enrich behavioral and performance dashboards with qualitative feedback and customer segments to identify patterns and prioritize follow-up research.',
             'Supporting operations: product naming, multilingual aliases, product mapping, source lists and quality checks on merging and evidence.',
           ],
         },
       },
       {
         tag: 'Requirement Quality',
-        title: 'Customers bring solutions, not problems',
+        title: 'Customers often request features rather than describe underlying needs',
         desc: 'A single deep interview can explain why something happens, but not how widespread it is. Without that check, a handful of feature requests turn straight into a product plan.',
         solution: {
           title: 'Verify both ways before it becomes a requirement',
-          desc: 'Qualitative work explains the scenario and cause; usage, adoption and performance data show reach and impact — and anomalies send the team back to the customer. Both had to agree before a requirement moved.',
+          desc: 'Qualitative work explains the context and root cause; usage, adoption and performance data show reach and impact. We combined both to evaluate the reach, severity, and priority of each proposed requirement, returning to customers when the signals conflicted.',
           points: [
             'Four questions per requirement: what is the customer really trying to do, why do current options fail, why was an existing capability not adopted, and would the proposed fix actually solve it.',
-            'A requirement template that demands the task, the problem, the suggested direction, the importance and verifiable evidence.',
-            'An escalation template for key accounts: business background, the real problem, the success bar, product performance and evidence.',
+            'A requirement template that demands the task, the problem, the suggested direction, business impact and supporting evidence.',
+            'An escalation template for key accounts: business background, the real problem, success criteria, product performance and evidence.',
           ],
         },
       },
       {
         tag: 'Research Depth',
         title: 'We asked about features, not the business',
-        desc: 'Interviews were framed around a preset product question. A customer naming a feature is only describing one way to solve their problem — sellers may pause ads not because of the ad product, but because stock sits in the wrong warehouse.',
+        desc: 'Interviews were framed around a preset product question. A feature request is one possible solution to an underlying customer need — advertisers may pause ads not because of the ad product, but because stock sits in the wrong warehouse.',
         solution: {
           title: 'Study the business before the product',
-          desc: 'I extended interviews from a single ad feature to business model, products and services, acquisition path, user journey and success criteria, and separated business-led from product-led research so not every interview circled one product question.',
+          desc: 'I broadened the research scope from individual ad features to advertisers’ business models, offerings, customer acquisition funnels, customer journeys, and success metrics, and separated business-led from product-led research so not every interview circled one product question.',
           points: [
             'Before an interview: read existing usage and performance data, align the customer background with Sales, then tailor the question list.',
-            'Facts data can answer are closed before the interview; the room is for causes, expectations and how customers decide.',
-            'Product questions fold into the right business interview, so one customer is not asked by five teams in turn.',
+            'Resolved factual questions using existing data before interviews, reserving interview time for motivations, decision-making processes, and unmet needs.',
+            'Integrated product-specific questions into broader business interviews to reduce duplicated outreach and respondent fatigue.',
           ],
         },
       },
     ],
     loopSummary:
-      'Four stages: collect (regional interviews, market visits, recurring support issues, context from sales), consolidate and verify (one description and classification, merging similar feedback, filling evidence gaps), review (calibrate the need, set priority, name an owner), track delivery (by status, with validation and rollout after launch). What product cannot solve becomes education, guidance or operational support.',
+      'Four stages: collect (regional interviews, market visits, recurring support issues, context from sales), consolidate and verify (one description and classification, merging similar feedback, filling evidence gaps), review (validate the underlying need, prioritize requests, and assign accountable owners), track delivery (by status, with validation and rollout after launch). Issues that did not require product changes were addressed through education, customer guidance, or operational improvements.',
     responsibility:
-      'As project owner I turned customer voice into product decisions: ran 100+ advertiser interviews to see how they actually run their business, defined the goal and first-phase scope, split the four stages across teams, set research and requirement standards, ran reviews and biweekly follow-ups, and specified the platform (AI-assisted analysis and dashboards) the loop runs on.',
+      'As the project lead, I established an end-to-end VoC process to translate customer insights into actionable product priorities: ran 100+ advertiser interviews to see how they actually run their business, defined the goal and first-phase scope, split the four stages across teams, set research and requirement standards, ran reviews and biweekly follow-ups, and specified the platform (AI-assisted analysis and dashboards) the loop runs on.',
     metrics: [
       { label: 'In-depth advertiser interviews', value: '100+' },
-      { label: 'Stages in the VOC loop', value: '4' },
-      { label: 'Shipped requirement areas', value: '4' },
+      { label: 'Stages in the VoC loop', value: '4' },
+      { label: 'Product improvement areas launched', value: '4' },
     ],
     outcome:
-      'The loop became a standing routine for regional teams: one intake, merging rules, shared statuses and biweekly reviews carried a number of requirements to launch across payment experience, campaign setup, creative reporting and lead passback; what product cannot solve becomes education or operational support. Research left interview templates and a requirement quality framework, and the platform pilot turned pain points, causes and verbatims into structured data.',
+      'The loop became a standing routine for regional teams: one intake, merging rules, shared statuses and biweekly reviews carried requirements to launch across payments, campaign setup, creative reporting, and lead conversion feedback integrations. Issues that did not require product changes were addressed through education or operational improvements. Research left interview templates and a requirement quality framework, and the VoC platform pilot structured recurring pain points, root causes, and supporting customer quotes for easier analysis and prioritization.',
     takeaway:
-      'Customer voice is worth little as a pile of feedback; it matters once it can be verified into a pattern, argued into a priority, and checked again after launch. Build the loop first — then there is something worth productising.',
-  },
-  {
-    slug: 'voc-system',
-    title: 'Building the VoC System',
-    category: 'Customer Insights · Voice of Customer',
-    period: 'To be added',
-    summary: 'Placeholder case study — details and hero image to be added.',
-    tags: [],
-    context: 'Placeholder — details to be added.',
-    challenges: [],
-    responsibility: 'Placeholder — details to be added.',
-    metrics: [],
-    outcome: 'Placeholder — details to be added.',
-    takeaway: 'Placeholder — details to be added.',
-    placeholder: true,
+      'Customer feedback creates value when it is validated, prioritized, translated into action, and re-evaluated after launch. Build the loop first — then there is something worth productizing.',
   },
   {
     slug: 'customer-service-im-chatbot',
-    title: 'Building Customer Service Live Chat and a Chatbot',
+    title: 'Launching Merchant Live Chat and Chatbot Support',
     category: 'Local Services · Customer Service',
-    period: '2025.06 — Present',
+    period: '2025.10 — 2026.04',
     summary:
-      'Customer service relied on manual handling alone: volumes and complexity kept rising, handling time and satisfaction were under pressure, and there was no live chat or chatbot capability in place.',
-    tags: ['Customer Service IM', 'Chatbot', 'Service Operations'],
+      'Drove the shift from a legacy ticket platform to real-time messaging (IM) and an intelligent chatbot, and ensured a smooth handover between the old and new tools; built the cross-team collaboration SOP and issue drill-down framework that turn user and merchant feedback into product and business improvements.',
+    tags: ['Merchant Live Chat', 'Chatbot', 'Inbound Governance', 'Service Operations'],
+    tallCards: true,
     context:
-      'Opening a direct support line would bring more feedback, but it also raised a staffing question.',
+      'Optimizing the inbound experience so issues are surfaced and resolved promptly was the core goal. Across two business lines and three markets, the work combined root-cause governance, a channel upgrade, and building merchant support from scratch.',
     challenges: [
       {
-        tag: 'Volume vs Headcount',
-        title: 'More feedback, unclear how much needs a person',
-        desc: 'More merchants would reach out through the new live channel, and it was unclear how many requests actually needed a person.',
+        tag: 'Inbound Root Causes',
+        title: 'The support queue was absorbing product problems',
+        desc:
+          'Complaints made up over half of inbound, with product and journey issues far above benchmark. Payment confirmations, order signals and dine-in voucher confusion were hard to fix in the short term, so resolution took weeks to months and the support channel became a temporary backstop.',
         solution: {
-          title: 'Let the bot take the routine questions',
-          desc: 'I built instant messaging for merchant support so sellers could reach an agent in one channel, and the chatbot resolved routine questions before they reached an agent, so manual effort did not grow with volume.',
+          title: 'Map the issues, then fix the sources',
+          points: [
+            'Produced a two-phase inbound plan with clear ownership across product fixes, process and tooling.',
+            'Ran targeted drill-downs on payments, order signals and voucher confusion, driving dashboards, clearer page messaging and improved FAQs.',
+            'Combined product and operational changes helped reduce dine-in voucher complaints substantially.',
+          ],
         },
       },
       {
-        tag: 'Measurement',
-        title: 'No shared yardstick for satisfaction',
-        desc: 'Satisfaction and handling time had to be tracked through one shared measurement, from day one of the launch.',
+        tag: 'Escalation',
+        title: 'Nobody owned the handoff across teams',
+        desc:
+          'Inbound issues spanned experience, support, transaction, creator and engineering teams, but there was no shared alert threshold, tiered SLA, impact sweep or downgraded-closure standard — and no pre-launch readiness check.',
         solution: {
-          title: 'Align the team and the measurement',
-          desc: 'I led the rollout plan and aligned product and outsourced support schedules so agents could take live requests from launch, with one way to track satisfaction and handling time.',
+          title: 'One escalation SOP with clear owners',
+          points: [
+            'Agreed the principle: customer service operations communicates early without blocking launches, supplies user verbatims and full-picture data afterwards, and the business owner owns the CPO for the specific issue.',
+            'Set up weekly CPO reporting, alert thresholds, tiered SLAs, full impact sweeps and agreed downgrade targets before closing.',
+            'Moved readiness checks into PRD and launch review, with FAQs, agent scripts and risk checks prepared in advance.',
+          ],
+        },
+      },
+      {
+        tag: 'Channel Migration',
+        title: 'Two business lines, three markets on IM',
+        desc:
+          'The offline ticket platform was slow and could not support real-time chat or self-service. Migrating two business lines across three markets to 100% IM meant balancing system stability, outsourced-support scheduling and peak moments such as live streams and holidays; the early chatbot recognized limited keywords and ignored order and user context.',
+        solution: {
+          title: 'Staged go/no-go rollout, built on shared metrics',
+          points: [
+            'Ramped both flows in stages to 100%, with go/no-go checks on stability, hourly volume, agent shifts and the business calendar, plus UAT and boundary-case rules.',
+            'Defined broad and narrow CPO, containment, satisfaction, first-response and agent-productivity metrics, and pushed for the tracking and dashboards to read them.',
+            'Iterated weekly on saved replies, translation, AI summaries and entry paths; evolved the bot from a static FAQ list into keyword detection, suggested questions, order-aware CTAs and post-resolution surveys.',
+          ],
+        },
+      },
+      {
+        tag: 'Merchant Support',
+        title: 'Merchant support had to be built from zero',
+        desc:
+          'Merchants relied on email. We had to launch a PC and app help center, move them onto tickets, and validate self-service deflection, outsourced support and a closed loop for merchant feedback.',
+        solution: {
+          title: 'Launch, measure, then fix what the data exposes',
+          points: [
+            'Launched the PC and app help center and migrated support from email to tickets, followed by a recap across traffic, self-service, outsourced operations and CSAT.',
+            'Follow-up actions: fix app survey triggers, strengthen entry points and notifications, improve FAQs for high-dissatisfaction topics, clarify policies and appeal rules, and keep agent training consistent.',
+          ],
         },
       },
     ],
     responsibility:
-      'My role was to lead the rollout plan, align product readiness with the outsourced support team, and contribute to building the live chat and chatbot capabilities.',
+      'As product operations owner for customer service, working alongside the product manager, I drove the shift from a legacy ticket platform to real-time messaging (IM) and an intelligent chatbot, then partnered with upstream and downstream teams to keep the migration smooth once the product was built. I also set up the cross-team collaboration SOP and issue drill-down framework to channel user and merchant feedback from support to the teams that could act on it. I owned the IM and chatbot rollout, outsourced-support scheduling, metrics and instrumentation, and root-cause drill-downs and recaps.',
     metrics: [
-      { label: 'CSAT', value: '+20 ppt' },
+      { label: 'Complaint rate', value: '−60%' },
       { label: 'Handling time', value: '−50%' },
-      { label: 'Chatbot containment rate', value: '50 ppt' },
+      { label: 'Live migration', value: '0 incidents' },
     ],
     outcome:
-      'CSAT rose 20 percentage points and handling time fell by half, while we received more feedback with less manual support.',
+      'Both business lines across three markets reached 100% IM on schedule, with zero incidents in the live migration. With self-service and the cross-team escalation mechanism in place, the complaint rate fell 60% and handling time dropped 50%, while inquiry volume grew without a matching rise in manual tickets. The merchant help center also launched, completing the move from email to tickets. Remaining priorities are cases that depend on external partners, low survey response and merchant resolution time, alongside stronger intent recognition and FAQ content.',
     takeaway:
-      'Live chat and the chatbot are not substitutes: self-service handles the common questions, people handle the complex ones, and the combination improves both experience and efficiency.',
+      'A new channel does not fix a broken journey. Self-service contains the routine volume, an escalation SOP fixes the root causes, and neither holds unless the metrics, the people and the rollout pace are aligned.',
+  },
+  {
+    slug: 'product-delist-gtm',
+    title: 'Driving Adoption of the Product Delist Tool',
+    category: 'Local Services · Product Operations & GTM',
+    period: '2025.09 — 2026.06',
+    summary:
+      'Drove the go-to-market for a store-level product delist tool in Indonesia’s on-demand dining business: unlocked frontline permissions, built layered GTM for BD and merchants, and turned field research into product fixes so stores could mark stockouts themselves instead of relying on platform enforcement.',
+    tags: ['Product Operations', 'Go-to-Market', 'Merchant Research', 'Adoption & Enablement'],
+    tallCards: true,
+    context:
+      'Helping stores mark stockouts themselves — rather than wait for platform enforcement — was the core goal. The tool had already launched, but adoption stayed low, so the work combined permission unblocking, layered GTM and field research.',
+    challenges: [
+      {
+        tag: 'Long-tail Stockouts',
+        title: 'Long-tail stockouts were costly to police',
+        desc:
+          'Merchant-caused stockouts kept rising, mostly from sparse store×item combinations that platform rules could not cover. Enforcement was heavy-handed — it could cut a merchant’s orders by up to 20% — yet stores had no habit of marking items themselves.',
+        solution: {
+          title: 'Fix permissions first, then build the habit',
+          points: [
+            'Default-enabled permissions and pushed them down to cashiers (activation 23% → 99%), and added item search and delist entry points.',
+            'Prioritized high-GMV, high-refund merchants, starting with the top chains that drove most of the problem.',
+            'Defined a "tried → used across stores → used well" funnel and a shared metric set to track adoption and quality.',
+          ],
+        },
+      },
+      {
+        tag: 'Layered GTM',
+        title: 'The message never reached the person holding the phone',
+        desc:
+          'The chain ran from product operations through BD, headquarters, store managers to cashiers and lost strength at every step. Store visits showed over 60% of stores did not even know the feature existed, while high staff turnover and weak headquarters follow-through made one-off training ineffective.',
+        solution: {
+          title: 'Run a layered GTM for BD, headquarters and stores',
+          points: [
+            'Equipped BD with trilingual playbooks, decks, short videos, checklists and daily/weekly performance pushes, plus a 1v1 meeting agenda and store visit lists.',
+            'Ran a repeatable top-merchant playbook — group setup, alignment, action list and follow-up — with tailored messaging and store-level data for key accounts.',
+            'Compared scalable channels (in-app messages, email, SMS, local field force) by reach and cost.',
+          ],
+        },
+      },
+      {
+        tag: 'Field Research',
+        title: 'The blocker was awareness and access, not usability',
+        desc:
+          'Merchant interviews, store visits and outbound calls pointed to the same root cause: most stores had never heard of the tool, or their app was centrally managed with no cashier-level account. Stores that did use it were mostly held back by buyer-side inventory being out of sync.',
+        solution: {
+          title: 'Turn field insights into prioritized product fixes',
+          points: [
+            'Translated findings into Q3 requirements: buyer-side inventory sync, clearer error messages, stockout alerts, regional delisting and API access for SaaS merchants.',
+            'Updated training materials to lead with scenarios and impact, and added dashboard fields on penalty loss so store managers could see the cost of inaction.',
+            'Set a clear fix sequence: sync bug first, then contact data cleanup, then owner/admin outreach and multi-channel nudges.',
+          ],
+        },
+      },
+      {
+        tag: 'Product & Data Loop',
+        title: 'Tool and platform states were out of sync',
+        desc:
+          'Platform enforcement and store-side delisting did not share state, so stores hit repeated errors when marking an item already flagged by the platform. Buyers could still order items already marked sold out, and a five-day auto-restore plus missing stockout alerts made consistent use hard.',
+        solution: {
+          title: 'Define metrics and iterate with the product team',
+          points: [
+            'Pushed product changes on permission rollout, error messaging, delist duration and in-app education surfaces, alongside API integration for SaaS chains.',
+            'Defined store penetration, weekly active rate, stockout handling rate and continuity metrics, with dashboards and daily/weekly reviews.',
+          ],
+        },
+      },
+    ],
+    responsibility:
+      'As product operations owner for the product delist tool, I led the GTM end to end — from goal setting and layered rollout to field research and the data loop. I wrote the GTM plan and merchant research conclusions, built enablement for BD, headquarters and stores, and worked with product, data and BD/AM teams to turn frontline findings into product requirements and operating SOPs.',
+    metrics: [
+      { label: 'Store penetration', value: '4.8% → 15.7%' },
+      { label: 'Permission activation', value: '23% → 99%' },
+      { label: 'MFRR gap (users)', value: '−0.41pp' },
+    ],
+    outcome:
+      'Default-on, frontline permissions took activation from 23% to 99%, and store penetration rose from 4.8% to 15.7% during the layered GTM, with top merchants reaching around 30%. In a matched descriptive comparison, stores using the tool had a 0.41pp lower merchant-caused refund rate (roughly 20% relative), and 98% of non-missed uses were timely. Mixue held its refund rate near 1.5% despite rising sales, and 77% of survey respondents rated the experience 4/5. Work remains on the buyer-side sync bug, ~8% operation errors, low continuity and the 83.5% miss rate at store×item level, alongside dashboards, regional delisting and API integration.',
+    takeaway:
+      'Launching a tool is not adoption. When the person who needs to act cannot see the feature, has no permission, or never heard of it, the highest-leverage work is unlocking access and carrying the message all the way to the shop floor — then letting field evidence decide what to fix next.',
   },
   {
     slug: 'ai-ops-workflow-migration',
-    title: 'Migrating Operations Workflows to AI',
-    category: 'AI Product Operations · Workflow Migration',
+    title: 'Redesigning Operations Workflows with AI',
+    category: 'AI Product Operations · Workflow Redesign · Change Management',
     period: '2026.01 — 2026.06',
     summary:
-      'Much of the operations work looked ready for AI, but nobody had mapped a workflow end to end: the scenes lived in individual experience, and there was no way to tell which steps AI could actually take over.',
+      'Operational teams had identified AI opportunities, but existing workflows were not fully documented. I mapped end-to-end processes to identify which tasks were suitable for automation and where human review remained necessary.',
     tags: [
       'AI Product Operations',
-      'Workflow Migration',
+      'Workflow Redesign',
       'User Enablement',
       'Continuous Optimization',
     ],
     context:
-      'Review and labelling work kept growing in volume and scenario complexity, while tools were adopted on paper but bypassed in daily work.',
+      'Quality review and labeling workloads grew more complex, while nominal tool adoption masked limited integration into day-to-day workflows.',
     challenges: [
 {
         tag: 'Depth of Use',
-        title: 'Everyone had the tool, few used it deeply',
-        desc: 'Tool penetration was 100%, but depth was shallow: some analysts ran fewer than 100 queries a year, and more than ten routine steps still ran on documents and manual handoffs.',
+        title: 'High tool access, low meaningful usage',
+        desc: 'Tool access reached 100%, but usage depth remained low: some analysts ran fewer than 100 queries a year, and more than ten routine steps still ran on documents and manual handoffs.',
         solution: {
           title: 'Map the work, not the tool',
-          desc: 'I interviewed operators one by one and broke each workflow into action, pain point, frequency, effort and opportunity, so every scenario carried numbers: how often it ran, how many cases, how long it took and how many people it held.',
+          desc: 'I interviewed operators one by one and broke each workflow into action, pain point, frequency, effort and opportunity, documenting each use case by frequency, case volume, cycle time, staffing requirements, and automation potential.',
         },
       },
       {
         tag: 'Process Gaps',
-        title: 'The process never lived in the system',
-        desc: 'Review standards were written per site: thirteen documents across six sites for one review domain, refreshed three to four times a month by a full-time person, with no way to confirm they were accurate. Relabelling for rechecks meant pulling data across systems, 400–600 cases a week.',
+        title: 'Critical workflows were managed outside the platform',
+        desc: 'Review criteria were maintained separately across six sites in 13 documents, requiring updates three to four times per month and substantial manual maintenance, with limited version control or validation. Re-review workflows required manual data extraction across systems and relabeling of 400–600 cases per week.',
         solution: {
-          title: 'Translate offline SOPs into product capability',
-          desc: 'Entry and exit standards that lived in documents became upload fields, on-page guidance and platform checks; where productisation was not possible yet, the offline process ran first to prove feasibility before it entered the backlog.',
+          title: 'Embed SOP requirements into product workflows',
+          desc: 'Translated documented entry and exit criteria into structured fields, in-product guidance, and automated validation checks. Where immediate automation was not feasible, piloted standardized manual workflows before adding requirements to the product backlog.',
         },
       },
       {
         tag: 'Migration Risk',
-        title: 'Switching the workflow is riskier than adding features',
-        desc: 'An earlier analytics tool launched without aligning expectations or explaining its value; operators kept their workarounds and adoption stalled. AI chains add model uncertainty, and modules only work if their granularity and handoffs are aligned first.',
+        title: 'Workflow migration requires change management, not just features',
+        desc: 'An earlier analytics tool launched without aligning expectations or explaining its value; operators kept their workarounds and adoption stalled. AI-powered workflows introduce model variability and depend on well-defined task boundaries, inputs, outputs, and handoff protocols.',
         solution: {
-          title: 'Manage the handover on both sides of launch',
-          desc: 'Before launch: study the existing workflow and templates, align what each module passes on, and agree scope, owners and timeline. After launch: training, usage tracking, feedback and iteration run together.',
+          title: 'Drive adoption before and after launch',
+          desc: 'Pre-launch: map existing workflows and templates, define module interfaces and handoff requirements, and align scope, owners, and milestones. Post-launch: combine training, adoption monitoring, feedback collection, and iterative improvement.',
         },
       },
       {
         tag: 'Data Visibility',
         title: 'No one could see how the tools were used',
-        desc: 'Most new tools had no tracking and no underlying tables, so usage was invisible: whether a tool worked could only be guessed, and improvement could not be driven by data.',
+        desc: 'Most new tools lacked event instrumentation and accessible usage data, limiting our ability to measure adoption, effectiveness, and opportunities for improvement.',
         solution: {
-          title: 'Define the metrics, then ask for the tracking',
-          desc: 'Metrics were set per tool across performance, penetration and satisfaction — volume and accuracy for the sample library, turnaround and coverage for review, automatic-decision and human-review rates for agents — plus dashboards by team and tool.',
+          title: 'Define success metrics and instrument the workflow',
+          desc: 'Metrics were set per tool across performance, adoption and satisfaction — volume and accuracy for the sample library, turnaround and coverage for review, AI automation rate, human escalation rate, and human-review coverage — plus dashboards by team and tool.',
         },
       },
     ],
     responsibility:
-      'My role was to interview operators about how the work really runs, break the ten high-frequency workflows apart, name the scenes AI could take over, then work with the algorithm and engineering teams to rebuild those workflows with agents, drive the feature build and roll the tools out to the operations team.',
+      'My role was to interview operators about how the work really runs, decompose ten high-frequency workflows into discrete tasks, identify automation candidates, and partner with ML and Engineering teams to design AI-assisted workflows, define requirements, and drive operational adoption.',
     metrics: [
       { label: 'High-frequency workflows mapped', value: '10' },
-      { label: 'Requirements with a named owner', value: '10' },
-      { label: 'AI product lines supported at rollout', value: '4' },
+      { label: 'Prioritized workflow improvement requirements', value: '10' },
+      { label: 'AI workflows supported at rollout', value: '4' },
     ],
     outcome:
-      'The discovery report broke ten workflows down end to end and became ten requirements with named owners; the launch framework and the four-tool metric table became the team standard; four AI product lines ran through training, tracking and interviews on one linked SOP (sample library → agents → evaluation → case library). Final efficiency gains are still being validated.',
+      'Mapped ten end-to-end workflows into actionable product requirements and established a common launch and measurement framework. Supported the rollout of four AI workflows through training, adoption tracking, and user feedback. Efficiency outcomes remain under validation.',
     takeaway:
       'The value of an AI tool depends less on what it can do than on how well the old workflow is handed over: expectations, standards, data and feedback have to be connected first, or the tool is simply bypassed.',
     loopSummary:
-      'Day to day the loop is: watch the core metrics on the dashboards, read the good and bad cases, turn good cases into templates on the platform, run regular user interviews and a quarterly satisfaction survey, then feed the result back into the SOP and the next product iteration.',
+      'Day to day the loop is: monitor key workflow metrics, review successful and failed cases, standardize effective patterns into reusable templates, conduct regular user interviews, and run quarterly satisfaction surveys — then feed the results back into the SOP and the next product iteration.',
   },
 ];
 
-// Homepage reading order: Germany launch, APAC advertiser research and the EU overview first.
+// Homepage reading order: Germany launch, APAC advertiser research and the Europe overview first.
 const projectOrder = [
   'product-marketing-eu',
   'apac-inbound-voc',
@@ -735,8 +790,8 @@ const projectOrder = [
   'seller-academy-platforms',
   'seller-outreach-system',
   'customer-service-im-chatbot',
+  'product-delist-gtm',
   'ai-ops-workflow-migration',
-  'voc-system',
 ];
 
 export const projects: Project[] = projectOrder.map(
@@ -745,15 +800,15 @@ export const projects: Project[] = projectOrder.map(
 
 export const approach = [
   {
-    title: 'Start with the advertiser’s business',
+    title: 'Start with the customer’s business problem',
     text: 'Use client conversations and industry research to understand business models, product mix, promotional calendars, and operating constraints.',
   },
   {
-    title: 'Connect strategy with execution',
+    title: 'Turn insights into measurable execution',
     text: 'Translate insights into campaign optimization, budget decisions, product positioning, launch plans, and education that teams can use.',
   },
   {
-    title: 'Build practices that can scale',
+    title: 'Build repeatable, scalable systems',
     text: 'Turn working solutions into shared tools, educational resources, and reusable working practices through collaboration across teams.',
   },
 ];

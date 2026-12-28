@@ -5,3 +5,5 @@ dist/
 .DS_Store
 *.log
 generated-videos/
+generated-images/
+dist-preview/

@@ -4,6 +4,7 @@ import {
   ProjectDetail,
   ResumeView,
 } from '@/components/PortfolioViews';
+import { parseHash } from '@/data/navigation';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { LanguageSwitch } from '@/components/LanguageSwitch';
 import { ArrowUpRight } from 'lucide-react';
@@ -23,9 +24,10 @@ export default function Page() {
     typeof window === 'undefined' ? '' : window.location.hash.slice(1),
   );
   const [active, setActive] = useState('about');
-  const isResume = hash === 'resume';
-  const project = hash.startsWith('project/')
-    ? allProjects.find(item => item.slug === hash.slice(8).split('/')[0])
+  const parsed = parseHash(hash);
+  const isResume = parsed.path === 'resume';
+  const project = parsed.path.startsWith('project/')
+    ? allProjects.find(item => item.slug === parsed.path.slice(8).split('/')[0])
     : undefined;
   const isDetail = isResume || !!project;
 
@@ -44,7 +46,7 @@ export default function Page() {
   }, [project?.title, isResume, t.resumeSummary, profile.role, profile.name, profile.intro]);
 
   useEffect(() => {
-    const caseSection = hash.split('/')[2];
+    const caseSection = parsed.section;
     if (caseSection && project) {
       document
         .getElementById(caseSection)
@@ -52,11 +54,15 @@ export default function Page() {
     } else if (isDetail) {
       document.getElementById('main-content')?.focus({ preventScroll: true });
       window.scrollTo({ top: 0, behavior: 'instant' });
-    } else if (hash.startsWith('projects/'))
+    } else if (parsed.path.startsWith('projects/'))
       document
         .getElementById('projects')
         ?.scrollIntoView({ behavior: 'instant', block: 'start' });
-    else if (hash)
+    else if (parsed.path.startsWith('experience/')) {
+      document
+        .getElementById(`experience-${parsed.path.slice('experience/'.length)}`)
+        ?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    } else if (hash)
       document
         .getElementById(hash)
         ?.scrollIntoView({ behavior: 'instant', block: 'start' });
@@ -97,9 +103,9 @@ export default function Page() {
       {isDetail && <div className="floating-language"><LanguageSwitch /></div>}
       {project ? (
         project.slug === 'eu-business-zero-to-one' ? (
-          <EuBusinessDetail project={project} />
+          <EuBusinessDetail project={project} from={parsed.from} />
         ) : (
-          <ProjectDetail project={project} />
+          <ProjectDetail project={project} from={parsed.from} />
         )
       ) : isResume ? (
         <ResumeView />

@@ -1,12 +1,14 @@
 import type { Project } from '@/data/portfolio';
 import { getNextProjectSlug } from '@/data/projectOrder';
+import { parseHash, projectHref, type ReturnContext } from '@/data/navigation';
 import { DetailToc, type TocItem } from './DetailToc';
 import { ProjectExplorer } from './ProjectExplorer';
 import { ChallengeCards } from './ChallengeCards';
 import { ProjectModel } from './ProjectModel';
+import { BackLink } from './BackLink';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Calendar, ChevronDown, Printer, Quote } from 'lucide-react';
-import { useId, useState } from 'react';
+import { useEffect, useId, useState } from 'react';
 import type { experiences as ExperienceData } from '@/data/portfolio';
 
 function ProjectMetrics({ items }: { items: Project['metrics'] }) {
@@ -19,10 +21,26 @@ function ProjectMetrics({ items }: { items: Project['metrics'] }) {
   );
 }
 
-function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[number]; projects: Project[] }) {
+function ExperienceRow({
+  item,
+  projects,
+  experienceIndex,
+  focusIndex,
+}: {
+  item: (typeof ExperienceData)[number];
+  projects: Project[];
+  experienceIndex: number;
+  focusIndex: number | null;
+}) {
   const { t } = useLanguage();
   const [expanded, setExpanded] = useState(false);
   const detailsId = useId();
+  const from = { type: 'experience' as const, index: experienceIndex };
+
+  useEffect(() => {
+    if (focusIndex === experienceIndex) setExpanded(true);
+  }, [focusIndex, experienceIndex]);
+
   const related = (item.projectSlugs ?? [])
     .map(slug => projects.find(project => project.slug === slug))
     .filter((project): project is Project => project !== undefined && !project.placeholder);
@@ -36,7 +54,7 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
   const leftover = related.filter(project => !linkedSlugs.has(project.slug));
   const hasDetails = item.highlights.length > 0 || leftover.length > 0;
   return (
-    <article className={`experience-row${expanded ? ' is-expanded' : ''}`}>
+    <article id={`experience-${experienceIndex}`} className={`experience-row${expanded ? ' is-expanded' : ''}`}>
       <p className="period">{item.period}</p>
       <div className="experience-body">
         <div className="experience-heading">
@@ -63,7 +81,7 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
                   <li key={text}>
                     {text}
                     {(linkMap.get(index) ?? []).map(project => (
-                      <a className="experience-inline-link" key={project.slug} href={`#project/${project.slug}`}>
+                      <a className="experience-inline-link" key={project.slug} href={projectHref(project.slug, from)}>
                         {t.viewDetail}<ArrowUpRight size={12} aria-hidden="true" />
                       </a>
                     ))}
@@ -76,7 +94,7 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
                 <span className="experience-projects-label">{t.relatedProjects}</span>
                 <div className="experience-projects-links">
                   {leftover.map(project => (
-                    <a className="experience-project-link" key={project.slug} href={`#project/${project.slug}`}>
+                    <a className="experience-project-link" key={project.slug} href={projectHref(project.slug, from)}>
                       {project.title}<ArrowUpRight size={13} aria-hidden="true" />
                     </a>
                   ))}
@@ -93,6 +111,20 @@ function ExperienceRow({ item, projects }: { item: (typeof ExperienceData)[numbe
 export function HomeContent() {
   const { t, content: { profile, projects, experiences, education } } = useLanguage();
   const visibleProjects = projects.filter(item => !item.placeholder);
+  const [focusIndex, setFocusIndex] = useState<number | null>(() => {
+    const { path } = parseHash(window.location.hash);
+    return path.startsWith('experience/') ? Number(path.slice(11)) : null;
+  });
+
+  useEffect(() => {
+    const applyHash = () => {
+      const { path } = parseHash(window.location.hash);
+      setFocusIndex(path.startsWith('experience/') ? Number(path.slice(11)) : null);
+    };
+    applyHash();
+    window.addEventListener('hashchange', applyHash);
+    return () => window.removeEventListener('hashchange', applyHash);
+  }, []);
   return (
     <>
       <section id="about" className="content-section about-section">
@@ -119,13 +151,25 @@ export function HomeContent() {
               <h3>{t.bytedanceGroup}</h3>
             </div>
             <div className="experience-group-roles">
-              {experiences.filter(item => item.group === 'bytedance').map(item => (
-                <ExperienceRow item={item} projects={projects} key={item.period} />
+              {experiences.map((item, index) => item.group === 'bytedance' && (
+                <ExperienceRow
+                  item={item}
+                  projects={projects}
+                  experienceIndex={index}
+                  focusIndex={focusIndex}
+                  key={item.period}
+                />
               ))}
             </div>
           </div>
-          {experiences.filter(item => item.group !== 'bytedance').map(item => (
-            <ExperienceRow item={item} projects={projects} key={item.period} />
+          {experiences.map((item, index) => item.group !== 'bytedance' && (
+            <ExperienceRow
+              item={item}
+              projects={projects}
+              experienceIndex={index}
+              focusIndex={focusIndex}
+              key={item.period}
+            />
           ))}
         </div>
       </section>
@@ -167,7 +211,7 @@ export function HomeContent() {
   );
 }
 
-export function ProjectDetail({ project }: { project: Project }) {
+export function ProjectDetail({ project, from }: { project: Project; from: ReturnContext }) {
   const { t, content: { projects } } = useLanguage();
   const parent = projects.find(item => item.slug === project.parentSlug);
   const nextSlug = getNextProjectSlug(project.slug);
@@ -181,13 +225,7 @@ export function ProjectDetail({ project }: { project: Project }) {
     <main className="detail-layout" id="main-content" tabIndex={-1}>
       <DetailToc items={tocItems} hashPrefix={`#project/${project.slug}`} />
       <div className="detail-body">
-        <a
-          className="text-link back-link"
-          href={parent ? `#project/${parent.slug}` : '#projects'}
-        >
-          <ArrowLeft size={17} />{' '}
-          {parent ? t.backEu : t.backProjects}
-        </a>
+        <BackLink from={from} parentSlug={parent?.slug} />
         <header className="detail-header">
           <div className="detail-meta project-detail-meta">
             <span className="detail-meta-item"><Calendar size={12} aria-hidden="true" /> {t.rolePeriod}: {project.period}</span>
@@ -207,7 +245,7 @@ export function ProjectDetail({ project }: { project: Project }) {
         <div className="detail-content">
           <section id="challenge">
             <h2>{t.challengesSolutions}</h2>
-            <p>{project.context}</p>
+            {project.context ? <p>{project.context}</p> : null}
             <ChallengeCards
               key={project.slug}
               tall={project.tallCards}
@@ -243,7 +281,9 @@ export function ProjectDetail({ project }: { project: Project }) {
           </a>
           <a
             className="text-link"
-            href={`#project/${parent?.slug ?? nextSlug}`}
+            href={parent
+              ? projectHref(parent.slug, { type: 'project', slug: project.slug })
+              : `#project/${nextSlug}`}
           >
             {parent ? t.exploreEu : t.nextCase}{' '}
             <ArrowRight size={16} />

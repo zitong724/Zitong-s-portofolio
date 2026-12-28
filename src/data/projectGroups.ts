@@ -22,7 +22,7 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
       en: 'Process design, tooling and service build-out — from outreach systems to AI-assisted operations and a customer support stack built from zero.',
       zh: '流程设计、工具与服务搭建——从触达体系到 AI 辅助运营，以及从零搭起的客服体系。',
     },
-    slugs: ['seller-outreach-system', 'ai-ops-workflow-migration', 'customer-service-im-chatbot'],
+    slugs: ['seller-outreach-system', 'ai-ops-workflow-migration', 'customer-service-im-chatbot', 'product-delist-gtm'],
   },
   {
     id: 'client-operations-industry-insight',
@@ -50,7 +50,7 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
   },
 ];
 
-/** 扁平后的项目展示顺序（P1–P9） */
+/** 扁平后的项目展示顺序（P1–P10） */
 export const PROJECT_ORDER: string[] = PROJECT_GROUPS.flatMap(group => group.slugs);
 
 /** 某个项目在首页的连续编号（从 1 开始） */

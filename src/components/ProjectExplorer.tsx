@@ -1,4 +1,5 @@
 import { PROJECT_GROUPS, PROJECT_ORDER, getProjectNumber } from '@/data/projectGroups';
+import { projectHref } from '@/data/navigation';
 import { getProjectImage } from '@/data/projectImages';
 import type { Project } from '@/data/portfolio';
 import { useLanguage } from '@/i18n/LanguageContext';
@@ -142,7 +143,7 @@ export function ProjectExplorer({ projects }: { projects: Project[] }) {
               <a
                 className="project-row"
                 key={item.slug}
-                href={`#project/${item.slug}`}
+                href={projectHref(item.slug, { type: 'projects', group: active === ALL ? null : active })}
                 aria-labelledby={`project-title-${item.slug}`}
               >
                 <div className={`project-cover ${image ? 'project-cover-image' : `project-cover-${number % 3}`}`} aria-hidden="true">

@@ -14,6 +14,8 @@ import productMarketingEn from '@/assets/product-marketing-eu.webp';
 import productMarketingZh from '@/assets/product-marketing-eu.zh.webp';
 import aiOpsEn from '@/assets/ai-ops-workflow-migration.webp';
 import aiOpsZh from '@/assets/ai-ops-workflow-migration.zh.webp';
+import productDelistEn from '@/assets/product-delist-gtm.webp';
+import productDelistZh from '@/assets/product-delist-gtm.zh.webp';
 import type { Language } from '@/i18n/LanguageContext';
 
 interface ProjectImage {
@@ -36,6 +38,7 @@ const projectImages: Record<string, Record<Language, ProjectImage>> = {
   'customer-service-im-chatbot': { en: image(customerServiceEn), zh: image(customerServiceZh) },
   'product-marketing-eu': { en: image(productMarketingEn), zh: image(productMarketingZh) },
   'ai-ops-workflow-migration': { en: image(aiOpsEn), zh: image(aiOpsZh) },
+  'product-delist-gtm': { en: image(productDelistEn), zh: image(productDelistZh) },
 };
 
 export function getProjectImage(slug: string, language: Language): ProjectImage | undefined {

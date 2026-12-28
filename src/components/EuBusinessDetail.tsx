@@ -1,12 +1,14 @@
 import { useLanguage } from '@/i18n/LanguageContext';
 import type { Project } from '@/data/portfolio';
+import type { ReturnContext } from '@/data/navigation';
 import { getNextProjectSlug } from '@/data/projectOrder';
 import { ChallengeCards } from './ChallengeCards';
+import { BackLink } from './BackLink';
 import { DetailToc, type TocItem } from './DetailToc';
 import { ArrowLeft, ArrowRight, Calendar, Quote } from 'lucide-react';
 import './euBusiness.css';
 
-export function EuBusinessDetail({ project }: { project: Project }) {
+export function EuBusinessDetail({ project, from }: { project: Project; from: ReturnContext }) {
   const { t, content: { euOverview } } = useLanguage();
   const tocItems: TocItem[] = [
     { id: 'challenge', label: t.challengesSolutions },
@@ -18,9 +20,7 @@ export function EuBusinessDetail({ project }: { project: Project }) {
     <main className="detail-layout eu-detail" id="main-content" tabIndex={-1}>
       <DetailToc items={tocItems} hashPrefix={`#project/${project.slug}`} />
       <div className="detail-body">
-        <a className="text-link back-link" href="#projects">
-          <ArrowLeft size={17} /> {t.backProjects}
-        </a>
+        <BackLink from={from} />
         <header className="detail-header">
           <div className="detail-meta eu-detail-meta">
             <span className="detail-meta-item"><Calendar size={12} aria-hidden="true" /> {t.rolePeriod}: {project.period}</span>
