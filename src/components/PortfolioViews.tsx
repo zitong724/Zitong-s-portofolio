@@ -111,6 +111,8 @@ function ExperienceRow({
 export function HomeContent() {
   const { t, content: { profile, projects, experiences, education } } = useLanguage();
   const visibleProjects = projects.filter(item => !item.placeholder);
+  const [aboutExpanded, setAboutExpanded] = useState(false);
+  const aboutDetailsId = useId();
   const [focusIndex, setFocusIndex] = useState<number | null>(() => {
     const { path } = parseHash(window.location.hash);
     return path.startsWith('experience/') ? Number(path.slice(11)) : null;
@@ -134,9 +136,19 @@ export function HomeContent() {
           <span className="heading-rule" />
         </div>
         <div className="about-paragraphs">
-          {profile.about.map(text => (
+          {profile.about.slice(0, 1).map(text => (
             <p className="intro-paragraph" key={text}>{text}</p>
           ))}
+          {profile.about.length > 1 && <>
+            <div id={aboutDetailsId} hidden={!aboutExpanded} style={{ marginTop: 16 }}>
+              {profile.about.slice(1).map(text => (
+                <p className="intro-paragraph" key={text}>{text}</p>
+              ))}
+            </div>
+            <button className="disclosure-button about-disclosure" type="button" aria-expanded={aboutExpanded} aria-controls={aboutDetailsId} onClick={() => setAboutExpanded(value => !value)}>
+              {aboutExpanded ? t.hideDetails : t.viewDetails}<ChevronDown size={15} aria-hidden="true" />
+            </button>
+          </>}
         </div>
       </section>
       <section id="experience" className="content-section">
