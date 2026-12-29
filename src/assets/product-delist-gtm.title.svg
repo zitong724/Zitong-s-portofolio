@@ -4,10 +4,10 @@
 <rect x="105" y="195" width="880" height="570" fill="#f7f3ef" filter="url(#feather)"/>
 <rect x="132" y="225" width="825" height="505" fill="#f7f3ef"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<text x="146" y="268" fill="#15191e" font-size="70" font-weight="800" letter-spacing="-2.4">Driving Adoption</text>
-<text x="146" y="346" fill="#15191e" font-size="70" font-weight="800" letter-spacing="-2.4">of the Product</text>
-<text x="146" y="424" fill="#15191e" font-size="70" font-weight="800" letter-spacing="-2.4">Hide Tool among</text>
-<text x="146" y="502" fill="#15191e" font-size="70" font-weight="800" letter-spacing="-2.4">Dining merchants</text>
+<text x="146" y="285" fill="#15191e" font-size="68" font-weight="700" letter-spacing="-1.8">Driving Adoption</text>
+<text x="146" y="368" fill="#15191e" font-size="68" font-weight="700" letter-spacing="-1.8">of the Product</text>
+<text x="146" y="451" fill="#15191e" font-size="68" font-weight="700" letter-spacing="-1.8">Hide Tool among</text>
+<text x="146" y="534" fill="#15191e" font-size="68" font-weight="700" letter-spacing="-1.8">Dining merchants</text>
 <rect x="145" y="653" width="57" height="7" fill="#245ba7"/>
 <text x="146" y="687" font-size="24" font-weight="400" letter-spacing="-.2" fill="#1d232b">From launch to store-level habit.</text>
 </g>
