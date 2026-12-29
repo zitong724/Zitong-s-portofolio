@@ -83,7 +83,7 @@ export const experiences: Experience[] = [
     achievement: 'Launched Seller Academy websites across nine markets, increasing merchant CSAT by 60% and Academy content engagement by 12%.',
     highlights: [
       'GTM and request management: built the PSO team’s go-to-market SOP and product request management process, standardizing how requests are captured, prioritized and tracked.',
-      'Merchant communications: redesigned outreach tooling and workflows, reducing email editing time by 70% while standardizing request intake, approvals, and incident handling across regional teams.',
+      'Rebuilt Merchant Outreach System: redesigned outreach tooling and workflows, reducing email editing time by 70% while standardizing request intake, approvals, and incident handling across regional teams.',
       'Seller education platforms: launched and optimized nine Seller Academy sites, improving CSAT by 60% and increasing Academy content engagement by 12%.',
     ],
     clients: [] as string[],
