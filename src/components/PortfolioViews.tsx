@@ -108,6 +108,13 @@ function ExperienceRow({
   );
 }
 
+function highlightAbout(text: string) {
+  const terms = /(product marketing initiatives|go-to-market strategies|understanding how a customer’s business operates|operating processes|cross-functional rollouts|产品营销工作|产品推广策略|理解客户的业务模式、增长目标和实际运营约束|流程设计|跨团队推广)/gi;
+  return text.split(terms).map((part, index) =>
+    index % 2 === 1 ? <span key={index} style={{ color: 'var(--hero-blue)' }}>{part}</span> : part
+  );
+}
+
 export function HomeContent() {
   const { t, content: { profile, projects, experiences, education } } = useLanguage();
   const visibleProjects = projects.filter(item => !item.placeholder);
@@ -142,7 +149,7 @@ export function HomeContent() {
           {profile.about.length > 1 && <>
             <div id={aboutDetailsId} hidden={!aboutExpanded} style={{ marginTop: 16 }}>
               {profile.about.slice(1).map(text => (
-                <p className="intro-paragraph" key={text}>{text}</p>
+                <p className="intro-paragraph" key={text}>{highlightAbout(text)}</p>
               ))}
             </div>
             <button className="disclosure-button about-disclosure" type="button" aria-expanded={aboutExpanded} aria-controls={aboutDetailsId} onClick={() => setAboutExpanded(value => !value)}>
