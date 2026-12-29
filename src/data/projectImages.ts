@@ -1,3 +1,5 @@
+import researchEn from '@/assets/client-business-research.title.svg';
+import researchZh from '@/assets/client-business-research.zh.title.svg';
 import euBusinessEn from '@/assets/eu-business-zero-to-one.title.svg';
 import euBusinessZh from '@/assets/eu-business-zero-to-one.zh.title.svg';
 import outreachEn from '@/assets/seller-outreach-system.title.svg';
@@ -30,6 +32,7 @@ const image = (src: string): ProjectImage => ({
 });
 
 const projectImages: Record<string, Record<Language, ProjectImage>> = {
+  'client-business-research': { en: image(researchEn), zh: image(researchZh) },
   'eu-business-zero-to-one': { en: image(euBusinessEn), zh: image(euBusinessZh) },
   'seller-outreach-system': { en: image(outreachEn), zh: image(outreachZh) },
   'apac-inbound-voc': { en: image(apacEn), zh: image(apacZh) },

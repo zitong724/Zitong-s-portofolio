@@ -69,8 +69,8 @@ export const experiences: Experience[] = [
       'Product GTM & adoption: established launch readiness criteria, market-level adoption targets, and standardized GTM playbooks across APAC. Built a Voice of Customer (VoC) process later adopted by global teams and partnered cross-functionally to inform 12+ product iterations.',
     ],
     clients: [] as string[],
-    projectSlugs: ['apac-inbound-voc'],
-    projectLinks: [{ highlight: 2, slug: 'apac-inbound-voc' }],
+    projectSlugs: ['client-business-research', 'apac-inbound-voc'],
+    projectLinks: [{ highlight: 0, slug: 'client-business-research' }, { highlight: 2, slug: 'apac-inbound-voc' }],
   },
   {
     period: '2022.04 — 2023.10',
@@ -193,6 +193,7 @@ export interface Project {
   overviewLead?: string;
   tags: string[];
   context?: string;
+  research?: { conclusion: string; reading: string; briefs: { title: string; points: string[] }[] };
   challenges: ProjectChallenge[];
   responsibility: string;
   metrics?: { label: string; value: string }[];
@@ -207,6 +208,94 @@ export interface Project {
 }
 
 const projectEntries: Project[] = [
+  {
+    slug: 'client-business-research',
+    title: 'Understand Clients’ Businesses Before Selling Solutions',
+    category: 'TikTok Ads APAC · Client Solutions & Sales Enablement',
+    period: '2024 — 2025',
+    summary: 'Why would a clothing shop pause ads just as orders took off? I led research across six business models in Asia Pacific to help sales teams tailor recommendations to inventory, staffing and how each client earns revenue.',
+    tags: ['Industry Research', 'Client Solutions', 'Sales Enablement'],
+    overviewLead: 'Our sales guides explained how each ad product worked, but left advertisers to figure out where it fit in their business. We changed the starting question from “Which features do you use?” to “How does a customer find you, decide to buy and complete a purchase?”',
+    responsibility: 'As regional product marketing lead for small and medium-sized businesses at TikTok Ads, I designed the research process with our strategy team. I led product marketers in working with local sales teams to translate interviews into industry guides and product requests.',
+    challenges: [
+      {
+        tag: 'Marketing expertise', title: 'Limited marketing support',
+        desc: 'Many small business owners juggle several roles. A list of ad features leaves them to work out where advertising fits into their day.',
+        solution: { title: 'Explain the benefit in their terms', desc: 'Start with a familiar decision. If a clinic has open slots next week, show how ads could reach nearby customers and how staff could measure success by counting visits.' },
+      },
+      {
+        tag: 'Budget & ROI', title: 'Tight budgets and pressure for quick returns',
+        desc: 'Small advertisers watch costs closely. If they see no extra sales in the first few days, they may pause spending.',
+        solution: { title: 'Estimate affordable spend and ROI', desc: 'Map the sales cycle and payment timing. Subtract product costs, fees, fulfillment and target profit from order value to estimate the maximum ad spend per sale. Model likely budgets and returns at different conversion rates.' },
+      },
+      {
+        tag: 'Tools & data', title: 'Different tools and data systems',
+        desc: 'A large advertiser may have a dedicated CRM. A small shop might manage inquiries in a messaging app and track orders in a spreadsheet. Each setup captures different data.',
+        solution: { title: 'Fit ads into the tools clients use', desc: 'Ask the owner to walk through a sale. Identify where leads arrive, which fields staff record and which conversion signals they can share. Then plan how leads enter that workflow and where integrations are needed.' },
+      },
+    ],
+    research: {
+      conclusion: 'In-depth industry research can help answer all three questions and more.',
+      reading: 'Additional reading · Six industry briefs',
+      briefs: [
+        {
+          "title": "Fashion retail",
+          "points": [
+            "Fast trend cycles and frequent launches make video production and livestream staffing a constraint.",
+            "One small shop paused ads when orders surged because staff tracked stock by hand.",
+            "A cross-border seller tested popular Vietnamese designs in small batches in Thailand before increasing inventory."
+          ]
+        },
+        {
+          "title": "Travel and hospitality",
+          "points": [
+            "Hotel bookings through travel platforms carry commissions. Direct bookings help protect margins.",
+            "Room upgrades, dining and spa visits can add value beyond the nightly rate.",
+            "In Southeast Asia, paydays, school breaks and travel fairs shape when travelers book."
+          ]
+        },
+        {
+          "title": "Beauty clinics",
+          "points": [
+            "Distance matters. A nearby prospect is more likely to make it to an appointment.",
+            "Clinics with staff available to reply can use messaging. Forms help busy teams screen inquiries.",
+            "A trial visit, a purchase and a repeat booking each reveal more about customer value than the initial inquiry."
+          ]
+        },
+        {
+          "title": "Financial services",
+          "points": [
+            "Banks use web forms to collect the details needed to assess eligibility.",
+            "For brokerages, a first trade gives a clearer signal of customer value than an app install.",
+            "Long sales cycles make expected lifetime value a useful guide to affordable acquisition costs."
+          ]
+        },
+        {
+          "title": "Recruitment",
+          "points": [
+            "Job platforms need to attract candidates and reach employers who buy recruiting services.",
+            "On the employer side, a lead’s value depends on whether it reaches a hiring decision-maker.",
+            "Contracts can take months to close. Renewals help reveal the long-term value of each account."
+          ]
+        },
+        {
+          "title": "Affiliate marketing in Japan",
+          "points": [
+            "Affiliate agencies earn the difference between the payout for an agreed action and the cost of acquiring it.",
+            "A click on a comparison page can lead to a consultation well before a paid subscription.",
+            "When an account reports only button clicks, the agency cannot tell which campaigns led to a payout from that signal alone."
+          ]
+        }
+      ],
+    },
+    metrics: [
+      { label: 'Industry Playbooks', value: '4' },
+      { label: 'Revenue growth YoY*', value: '+134.4%' },
+      { label: 'Active advertiser growth YoY (sales accounts)*', value: '+84.2%' },
+    ],
+    outcome: "* Both growth rates refer to one anonymized industry (Industry X). Market opportunities and other factors contributed to the growth. The research’s individual contribution was not measured.",
+    takeaway: 'Before pitching a solution, I like to ask advertisers, “What’s the biggest challenge your business faces right now?” That question matters even more when every dollar counts. Once I understand the problem, we can discuss how our product might help and whether it’s worth the investment.',
+  },
   {
     slug: 'eu-business-zero-to-one',
     title: 'Building TikTok’s European Ads Business from the Ground Up',
@@ -799,6 +888,7 @@ const projectEntries: Project[] = [
 
 // Homepage reading order: Germany launch, APAC advertiser research and the Europe overview first.
 const projectOrder = [
+  'client-business-research',
   'product-marketing-eu',
   'apac-inbound-voc',
   'eu-business-zero-to-one',

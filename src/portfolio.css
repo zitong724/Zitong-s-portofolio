@@ -68,6 +68,7 @@ body { background: var(--paper); color: var(--ink); }
 .experience-achievement { font-size: 13.5px; color: var(--ink); font-weight: 400; line-height: 1.8; margin-top: 8px; max-width: 640px; }
 .job-location { color: var(--muted); font-size: 10px; margin-top: 4px; }
 .experience-highlights { display: grid; gap: 11px; margin-top: 18px !important; color: var(--muted); font-size: 13px; line-height: 1.9; }
+.experience-highlights strong { font-weight: 700; color: var(--ink); }
 .experience-highlights li { position: relative; padding-left: 13px; }
 .experience-highlights li::before { content: '·'; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
 .education-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
@@ -127,11 +128,8 @@ body { background: var(--paper); color: var(--ink); }
 .detail-overview-role { margin-top: 12px; color: var(--muted); font-size: 15px; line-height: 1.85; }
 .challenge-cards { margin-top: 22px; }
 .challenge-cards-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 20px; margin-bottom: 22px; }
-.challenge-cards-hint { color: var(--muted); font-size: 13px; line-height: 1.8; max-width: 320px; }
+.challenge-cards-hint { color: var(--muted); font-size: 13px; line-height: 1.8; }
 .challenge-cards-meta { display: flex; align-items: center; gap: 16px; }
-.challenge-cards-count { font-size: 12px; color: var(--muted); white-space: nowrap; }
-.challenge-cards-progress { width: 120px; height: 4px; border-radius: 999px; background: var(--line); overflow: hidden; }
-.challenge-cards-progress > span { display: block; height: 100%; background: var(--hero-blue); border-radius: 999px; transition: width .3s ease; }
 .challenge-tool-button { display: inline-flex; align-items: center; justify-content: flex-start; gap: 6px; min-width: 104px; border: 0; background: transparent; color: var(--muted); font-size: 12px; white-space: nowrap; cursor: pointer; }
 .challenge-tool-button > span { display: inline-block; }
 .challenge-tool-button:hover { color: var(--accent); }
@@ -408,11 +406,10 @@ body { background: var(--paper); color: var(--ink); }
   .detail-content > section > p { font-size: 12.5px; }
   .challenge-card-grid { --flip-card-h: 396px; }
   .challenge-card-grid.is-tall { --flip-card-h: 396px; }
-  .challenge-cards-hint { max-width: none; }
+
   .flip-face { padding: 16px; border-radius: 10px; }
   .flip-title { font-size: 15px; }
   .challenge-cards-meta { gap: 10px; }
-  .challenge-cards-progress { width: 84px; }
   .project-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .detail-reflection { padding: 16px 16px 16px 42px; }
 }
@@ -458,3 +455,83 @@ body { background: var(--paper); color: var(--ink); }
 .experience-inline-link { display: inline-flex; align-items: baseline; gap: 3px; margin-left: 8px; font-size: 12px; color: #2f6fd0 !important; text-decoration: none; white-space: nowrap; }
 .experience-inline-link:hover { text-decoration: underline; }
 .experience-inline-link > svg { align-self: center; }
+
+.study-reading {
+  margin-top: 24px;
+  padding: 0 clamp(12px, 2vw, 24px);
+  background: #eef1f5;
+  border-radius: 14px;
+}
+.study-reading[open] { padding-bottom: 20px; }
+.study-reading .reading-toggle { background: #fff; }
+.study-reading summary:hover .reading-toggle { color: white; background: var(--hero-blue); }
+.brief-shelf {
+  display: flex;
+  isolation: isolate;
+  overflow-x: auto;
+  padding: 16px 6px 14px;
+  scrollbar-width: thin;
+}
+.brief-shelf button {
+  --cover: #244975;
+  flex: 1 0 144px;
+  position: relative;
+  margin-right: -24px;
+  border: 0;
+  border-radius: 4px 8px 6px 4px;
+  min-height: 188px;
+  padding: 28px 29px 30px 31px;
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 650;
+  color: white;
+  background: linear-gradient(90deg, #0002, #fff2 4px, transparent 10px, #0002 12px, #ffffff18 14px, transparent 18px),
+              linear-gradient(150deg, #ffffff10, transparent 60%, #0002), var(--cover);
+  box-shadow: inset 0 -3px var(--cover), inset 0 -5px #ded6c8, inset 0 -8px #fffaf2, -4px 4px 12px #172b4630;
+  transition: transform .2s, box-shadow .2s;
+  cursor: pointer;
+}
+.brief-shelf button:nth-child(2) { --cover: #416780; }
+.brief-shelf button:nth-child(3) { --cover: #865e52; }
+.brief-shelf button:nth-child(4) { --cover: #344966; }
+.brief-shelf button:nth-child(5) { --cover: #396863; }
+.brief-shelf button:last-child { --cover: #575779; margin-right: 0; }
+.brief-shelf button:hover { transform: translateY(-5px); }
+.brief-shelf button[aria-expanded="true"] { transform: translateY(-14px); z-index: 2; }
+.brief-shelf button:focus-visible { z-index: 3; outline: 2px solid var(--hero-blue); outline-offset: 2px; }
+.industry-briefs article { padding: 10px 6px 4px; }
+.industry-briefs h3 { color: var(--hero-blue); font-size: 17px; margin-bottom: 12px; }
+.industry-briefs ul { list-style: disc; padding-left: 16px; }
+.industry-briefs li { margin-top: 12px; font-size: 14px; line-height: 1.7; }
+.industry-briefs li::marker { color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { .brief-shelf button { transition: none; } }
+.study-reading summary { display: flex; align-items: center; justify-content: space-between; cursor: pointer; gap: 10px; padding: 16px 0; font-size: 15px; font-weight: 600; }
+.study-reading summary::-webkit-details-marker { display: none; }
+.study-reading[open] summary svg { transform: rotate(180deg); }
+
+.challenge-cards-toolbar { container-type: inline-size; }
+.challenge-cards-hint span:last-child { display: none; }
+@container (max-width: 390px) {
+  .challenge-cards-hint span:first-child { display: none; }
+  .challenge-cards-hint span:last-child { display: inline; }
+}
+.detail-content > section > .study-conclusion {
+  margin-top: 20px;
+  padding: 16px 20px;
+  background: #eef4ff;
+  border: 1px solid #dbe7fb;
+  border-radius: 10px;
+  color: var(--hero-blue);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.65;
+  text-align: center;
+  text-wrap: balance;
+}
+.study-reading summary:focus-visible { outline: 2px solid var(--hero-blue); }
+.reading-toggle { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; color: var(--hero-blue); background: #eef3fb; border-radius: 6px; padding: 7px 10px; font-size: 13px; }
+.study-reading:not([open]) .reading-toggle span:nth-child(2),
+.study-reading[open] .reading-toggle span:first-child { display: none; }

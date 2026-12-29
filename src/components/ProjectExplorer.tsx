@@ -91,7 +91,6 @@ export function ProjectExplorer({ projects }: { projects: Project[] }) {
     tabRefs.current[next]?.focus();
   };
 
-  // 分组信息只由 tab 承担：All 平铺 P1–P9，选中分组只平铺该组 3 行
   const visibleSlugs = active === ALL
     ? PROJECT_ORDER
     : PROJECT_GROUPS.find(group => group.id === active)?.slugs ?? [];

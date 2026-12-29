@@ -79,7 +79,7 @@ function ExperienceRow({
               <ul className="experience-highlights">
                 {item.highlights.map((text, index) => (
                   <li key={text}>
-                    {text}
+                    {formatHighlight(text)}
                     {(linkMap.get(index) ?? []).map(project => (
                       <a className="experience-inline-link" key={project.slug} href={projectHref(project.slug, from)}>
                         {t.viewDetail}<ArrowUpRight size={12} aria-hidden="true" />
@@ -230,8 +230,40 @@ export function HomeContent() {
   );
 }
 
+function BriefShelf({ briefs }: { briefs: NonNullable<Project['research']>['briefs'] }) {
+  const [selected, select] = useState<number | null>(null);
+  const panel = useId();
+  const current = selected === null ? undefined : briefs[selected];
+  return (
+    <div className="industry-briefs">
+      <div className="brief-shelf">
+        {briefs.map((brief, index) => (
+          <button
+            type="button"
+            key={index}
+            aria-expanded={selected === index}
+            aria-controls={panel}
+            onClick={event => {
+              select(selected === index ? null : index);
+              event.currentTarget.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+            }}
+          >
+            {brief.title}
+          </button>
+        ))}
+      </div>
+      <article id={panel} hidden={!current} aria-live="polite">
+        {current && <>
+          <h3>{current.title}</h3>
+          <ul>{current.points.map(point => <li key={point}>{point}</li>)}</ul>
+        </>}
+      </article>
+    </div>
+  );
+}
+
 export function ProjectDetail({ project, from }: { project: Project; from: ReturnContext }) {
-  const { t, content: { projects } } = useLanguage();
+  const { t, language, content: { projects } } = useLanguage();
   const parent = projects.find(item => item.slug === project.parentSlug);
   const nextSlug = getNextProjectSlug(project.slug);
   const tocItems: TocItem[] = [
@@ -265,16 +297,8 @@ export function ProjectDetail({ project, from }: { project: Project; from: Retur
           <section id="challenge">
             <h2>{t.challengesSolutions}</h2>
             {project.context ? <p>{project.context}</p> : null}
-            <ChallengeCards
-              key={project.slug}
-              tall={project.tallCards}
-              cards={project.challenges.map(card => ({
-                tag: card.tag,
-                title: card.title,
-                desc: card.desc,
-                solution: card.solution,
-              }))}
-            />
+            <ChallengeCards key={project.slug} tall={project.tallCards} cards={project.challenges} />
+            {project.research && <p className="study-conclusion">{project.research.conclusion}</p>}
           </section>
           {project.model ? (
             <section id="model" className="detail-section-model">
@@ -285,6 +309,19 @@ export function ProjectDetail({ project, from }: { project: Project; from: Retur
             <h2>{t.outcomes}</h2>
             <ProjectMetrics items={project.metrics} />
             <p>{project.outcome}</p>
+            {project.research && (
+              <details className="study-reading">
+                <summary>
+                  <span>{project.research.reading}</span>
+                  <span className="reading-toggle">
+                    <span>{language === 'zh' ? '展开' : 'Expand'}</span>
+                    <span>{language === 'zh' ? '收起' : 'Collapse'}</span>
+                    <ChevronDown size={16} aria-hidden="true" />
+                  </span>
+                </summary>
+                <BriefShelf briefs={project.research.briefs} />
+              </details>
+            )}
           </section>
           <section id="reflection">
             <h2>{t.learned}</h2>
@@ -363,7 +400,7 @@ export function ResumeView() {
             {item.highlights.length > 0 && (
               <ul className="experience-highlights">
                 {item.highlights.map(text => (
-                  <li key={text}>{text}</li>
+                  <li key={text}>{formatHighlight(text)}</li>
                 ))}
               </ul>
             )}
@@ -388,7 +425,7 @@ export function ResumeView() {
             {item.highlights.length > 0 && (
               <ul className="experience-highlights">
                 {item.highlights.map(text => (
-                  <li key={text}>{text}</li>
+                  <li key={text}>{formatHighlight(text)}</li>
                 ))}
               </ul>
             )}
@@ -423,4 +460,10 @@ export function ResumeView() {
       </section>
     </main>
   );
+}
+
+function formatHighlight(text: string) {
+  const separator = text.search(/：|:(?=\s)/);
+  if (separator < 1) return text;
+  return <><strong>{text.slice(0, separator + 1)}</strong>{text.slice(separator + 1)}</>;
 }

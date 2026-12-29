@@ -48,27 +48,19 @@ export function ChallengeCards({ cards, tall = false }: ChallengeCardsProps) {
   const total = cards.length;
   if (total === 0) return null;
 
-  const explored = flipped.filter(Boolean).length;
-  const progress = Math.round((explored / total) * 100);
 
   const toggle = (index: number) =>
     setFlipped(prev => prev.map((value, i) => (i === index ? !value : value)));
   const revealAll = () => setFlipped(cards.map(() => true));
   const reset = () => setFlipped(cards.map(() => false));
-  const allRevealed = explored === total;
+  const allRevealed = flipped.every(Boolean);
   const toggleAll = () => (allRevealed ? reset() : revealAll());
 
   return (
     <div className="challenge-cards">
       <div className="challenge-cards-toolbar">
-        <p className="challenge-cards-hint">{t.challengeLead}</p>
+        <p className="challenge-cards-hint"><span>{t.challengeLead}</span><span>{t.challengeShort}</span></p>
         <div className="challenge-cards-meta">
-          <span className="challenge-cards-count">
-            {explored} / {total} <span className="challenge-cards-sub">{t.explored}</span>
-          </span>
-          <span className="challenge-cards-progress" aria-hidden="true">
-            <span style={{ width: `${progress}%` }} />
-          </span>
           <button
             type="button"
             className="challenge-tool-button"
