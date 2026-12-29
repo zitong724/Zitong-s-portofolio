@@ -312,7 +312,7 @@ const projectEntries: Project[] = [
   },
   {
     slug: 'budget-planning-tools',
-    title: 'Equipping Sales Teams with Performance Advertising Playbooks and Tools',
+    title: 'Building a Performance Advertising Sales Enablement Toolkit',
     category: 'Sales Enablement · Performance Advertising · Internal Tools',
     period: '2018.06 — 2022.03',
     summary:
