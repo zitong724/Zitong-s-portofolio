@@ -43,7 +43,7 @@ export const experiences: Experience[] = [
       'Merchant enablement: improved fulfillment outcomes through targeted support for key accounts and scalable training programs, including AI-assisted learning content and webinars. Contributed to a 40% increase in tool adoption and a 20% reduction in merchant-caused refund rate.',
       'Customer support operations: led the rollout of merchant live chat and chatbot-assisted support, contributing to a 60% reduction in complaint rate and a 50% reduction in average handling time (AHT).',
       'AI workflow operations: assessed existing quality-review and labeling workflows, defined migration requirements and pre-/post-launch success metrics, and coordinated the rollout of four AI-powered workflows or tools.',
-      'Defining the product operations R&R: hired and built the product operations team, aligned with leadership on its mandate and responsibilities, established product and user research routines, and built the product request and launch workflow and tooling — consolidating scattered offline processes into an online system so information stays transparent, centralized and traceable between product and business teams.',
+      'Building the product operations function: recruited and led the product operations team, aligned with leadership on its mandate and responsibilities, established product and user research routines, and built the product request and launch workflow and tooling — consolidating scattered offline processes into an online system so information stays transparent, centralized and traceable between product and business teams.',
     ],
     clients: [] as string[],
     projectSlugs: ['customer-service-im-chatbot', 'product-delist-gtm', 'ai-ops-workflow-migration'],
@@ -213,7 +213,7 @@ const projectEntries: Project[] = [
     category: 'Business Building · Product Marketing · Key Accounts',
     period: '2018.06 — 2022.03',
     summary:
-      'As TikTok entered the European advertising market, we needed to build local operating processes, adapt the product to regional requirements, and establish strategic advertiser relationships without an existing playbook.',
+      'When TikTok entered Europe, our team needed to adapt its ad products to local requirements, establish how the regional team would work and build relationships with key advertisers.',
     tags: [
       'Business Operations',
       'Business Analysis',
@@ -258,7 +258,7 @@ const projectEntries: Project[] = [
     category: 'Product Marketing · Germany Launch',
     period: '2020.01 — 2020.08',
     summary:
-      'Germany was a priority European market, but our performance advertising solution had not yet launched. To secure engineering capacity, I first quantified advertiser demand while coordinating with Product and Legal on local compliance requirements.',
+      'I quantified demand for performance ads in Germany to make the case for engineering resources. In parallel, I worked with product and legal teams to clarify local compliance requirements.',
     tags: [
       'Go-to-Market',
       'Compliance',
@@ -316,7 +316,7 @@ const projectEntries: Project[] = [
     category: 'Sales Enablement · Performance Advertising · Internal Tools',
     period: '2018.06 — 2022.03',
     summary:
-      'As TikTok’s European advertising team expanded, salespeople needed more than product documentation: a structured way to learn performance advertising, practical guidance for common advertiser scenarios, and self-service tools for campaign planning.',
+      'As TikTok’s European sales team grew, I built a toolkit to help account teams explain performance ads, plan budgets and forecast campaign results.',
     tags: ['Sales Enablement', 'Performance Advertising', 'Scenario-Based Playbooks', 'Internal Tools'],
     context:
       'Rapid team growth made individual coaching difficult to scale. New hires needed a consistent learning path, while experienced salespeople faced recurring questions about campaign objectives, troubleshooting, scaling, and budget allocation.',
@@ -379,7 +379,7 @@ const projectEntries: Project[] = [
     category: 'Seller Education · Platform Operations',
     period: '2022.04 — 2023.10',
     summary:
-      'Seller education relied on a centralized publishing process, creating bottlenecks whenever local teams needed to update training content. Nine markets needed local Seller Academy sites, but there was no scalable operating model balancing centralized standards with local autonomy.',
+      'Nine markets needed their own Seller Academy sites. I helped local teams publish and update courses independently while maintaining common quality standards.',
     tags: ['Seller Education', 'Merchant Enablement', 'Platform Operations'],
     context:
       'As TikTok Shop expanded into nine markets, sellers lacked a centralized source for product education, operating guidance, and platform policies.',
@@ -423,7 +423,7 @@ const projectEntries: Project[] = [
     overviewLead:
       'Frequent ownership changes left merchant communications fragmented: tools were underused, channel access lacked controls, and workflows were inconsistent. No team had end-to-end visibility into merchant messaging frequency, and local accountability for communication quality was unclear.',
     summary:
-      'Merchant communications were fragmented across policy, product, marketing, and education teams, resulting in duplicated messages, inconsistent channel usage, and limited visibility into merchant engagement.',
+      'Merchants often received duplicate updates from policy, product, marketing and education teams. I helped coordinate what each team sent, which channels they used and how they measured engagement.',
     tags: ['Outreach Governance', 'Process Design', 'Global Operations'],
     tallCards: true,
     challenges: [
@@ -492,7 +492,7 @@ const projectEntries: Project[] = [
     category: 'Customer Research · Voice of Customer (VoC) · Workflow Design',
     period: '2023.10 — 2025.06',
     summary:
-      'Across APAC, advertiser feedback was fragmented across teams, markets, and product lines. Without combining qualitative insights with usage and performance data, it was difficult to distinguish isolated requests from systemic customer problems.',
+      'I combined advertiser feedback from across Asia Pacific with product usage and campaign data to identify recurring problems and help product teams set priorities.',
     tags: ['Customer Research', 'VoC Operations', 'Workflow Design'],
     context:
       'Customer feedback came from interviews, sales conversations, support tickets, product testing, and performance data, but there was no centralized intake, clear ownership, or consistent prioritization framework.',
@@ -574,7 +574,7 @@ const projectEntries: Project[] = [
     category: 'Local Services · Customer Service',
     period: '2025.10 — 2026.04',
     summary:
-      'Drove the shift from a legacy ticket platform to real-time messaging (IM) and an intelligent chatbot, and ensured a smooth handover between the old and new tools; built the cross-team collaboration SOP and issue drill-down framework that turn user and merchant feedback into product and business improvements.',
+      'I led the transition from support tickets to live chat and chatbot support. I also set up a process for support and product teams to investigate recurring issues reported by customers and merchants.',
     tags: ['Merchant Live Chat', 'Chatbot', 'Inbound Governance', 'Service Operations'],
     tallCards: true,
     context:
@@ -654,7 +654,7 @@ const projectEntries: Project[] = [
     category: 'Local Services · Product Operations & GTM',
     period: '2025.09 — 2026.06',
     summary:
-      'Drove the go-to-market for a store-level product delist tool in Indonesia’s on-demand dining business: unlocked frontline permissions, built layered GTM for BD and merchants, and turned field research into product fixes so stores could mark stockouts themselves instead of relying on platform enforcement.',
+      'I led the rollout of the Product Hide tool for restaurants in Indonesia. We gave cashiers permission to mark items as sold out and used store visits to identify where the tool needed improvement.',
     tags: ['Product Operations', 'Go-to-Market', 'Merchant Research', 'Adoption & Enablement'],
     tallCards: true,
     context:
@@ -668,7 +668,7 @@ const projectEntries: Project[] = [
         solution: {
           title: 'Fix permissions first, then build the habit',
           points: [
-            'Default-enabled permissions and pushed them down to cashiers (activation 23% → 99%), and added item search and delist entry points.',
+            'Default-enabled permissions and pushed them down to cashiers (activation 23% → 99%), and made it easier to search for items and mark them as sold out.',
             'Prioritized high-GMV, high-refund merchants, starting with the top chains that drove most of the problem.',
             'Defined a "tried → used across stores → used well" funnel and a shared metric set to track adoption and quality.',
           ],
@@ -710,31 +710,31 @@ const projectEntries: Project[] = [
         solution: {
           title: 'Define metrics and iterate with the product team',
           points: [
-            'Pushed product changes on permission rollout, error messaging, delist duration and in-app education surfaces, alongside API integration for SaaS chains.',
+            'Pushed product changes on permission rollout, error messaging, how long items stay hidden and in-app education surfaces, alongside API integration for SaaS chains.',
             'Defined store penetration, weekly active rate, stockout handling rate and continuity metrics, with dashboards and daily/weekly reviews.',
           ],
         },
       },
     ],
     responsibility:
-      'As product operations owner for the product delist tool, I led the GTM end to end — from goal setting and layered rollout to field research and the data loop. I wrote the GTM plan and merchant research conclusions, built enablement for BD, headquarters and stores, and worked with product, data and BD/AM teams to turn frontline findings into product requirements and operating SOPs.',
+      'I set adoption targets for the Product Hide tool and developed separate training materials for business development teams, restaurant headquarters and store staff. I worked with product, analytics and account teams to translate field research into product requirements and operating procedures.',
     metrics: [
       { label: 'Store penetration', value: '4.8% → 15.7%' },
       { label: 'Permission activation', value: '23% → 99%' },
       { label: 'MFRR gap (users)', value: '−0.41pp' },
     ],
     outcome:
-      'Default-on, frontline permissions took activation from 23% to 99%, and store penetration rose from 4.8% to 15.7% during the layered GTM, with top merchants reaching around 30%. In a matched descriptive comparison, stores using the tool had a 0.41pp lower merchant-caused refund rate (roughly 20% relative), and 98% of non-missed uses were timely. Mixue held its refund rate near 1.5% despite rising sales, and 77% of survey respondents rated the experience 4/5. Work remains on the buyer-side sync bug, ~8% operation errors, low continuity and the 83.5% miss rate at store×item level, alongside dashboards, regional delisting and API integration.',
+      'Enabling access by default for frontline staff raised activation from 23% to 99%, and store penetration rose from 4.8% to 15.7% during the rollout, with top merchants reaching around 30%. In a matched descriptive comparison, stores using the tool had a 0.41pp lower merchant-caused refund rate (roughly 20% relative), and when stores used the tool, they did so on time in 98% of cases. Mixue held its refund rate near 1.5% despite rising sales, and 77% of survey respondents rated the experience 4/5. Work remains on the buyer-side sync bug, ~8% operation errors, low continuity and the 83.5% miss rate at store×item level, alongside dashboards, regional delisting and API integration.',
     takeaway:
       'Launching a tool is not adoption. When the person who needs to act cannot see the feature, has no permission, or never heard of it, the highest-leverage work is unlocking access and carrying the message all the way to the shop floor — then letting field evidence decide what to fix next.',
   },
   {
     slug: 'ai-ops-workflow-migration',
-    title: 'Migrating internal Operations Workflows to AI',
+    title: 'Migrating Internal Operations Workflows to AI',
     category: 'AI Product Operations · Workflow Redesign · Change Management',
     period: '2026.01 — 2026.06',
     summary:
-      'Operational teams had identified AI opportunities, but existing workflows were not fully documented. I mapped end-to-end processes to identify which tasks were suitable for automation and where human review remained necessary.',
+      'I mapped quality review and data labeling workflows to identify tasks AI could handle and decisions that still needed human review.',
     tags: [
       'AI Product Operations',
       'Workflow Redesign',
