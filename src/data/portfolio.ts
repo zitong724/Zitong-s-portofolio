@@ -417,7 +417,7 @@ const projectEntries: Project[] = [
   },
   {
     slug: 'seller-outreach-system',
-    title: 'Rebuilding the merchant outreach system',
+    title: 'Rebuilding the Merchant Outreach System',
     category: 'Merchant Communications · Channel Governance · Global Operations',
     period: '2022.08 — 2023.10',
     overviewLead:
@@ -650,7 +650,7 @@ const projectEntries: Project[] = [
   },
   {
     slug: 'product-delist-gtm',
-    title: 'Driving Adoption of the Product Hide Tool among Dining merchants',
+    title: 'Driving Adoption of the Product Hide Tool for Restaurant Merchants',
     category: 'Local Services · Product Operations & GTM',
     period: '2025.09 — 2026.06',
     summary:
