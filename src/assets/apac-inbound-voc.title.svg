@@ -4,9 +4,9 @@
 <rect x="105" y="195" width="840" height="570" fill="#f7f3f0" filter="url(#feather)"/>
 <rect x="132" y="225" width="785" height="505" fill="#f7f3f0"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<text x="146" y="297" fill="#15191e" font-size="77" font-weight="800" letter-spacing="-2.4">Turning Customer</text>
-<text x="146" y="388" fill="#15191e" font-size="77" font-weight="800" letter-spacing="-2.4">Feedback into</text>
-<text x="146" y="479" fill="#15191e" font-size="77" font-weight="800" letter-spacing="-2.4">Product Decisions</text>
+<text x="146" y="285" fill="#15191e" font-size="68" font-weight="700" letter-spacing="-1.8">Turning Customer</text>
+<text x="146" y="368" fill="#15191e" font-size="68" font-weight="700" letter-spacing="-1.8">Feedback into</text>
+<text x="146" y="451" fill="#15191e" font-size="68" font-weight="700" letter-spacing="-1.8">Product Decisions</text>
 <rect x="145" y="653" width="57" height="7" fill="#245ba7"/>
 <text x="146" y="687" font-size="24" font-weight="400" letter-spacing="-.2" fill="#1d232b">Understand customers. Launch better.</text>
 <text x="146" y="719" font-size="24" font-weight="400" letter-spacing="-.2" fill="#1d232b">Grow together in APAC.</text>
