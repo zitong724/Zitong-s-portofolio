@@ -7,7 +7,7 @@ import {
 import { parseHash } from '@/data/navigation';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { LanguageSwitch } from '@/components/LanguageSwitch';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Mail } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import './portfolio.css';
 
@@ -147,6 +147,9 @@ export default function Page() {
                   {t.resume} <ArrowUpRight size={13} aria-hidden="true" />
                 </a>
               </div>
+              <a className="sidebar-link" href="mailto:zitong_wang724@163.com" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, overflowWrap: 'anywhere' }}>
+                <Mail size={14} aria-hidden="true" /> zitong_wang724@163.com
+              </a>
               <LanguageSwitch />
             </div>
           </header>
