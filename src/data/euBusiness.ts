@@ -18,20 +18,6 @@ export const euOverview = {
       },
     },
     {
-      category: 'Team Scaling',
-      title: 'Rapid hiring without standardized onboarding',
-      text: 'The team hired quickly without onboarding or training content, so a few people repeated the same explanations and new hires learned unevenly.',
-      solution: {
-        title: 'Build a knowledge hub and training path',
-        points: [
-          'Built a learning path from auction basics to troubleshooting and scaling, with guides for reviewing accounts.',
-          'The materials reached 1,000+ readers and 7,000+ visits, and were later used by teams globally.',
-          'Turned one-off account reviews into reusable growth playbooks and testing frameworks.',
-          'First built a prototype budget-planning calculator, then worked with Engineering to turn it into a full product.',
-        ],
-      },
-    },
-    {
       category: 'Revenue Concentration & Sales Effectiveness',
       title: 'Revenue was concentrated in a small number of accounts',
       text: 'Revenue was concentrated among a small number of top-performing sales reps and high-intent accounts. I assessed underlying market demand separately from sales execution to make performance comparisons more meaningful.',
@@ -82,12 +68,10 @@ export const euOverview = {
     },
   ],
   metrics: [
-    { label: 'Enablement readers', value: '1,000+' },
-    { label: 'Document visits', value: '7,000+' },
     { label: 'Markets supported', value: '5' },
   ],
   impact:
-    'Set up collaboration models, SOPs and an operating cadence; split targets by market and salesperson; supported launches in Germany, France, Spain, Italy and the Nordics; built enablement that was later used globally; and helped improve gaming delivery.',
+    'Set up collaboration models, SOPs and an operating cadence; split targets by market and salesperson; supported launches in Germany, France, Spain, Italy and the Nordics; helped improve gaming delivery.',
   reflection:
     'Business development, product marketing, and strategic account management reinforced one another: analysis set priorities, product work helped regional adoption, and advertiser delivery kept both grounded in real needs.',
 };
