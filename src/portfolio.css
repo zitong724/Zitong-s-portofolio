@@ -237,9 +237,9 @@ body { background: var(--paper); color: var(--ink); }
 .experience-details { margin-top: 15px; border-top: 1px solid var(--line); }
 .project-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
 .project-filter-sentinel { height: 1px; margin-bottom: -1px; }
-.project-filter { --filter-line-soft: #eee9e1; position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: -10px 0 22px; padding: 14px 0 12px; background: var(--paper); border-bottom: 1px solid transparent; transition: border-color .2s ease, box-shadow .2s ease; }
+.project-filter { --filter-line-soft: #eee9e1; position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: minmax(56px, .32fr) minmax(max-content, 1fr) minmax(max-content, 1.15fr) minmax(max-content, 1fr); gap: 10px; margin: -10px 0 22px; padding: 14px 0 12px; overflow-x: auto; background: var(--paper); border-bottom: 1px solid transparent; transition: border-color .2s ease, box-shadow .2s ease; }
 .project-filter.is-stuck { border-bottom-color: var(--line); box-shadow: 0 8px 16px -16px #29241a55; }
-.project-filter button { min-width: 0; padding: 10px 6px; border: 1px solid var(--filter-line-soft); border-radius: 4px; background: var(--surface); color: var(--muted); font-size: 11.5px; font-weight: 500; letter-spacing: 0; line-height: 1.45; text-align: center; overflow-wrap: anywhere; white-space: normal; transition: color .2s ease, border-color .2s ease, background-color .2s ease; }
+.project-filter button { min-width: 0; padding: 10px 6px; border: 1px solid var(--filter-line-soft); border-radius: 4px; background: var(--surface); color: var(--muted); font-size: 11.5px; font-weight: 500; letter-spacing: 0; line-height: 1.45; text-align: center; overflow-wrap: normal; white-space: nowrap; transition: color .2s ease, border-color .2s ease, background-color .2s ease; }
 .portfolio-app[lang="zh-CN"] .project-filter button { font-size: 12px; letter-spacing: .01em; white-space: nowrap; }
 .project-filter button:hover { color: var(--ink); border-color: #d9d2c7; }
 .project-filter button[aria-selected="true"] { color: #fff; background: var(--accent); border-color: var(--accent); font-weight: 600; }
@@ -394,7 +394,7 @@ body { background: var(--paper); color: var(--ink); }
   .experience-achievement { font-size: 13px; max-width: none; }
   .experience-details .experience-projects { margin-top: 14px; }
   .project-filter { gap: 6px; margin: 0 -27px 18px; padding: 10px 4px; }
-  .project-filter button { padding: 8px 2px; font-size: 10px; }
+  .project-filter button { padding: 8px 8px; font-size: 10px; }
   .portfolio-app[lang="zh-CN"] .project-filter button { font-size: 10px; letter-spacing: -.045em; }
 }
 @media (max-width: 430px) {
