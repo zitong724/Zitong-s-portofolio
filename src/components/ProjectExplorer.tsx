@@ -6,6 +6,18 @@ import { useLanguage } from '@/i18n/LanguageContext';
 import { ArrowRight } from 'lucide-react';
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 
+/** Headline images were exported with legacy text. Render the canonical project title
+ * in HTML over the left text area so the image and detail heading never drift apart. */
+const CANONICAL_COVER_TITLES = new Set([
+  'seller-outreach-system',
+  'ai-ops-workflow-migration',
+  'customer-service-im-chatbot',
+  'product-delist-gtm',
+  'apac-inbound-voc',
+  'eu-business-zero-to-one',
+  'budget-planning-tools',
+]);
+
 /** 「全部」筛选值；其余取值等于 PROJECT_GROUPS 的 group.id */
 const ALL = 'all';
 
@@ -148,7 +160,14 @@ export function ProjectExplorer({ projects }: { projects: Project[] }) {
               >
                 <div className={`project-cover ${image ? 'project-cover-image' : `project-cover-${number % 3}`}`} aria-hidden="true">
                   {image ? (
-                    <img src={image.src} alt="" width={image.width} height={image.height} loading="lazy" decoding="async" />
+                    <>
+                      <img src={image.src} alt="" width={image.width} height={image.height} loading="lazy" decoding="async" />
+                      {language === 'en' && CANONICAL_COVER_TITLES.has(item.slug) && (
+                        <div className="project-cover-title-mask" aria-hidden="true">
+                          <span>{item.title}</span>
+                        </div>
+                      )}
+                    </>
                   ) : (
                     <span className="project-cover-number">P{number + 1}</span>
                   )}
