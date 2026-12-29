@@ -8,8 +8,9 @@ export const profile = {
     'I bring 10+ years of experience across advertising, e-commerce, and local services, including product marketing, client solutions, and operations roles at ByteDance, Starcom, and Mindshare. At TikTok, I partnered with advertisers across Europe and APAC.',
   about: [
     'I bring 10+ years of experience across advertising, e-commerce, and local services, including product marketing, client solutions, and operations roles at ByteDance, Starcom, and Mindshare. At TikTok, I partnered with advertisers across Europe and APAC.',
-    'I start by understanding a customer’s business model, growth goals, and operational constraints before recommending an advertising or product solution. For example, in Indonesia, I found that sellers’ inventory locations and fulfillment capacity could influence which markets and campaigns were viable.',
-    'My experience spans launching performance advertising solutions in Germany, developing go-to-market (GTM) strategies across APAC, and scaling merchant tools and enablement programs.',
+    'In advertising, I helped build TikTok’s European ads business in its early years, including launching performance advertising solutions in Germany. I later led product marketing initiatives across APAC, translating advertisers’ business needs into go-to-market strategies and product priorities.',
+    'I start by understanding how a customer’s business operates—their growth goals, business model, and operational constraints—before recommending an advertising or product solution. In Indonesia, for example, sellers’ inventory locations and fulfillment capacity were important considerations when evaluating viable markets and campaigns.',
+    'In e-commerce and local services, I focused on building and driving adoption of merchant-facing and internal tools, including seller education platforms, merchant communications, customer support, and fulfillment workflows. Beyond launching tools, I worked on the operating processes and cross-functional rollouts needed to make them useful at scale.',
   ],
 };
 
@@ -232,15 +233,6 @@ const projectEntries: Project[] = [
         },
       },
       {
-        tag: 'Team Scaling',
-        title: 'Rapid hiring without standardized onboarding',
-        desc: 'The team hired quickly without onboarding or training content, so a few people repeated the same explanations and new hires learned unevenly.',
-        solution: {
-          title: 'Build a training path that scales',
-          desc: 'I built a knowledge hub with a path from auction basics to troubleshooting and scaling, plus account-review guides; it reached 1,000+ readers and 7,000+ visits and was later used globally.',
-        },
-      },
-      {
         tag: 'Delivery Performance',
         title: 'Ads weren’t reaching the intended audience',
         desc: 'Gaming impressions dropped sharply; comparing delivery trends, player profiles and reachable audiences showed many players never saw the ads.',
@@ -253,12 +245,10 @@ const projectEntries: Project[] = [
     responsibility:
       'I joined as the first Client Solutions Manager in Europe, helping establish cross-functional workflows with Sales leadership. In June 2019, I moved into regional Product Marketing while continuing to work directly with advertisers on launch readiness, adoption, and product strategy.',
     metrics: [
-      { label: 'Enablement readers', value: '1,000+' },
-      { label: 'Document visits', value: '7,000+' },
       { label: 'Markets supported', value: '5' },
     ],
     outcome:
-      'Supported launches across Germany, France, Spain, Italy and the Nordics; training and enablement materials reached 1,000+ unique readers and 7,000+ document visits and were later used by teams globally; helped Engineering improve delivery for gaming advertisers.',
+      'Established cross-functional operating processes, supported market launches across Germany, France, Spain, Italy and the Nordics, and partnered with Engineering to improve ad delivery for gaming advertisers.',
     takeaway:
       'Building a new market starts with clear ownership, operating rhythms, and alignment across teams. Analysis sets direction, product work supports adoption, and client delivery shows whether both hold up.',
   },
@@ -322,40 +312,66 @@ const projectEntries: Project[] = [
   },
   {
     slug: 'budget-planning-tools',
-    title: 'Scaling Budget Planning from Spreadsheet Prototypes to Internal Products',
-    category: 'Business Tools · Productization',
+    title: 'Building a Performance Advertising Sales Enablement Toolkit',
+    category: 'Sales Enablement · Performance Advertising · Internal Tools',
     period: '2018.06 — 2022.03',
     summary:
-      'Budget planning and performance forecasts relied on manual spreadsheets. Sales teams lacked a scalable way to estimate expected campaign outcomes and compare budget allocation scenarios.',
-    tags: ['Budget Planning', 'Forecasting', 'Productization'],
+      'As TikTok’s European advertising team expanded, salespeople needed more than product documentation: a structured way to learn performance advertising, practical guidance for common advertiser scenarios, and self-service tools for campaign planning.',
+    tags: ['Sales Enablement', 'Performance Advertising', 'Scenario-Based Playbooks', 'Internal Tools'],
     context:
-      'As the European sales team grew in 2019, the same planning questions came up every day.',
+      'Rapid team growth made individual coaching difficult to scale. New hires needed a consistent learning path, while experienced salespeople faced recurring questions about campaign objectives, troubleshooting, scaling, and budget allocation.',
     challenges: [
       {
-        tag: 'Repeated Questions',
-        title: 'Repetitive manual forecasting and planning',
-        desc: 'Sales repeatedly asked what a given budget would deliver, and where to look first when a campaign underperformed.',
+        tag: 'Onboarding & Product Knowledge',
+        title: 'New hires lacked a consistent foundation in performance advertising',
+        desc: 'With no standardized learning materials, a few experienced colleagues repeatedly answered questions about auction fundamentals, campaign setup, measurement, and optimization. Knowledge transfer depended heavily on who was available to help.',
         solution: {
-          title: 'Convert expert judgment into a repeatable forecasting model',
-          desc: 'I developed a spreadsheet model using budget, market, channel mix, and industry inputs to estimate outcomes under different allocation scenarios, allowing Sales to compare options consistently.',
+          title: 'Build a structured performance advertising knowledge base',
+          points: [
+            'Organized learning content into a progression from auction and measurement fundamentals to campaign setup, troubleshooting, optimization, and scaling.',
+            'Worked with HR and regional teams to make the materials part of a repeatable onboarding and training path.',
+            'Made the knowledge base searchable and reusable across markets rather than relying on one-to-one explanations.',
+          ],
         },
       },
       {
-        tag: 'Scaling',
-        title: 'Answers that could not scale',
-        desc: 'Answers relied on individual judgment and repeated manual recalculation, so they could not scale as the team grew.',
+        tag: 'Scenario-Based Sales Guidance',
+        title: 'Product knowledge did not always translate into advertiser recommendations',
+        desc: 'Sales teams needed practical answers for different advertiser objectives and account situations, not just explanations of individual product features. One-off account reviews and recommendations were difficult to reuse.',
         solution: {
-          title: 'Validate adoption, then scale into a product',
-          desc: 'The spreadsheet prototype spread across European teams and then into other regions, which made the case for product investment; I turned its logic into product requirements and worked with Engineering to productize it for more teams.',
+          title: 'Turn recurring customer scenarios into sales playbooks',
+          points: [
+            'Created scenario-based guidance for account reviews, objective selection, bidding and budget decisions, performance troubleshooting, and campaign scaling.',
+            'Translated recurring advertiser questions and successful account reviews into reusable diagnostic steps, test plans, and growth playbooks.',
+            'Helped teams connect platform capabilities to the advertiser’s goals and operating context in client conversations.',
+          ],
+        },
+      },
+      {
+        tag: 'Self-Service Planning Tools',
+        title: 'Budget and performance planning relied on repeated manual calculations',
+        desc: 'Salespeople regularly needed to estimate what a campaign budget could achieve and compare planning assumptions. Without a shared model, forecasts depended on individual spreadsheets and repeated requests for expert help.',
+        solution: {
+          title: 'Prototype a calculator, validate demand, and productize it',
+          points: [
+            'Built an Excel-based budget planning and performance forecasting calculator with defined assumptions, inputs, and outputs for comparing scenarios.',
+            'Shared the prototype across European sales teams; adoption by hundreds of colleagues across regions demonstrated demand for a self-service tool.',
+            'Translated the spreadsheet logic into product requirements and partnered with Engineering to develop a scalable internal version.',
+          ],
         },
       },
     ],
     responsibility:
-      'I designed the calculator MVP and defined its underlying logic, inputs, and outputs, then partnered with Engineering to productize it as a self-service planning tool for Sales.',
+      'I led the enablement workstream: identified recurring knowledge gaps and sales scenarios, developed the learning content and practical playbooks, partnered with HR on onboarding, and designed the calculator MVP before working with Engineering on its productization.',
+    metrics: [
+      { label: 'Knowledge base readers', value: '1,000+' },
+      { label: 'Content visits', value: '7,000+' },
+      { label: 'Calculator adopters', value: 'Hundreds' },
+    ],
     outcome:
-      'The calculator went from a personal spreadsheet to a planning tool used across Europe and adopted by other regions; the productized version later reached more teams.',
+      'The knowledge base reached more than 1,000 internal readers and 7,000 visits, with materials later reused by teams globally. The calculator spread beyond Europe to hundreds of colleagues, providing evidence for Engineering investment and its transition from a spreadsheet MVP to an internal product.',
     takeaway:
-      'When the same analytical question recurs, a repeatable self-service tool creates more leverage than one-off answers. Whether it spreads depends on solving a problem people will still have tomorrow.',
+      'Effective sales enablement goes beyond training people on features. It connects product knowledge to real advertiser scenarios and turns repeated expert guidance into playbooks and self-service tools that teams can use at scale.',
   },
   {
     slug: 'seller-academy-platforms',
@@ -401,7 +417,7 @@ const projectEntries: Project[] = [
   },
   {
     slug: 'seller-outreach-system',
-    title: 'Redesigning Merchant Communications and Governance',
+    title: 'Rebuilding the merchant outreach system',
     category: 'Merchant Communications · Channel Governance · Global Operations',
     period: '2022.08 — 2023.10',
     overviewLead:
@@ -634,7 +650,7 @@ const projectEntries: Project[] = [
   },
   {
     slug: 'product-delist-gtm',
-    title: 'Driving Adoption of the Product Delist Tool',
+    title: 'Driving Adoption of the Product Hide Tool among Dining merchants',
     category: 'Local Services · Product Operations & GTM',
     period: '2025.09 — 2026.06',
     summary:
@@ -714,7 +730,7 @@ const projectEntries: Project[] = [
   },
   {
     slug: 'ai-ops-workflow-migration',
-    title: 'Redesigning Operations Workflows with AI',
+    title: 'Migrating internal Operations Workflows to AI',
     category: 'AI Product Operations · Workflow Redesign · Change Management',
     period: '2026.01 — 2026.06',
     summary:
