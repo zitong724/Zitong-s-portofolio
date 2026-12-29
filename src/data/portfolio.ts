@@ -8,8 +8,9 @@ export const profile = {
     'I bring 10+ years of experience across advertising, e-commerce, and local services, including product marketing, client solutions, and operations roles at ByteDance, Starcom, and Mindshare. At TikTok, I partnered with advertisers across Europe and APAC.',
   about: [
     'I bring 10+ years of experience across advertising, e-commerce, and local services, including product marketing, client solutions, and operations roles at ByteDance, Starcom, and Mindshare. At TikTok, I partnered with advertisers across Europe and APAC.',
-    'I start by understanding a customer’s business model, growth goals, and operational constraints before recommending an advertising or product solution. For example, in Indonesia, I found that sellers’ inventory locations and fulfillment capacity could influence which markets and campaigns were viable.',
-    'My experience spans launching performance advertising solutions in Germany, developing go-to-market (GTM) strategies across APAC, and scaling merchant tools and enablement programs.',
+    'In advertising, I helped build TikTok’s European ads business in its early years, including launching performance advertising solutions in Germany. I later led product marketing initiatives across APAC, translating advertisers’ business needs into go-to-market strategies and product priorities.',
+    'I start by understanding how a customer’s business operates—their growth goals, business model, and operational constraints—before recommending an advertising or product solution. In Indonesia, for example, sellers’ inventory locations and fulfillment capacity were important considerations when evaluating viable markets and campaigns.',
+    'In e-commerce and local services, I focused on building and driving adoption of merchant-facing and internal tools, including seller education platforms, merchant communications, customer support, and fulfillment workflows. Beyond launching tools, I worked on the operating processes and cross-functional rollouts needed to make them useful at scale.',
   ],
 };
 
