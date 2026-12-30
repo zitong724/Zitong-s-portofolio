@@ -42,7 +42,7 @@ export const experiences: Experience[] = [
     highlights: [
       'Merchant enablement: improved fulfillment outcomes through targeted support for key accounts and scalable training programs, including AI-assisted learning content and webinars. Contributed to a 40% increase in tool adoption and a 20% reduction in merchant-caused refund rate.',
       'Customer support operations: led the rollout of merchant live chat and chatbot-assisted support, contributing to a 60% reduction in complaint rate and a 50% reduction in average handling time (AHT).',
-      'AI workflow operations: assessed existing quality-review and labeling workflows, defined migration requirements and pre-/post-launch success metrics, and coordinated the rollout of four AI-powered workflows or tools.',
+      'AI workflow operations: supported the rollout of four AI workflows and partnered with the algorithm team to turn root cause analysis procedures into reusable AI agent skills, improving team efficiency by a factor of 1.5–2.',
       'Building the product operations function: recruited and led the product operations team, aligned with leadership on its mandate and responsibilities, established product and user research routines, and built the product request and launch workflow and tooling — consolidating scattered offline processes into an online system so information stays transparent, centralized and traceable between product and business teams.',
     ],
     clients: [] as string[],
@@ -80,11 +80,11 @@ export const experiences: Experience[] = [
     location: 'Shanghai',
     description:
       'Built the PSO team’s go-to-market SOP and product request management process, launched merchant education platforms across 9 markets, and improved the efficiency and effectiveness of internal outreach tools.',
-    achievement: 'Launched Seller Academy websites across nine markets, increasing merchant CSAT by 60% and Academy content engagement by 12%.',
+    achievement: 'Launched Seller Academy websites across nine markets, increasing merchant CSAT by 60% and Academy content penetration by 12%.',
     highlights: [
       'GTM and request management: built the PSO team’s go-to-market SOP and product request management process, standardizing how requests are captured, prioritized and tracked.',
       'Rebuilt Merchant Outreach System: redesigned outreach tooling and workflows, reducing email editing time by 70% while standardizing request intake, approvals, and incident handling across regional teams.',
-      'Seller education platforms: launched and optimized nine Seller Academy sites, improving CSAT by 60% and increasing Academy content engagement by 12%.',
+      'Seller education platforms: launched and optimized nine Seller Academy sites, improving CSAT by 60% and increasing Academy content penetration by 12%.',
     ],
     clients: [] as string[],
     projectSlugs: ['seller-academy-platforms', 'seller-outreach-system'],
@@ -102,11 +102,11 @@ export const experiences: Experience[] = [
     description:
       'Relocated from headquarters to London as an early member of TikTok’s European advertising business, initially in Client Solutions and later in Product Marketing.',
     achievement:
-      'Led the Germany launch of performance advertising solutions, helping generate tens of millions of dollars in advertising revenue over eight months, and developed planning tools and enablement resources later scaled globally.',
+      'Led the Germany launch of performance advertising solutions, helping generate millions of dollars in advertising revenue over eight months, and developed planning tools and enablement resources later scaled globally.',
     highlights: [
       'European market buildout: established core business KPIs, cross-functional operating processes and SOPs, and a recurring performance review cadence.',
-      'Germany launch: partnered with Sales to launch performance advertising solutions, contributing to tens of millions of dollars in advertising revenue over eight months through key-account pitches, campaign optimization, and advertiser education at scale.',
-      'Product adoption: systematically built a performance advertising knowledge base covering the full spectrum of performance ad fundamentals, plus growth playbooks for key scenarios and industries; adopted by global teams and reaching 1,000+ internal readers. Partnered with HR to systematize onboarding and training, lifting performance ads adoption to 90%.',
+      'Germany launch: partnered with Sales to launch performance advertising solutions, contributing to millions of dollars in advertising revenue over eight months through key-account pitches, campaign optimization, and advertiser education at scale.',
+      'Product adoption: built Optimization School, a performance advertising knowledge base used by teams globally, reaching 1,000 internal readers and nearly 8,000 views. Trained advertisers on ad products and campaign fundamentals, increasing performance ad adoption to 90%.',
       'Strategic account management: partnered with Sales to advise enterprise advertisers across the UK, DACH, and France — including Apple, Sony Pictures, Gismart, SayGames, and Huawei — on campaign performance, budget planning, quarterly business reviews (QBRs), compliance and product solutions, creator partnerships, and event execution.',
       'Internal tooling: developed an Excel-based budget planning and performance forecasting calculator as a spreadsheet MVP; after adoption by hundreds of colleagues globally, partnered with Engineering to productize it into a scalable internal product.',
     ],
@@ -453,12 +453,12 @@ const projectEntries: Project[] = [
     responsibility:
       'I led the enablement workstream: identified recurring knowledge gaps and sales scenarios, developed the learning content and practical playbooks, partnered with HR on onboarding, and designed the calculator MVP before working with Engineering on its productization.',
     metrics: [
-      { label: 'Knowledge base readers', value: '1,000+' },
-      { label: 'Content visits', value: '7,000+' },
+      { label: 'Knowledge base readers', value: '1,000' },
+      { label: 'Content views', value: 'Nearly 8,000' },
       { label: 'Calculator adopters', value: 'Hundreds' },
     ],
     outcome:
-      'The knowledge base reached more than 1,000 internal readers and 7,000 visits, with materials later reused by teams globally. The calculator spread beyond Europe to hundreds of colleagues, providing evidence for Engineering investment and its transition from a spreadsheet MVP to an internal product.',
+      'The knowledge base reached 1,000 internal readers and generated nearly 8,000 views, with materials later reused by teams globally. The calculator spread beyond Europe to hundreds of colleagues, providing evidence for Engineering investment and its transition from a spreadsheet MVP to an internal product.',
     takeaway:
       'Effective sales enablement goes beyond training people on features. It connects product knowledge to real advertiser scenarios and turns repeated expert guidance into playbooks and self-service tools that teams can use at scale.',
   },
@@ -495,13 +495,13 @@ const projectEntries: Project[] = [
     responsibility:
       'My role was to launch the nine Academy sites with Product and Engineering, establish editorial standards that enabled local teams to create, publish, and maintain content independently, and move guidance into the steps where sellers work.',
     outcome:
-      'Nine sites launched, with CSAT up 60% and Academy content engagement up 12%. Shared standards and quarterly reports gave Product and Content teams a common basis for deciding what to fix next.',
+      'Nine sites launched, with CSAT up 60% and Academy content penetration up 12%. Shared standards and quarterly reports gave Product and Content teams a common basis for deciding what to fix next.',
     takeaway:
       'Effective seller education depends on discoverable content, consistent standards, and support embedded in the seller workflow — not simply producing more materials.',
     metrics: [
       { label: 'Seller Academy sites launched', value: '9' },
       { label: 'CSAT', value: '+60%' },
-      { label: 'Seller content engagement', value: '+12%' },
+      { label: 'Seller content penetration', value: '+12%' },
     ],
   },
   {
@@ -876,7 +876,7 @@ const projectEntries: Project[] = [
       { label: 'AI workflows supported at rollout', value: '4' },
     ],
     outcome:
-      'Mapped ten end-to-end workflows into actionable product requirements and established a common launch and measurement framework. Supported the rollout of four AI workflows through training, adoption tracking, and user feedback. Efficiency outcomes remain under validation.',
+      'Mapped ten end-to-end workflows into actionable product requirements and established a common launch and measurement framework. Supported the rollout of four AI workflows through training, adoption tracking, and user feedback. Working with the algorithm team to turn root cause analysis procedures into reusable AI agent skills improved team efficiency by a factor of 1.5–2.',
     takeaway:
       'The value of an AI tool depends less on what it can do than on how well the old workflow is handed over: expectations, standards, data and feedback have to be connected first, or the tool is simply bypassed.',
     loopSummary:
