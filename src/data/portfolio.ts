@@ -213,7 +213,7 @@ const projectEntries: Project[] = [
     title: 'Understand Clients’ Businesses Before Selling Solutions',
     category: 'TikTok Ads APAC · Client Solutions & Sales Enablement',
     period: '2024 — 2025',
-    summary: 'Why would a clothing shop pause ads just as orders took off? I led research across six business models in Asia Pacific to help sales teams tailor recommendations to inventory, staffing and how each client earns revenue.',
+    summary: 'Why would a clothing shop pause ads just as orders surge? Research across six business models in Asia Pacific helped sales teams tailor recommendations to each advertiser’s margins, staffing and capacity to fulfill orders.',
     tags: ['Industry Research', 'Client Solutions', 'Sales Enablement'],
     overviewLead: 'Our sales guides explained how each ad product worked, but left advertisers to figure out where it fit in their business. We changed the starting question from “Which features do you use?” to “How does a customer find you, decide to buy and complete a purchase?”',
     responsibility: 'As regional product marketing lead for small and medium-sized businesses at TikTok Ads, I designed the research process with our strategy team. I led product marketers in working with local sales teams to translate interviews into industry guides and product requests.',
@@ -302,7 +302,7 @@ const projectEntries: Project[] = [
     category: 'Business Building · Product Marketing · Key Accounts',
     period: '2018.06 — 2022.03',
     summary:
-      'When TikTok entered Europe, our team needed to adapt its ad products to local requirements, establish how the regional team would work and build relationships with key advertisers.',
+      'Launching TikTok’s ads business in Europe meant building a local team, adapting ad products to regional requirements and building relationships with key advertisers.',
     tags: [
       'Business Operations',
       'Business Analysis',
@@ -347,7 +347,7 @@ const projectEntries: Project[] = [
     category: 'Product Marketing · Germany Launch',
     period: '2020.01 — 2020.08',
     summary:
-      'I quantified demand for performance ads in Germany to make the case for engineering resources. In parallel, I worked with product and legal teams to clarify local compliance requirements.',
+      'How much demand was there for performance ads in Germany? Local demand estimates helped make the case for engineering resources while product and legal teams clarified local requirements.',
     tags: [
       'Go-to-Market',
       'Compliance',
@@ -405,7 +405,7 @@ const projectEntries: Project[] = [
     category: 'Sales Enablement · Performance Advertising · Internal Tools',
     period: '2018.06 — 2022.03',
     summary:
-      'As TikTok’s European sales team grew, I built a toolkit to help account teams explain performance ads, plan budgets and forecast campaign results.',
+      'TikTok’s growing European sales team needed a way to answer advertisers’ questions about budgets and expected results. A toolkit paired practical campaign guides with budget planners and forecasting tools.',
     tags: ['Sales Enablement', 'Performance Advertising', 'Scenario-Based Playbooks', 'Internal Tools'],
     context:
       'Rapid team growth made individual coaching difficult to scale. New hires needed a consistent learning path, while experienced salespeople faced recurring questions about campaign objectives, troubleshooting, scaling, and budget allocation.',
@@ -468,7 +468,7 @@ const projectEntries: Project[] = [
     category: 'Seller Education · Platform Operations',
     period: '2022.04 — 2023.10',
     summary:
-      'Nine markets needed their own Seller Academy sites. I helped local teams publish and update courses independently while maintaining common quality standards.',
+      'Nine markets needed their own Seller Academy sites. Shared publishing standards let local teams update courses independently without waiting for a central team to publish each change.',
     tags: ['Seller Education', 'Merchant Enablement', 'Platform Operations'],
     context:
       'As TikTok Shop expanded into nine markets, sellers lacked a centralized source for product education, operating guidance, and platform policies.',
@@ -512,8 +512,8 @@ const projectEntries: Project[] = [
     overviewLead:
       'Frequent ownership changes left merchant communications fragmented: tools were underused, channel access lacked controls, and workflows were inconsistent. No team had end-to-end visibility into merchant messaging frequency, and local accountability for communication quality was unclear.',
     summary:
-      'Merchants often received duplicate updates from policy, product, marketing and education teams. I helped coordinate what each team sent, which channels they used and how they measured engagement.',
-    tags: ['Outreach Governance', 'Process Design', 'Global Operations'],
+      'Merchants were overwhelmed by messages from different teams. Shared rules helped teams prioritize messages by urgency, choose the right channel and assign a local owner in each market.',
+    tags: ['Outreach Tools', 'Outreach Governance', 'Process Design', 'Global Operations'],
     tallCards: true,
     challenges: [
       {
@@ -581,7 +581,7 @@ const projectEntries: Project[] = [
     category: 'Customer Research · Voice of Customer (VoC) · Workflow Design',
     period: '2023.10 — 2025.06',
     summary:
-      'I combined advertiser feedback from across Asia Pacific with product usage and campaign data to identify recurring problems and help product teams set priorities.',
+      'Which advertiser requests reflected a wider problem? Comparing feedback across Asia Pacific with product usage and campaign data helped product teams decide what to address first.',
     tags: ['Customer Research', 'VoC Operations', 'Workflow Design'],
     context:
       'Customer feedback came from interviews, sales conversations, support tickets, product testing, and performance data, but there was no centralized intake, clear ownership, or consistent prioritization framework.',
@@ -659,12 +659,12 @@ const projectEntries: Project[] = [
   },
   {
     slug: 'customer-service-im-chatbot',
-    title: 'Launching Merchant Live Chat and Chatbot Support',
+    title: 'Launching Live Chat and Chatbot Support',
     category: 'Local Services · Customer Service',
     period: '2025.10 — 2026.04',
     summary:
-      'I led the transition from support tickets to live chat and chatbot support. I also set up a process for support and product teams to investigate recurring issues reported by customers and merchants.',
-    tags: ['Merchant Live Chat', 'Chatbot', 'Inbound Governance', 'Service Operations'],
+      'Merchants and customers used to submit a support ticket and wait for a reply when something went wrong during a transaction. Live chat and a chatbot helped them resolve issues faster even as transaction volume grew rapidly. Support and product teams reviewed feedback from both groups together to identify and fix recurring problems in the transaction process.',
+    tags: ['Customer Services', 'Tool and Process Operation', 'Voice of Merchants'],
     tallCards: true,
     context:
       'Optimizing the inbound experience so issues are surfaced and resolved promptly was the core goal. Across two business lines and three markets, the work combined root-cause governance, a channel upgrade, and building merchant support from scratch.',
@@ -741,9 +741,9 @@ const projectEntries: Project[] = [
     slug: 'product-delist-gtm',
     title: 'Driving Adoption of the Product Hide Tool for Restaurant Merchants',
     category: 'Local Services · Product Operations & GTM',
-    period: '2025.09 — 2026.06',
+    period: '2026.04 — 2026.06',
     summary:
-      'I led the rollout of the Product Hide tool for restaurants in Indonesia. We gave cashiers permission to mark items as sold out and used store visits to identify where the tool needed improvement.',
+      'In Indonesia, restaurant staff kept delivery menus up to date but often overlooked dine-in menus. To help diners avoid ordering unavailable dishes, training started with the basics, including how to use the Product Hide tool as soon as a dish sold out. The challenge was reaching hundreds of thousands of staff across tens of thousands of restaurants, many of whom had little experience with digital tools.',
     tags: ['Product Operations', 'Go-to-Market', 'Merchant Research', 'Adoption & Enablement'],
     tallCards: true,
     context:
@@ -808,12 +808,11 @@ const projectEntries: Project[] = [
     responsibility:
       'I set adoption targets for the Product Hide tool and developed separate training materials for business development teams, restaurant headquarters and store staff. I worked with product, analytics and account teams to translate field research into product requirements and operating procedures.',
     metrics: [
-      { label: 'Store penetration', value: '4.8% → 15.7%' },
-      { label: 'Permission activation', value: '23% → 99%' },
-      { label: 'MFRR gap (users)', value: '−0.41pp' },
+      { label: 'Overall cumulative adoption', value: '21.4%' },
+      { label: 'Top merchants · Cumulative adoption', value: '42.9%' },
+      { label: 'Priority merchants · Adoption', value: '60–90%' },
     ],
-    outcome:
-      'Enabling access by default for frontline staff raised activation from 23% to 99%, and store penetration rose from 4.8% to 15.7% during the rollout, with top merchants reaching around 30%. In a matched descriptive comparison, stores using the tool had a 0.41pp lower merchant-caused refund rate (roughly 20% relative), and when stores used the tool, they did so on time in 98% of cases. Mixue held its refund rate near 1.5% despite rising sales, and 77% of survey respondents rated the experience 4/5. Work remains on the buyer-side sync bug, ~8% operation errors, low continuity and the 83.5% miss rate at store×item level, alongside dashboards, regional delisting and API integration.',
+    outcome: 'As of the end of June 2026, the overall active usage rate was 24%. Among top merchants, the daily active usage rate was approximately 31%.',
     takeaway:
       'Launching a tool is not adoption. When the person who needs to act cannot see the feature, has no permission, or never heard of it, the highest-leverage work is unlocking access and carrying the message all the way to the shop floor — then letting field evidence decide what to fix next.',
   },
@@ -823,12 +822,11 @@ const projectEntries: Project[] = [
     category: 'AI Product Operations · Workflow Redesign · Change Management',
     period: '2026.01 — 2026.06',
     summary:
-      'I mapped quality review and data labeling workflows to identify tasks AI could handle and decisions that still needed human review.',
+      'Which parts of manual data labeling and other day-to-day operations could AI handle reliably? Mapping each step helped the operations team identify tasks to automate and decisions that still needed human review.',
     tags: [
       'AI Product Operations',
       'Workflow Redesign',
       'User Enablement',
-      'Continuous Optimization',
     ],
     context:
       'Quality review and labeling workloads grew more complex, while nominal tool adoption masked limited integration into day-to-day workflows.',
